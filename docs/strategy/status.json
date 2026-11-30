@@ -1,29 +1,29 @@
 {
   "plan_id": "2026-11-23-1138",
-  "checked_at": "2026-11-27T20:22:38.169516+09:00",
+  "checked_at": "2026-11-30T20:24:30.238848+09:00",
   "source": "eod",
   "data_asof": null,
   "market": {
     "regime": {
       "ticker": "1306.T",
-      "close": 401.4,
-      "sma": 403.9,
+      "close": 407.9,
+      "sma": 404.1,
       "sma_days": 200,
-      "risk_on": false
+      "risk_on": true
     },
     "breadth": {
-      "n": 2910,
+      "n": 2907,
       "low_sample": false,
-      "above_sma25_pct": 32.3,
-      "above_sma200_pct": 37.9,
-      "avg_ret5_pct": -0.34
+      "above_sma25_pct": 35.4,
+      "above_sma200_pct": 39.1,
+      "avg_ret5_pct": 2.95
     },
     "bank_sector": {
       "n": 77,
       "low_sample": false,
-      "above_sma25_pct": 5.2,
-      "above_sma200_pct": 20.8,
-      "avg_ret5_pct": -2.46
+      "above_sma25_pct": 10.4,
+      "above_sma200_pct": 28.6,
+      "avg_ret5_pct": 3.69
     }
   },
   "items": [],
