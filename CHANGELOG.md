@@ -10,6 +10,25 @@
 
 ## 2026-12-02
 
+### AI推奨の100株口座適合枠（1,200円以下）統一と、作戦トリガーの当日安値誤発火バグ修正
+- **commit**: この変更（AI推奨・作戦台帳の前提統一＋トリガー誤発火修正）
+- **種別**: 仕様変更 / バグ修正 / ドキュメント
+- **変更**:
+  1. **`docs/strategy_params.json` の口座ルール統一**:
+     - `portfolio` に `min_lot: 100`・`odd_lot_allowed: false`・`max_position_pct: 20` を追加し、作戦台帳の100株＋OCO運用と前提を一致させた。
+     - `price_filter.max_price` を `3000` から **`1200`**（参考資金60万円×20%＝12万円÷100株）へ変更し、AI第2母集団がそのまま作戦台帳へ採用できる口座適合候補を順位付けするようにした。
+  2. **`main8.py` の100株単位計算と通知ラベル改善**:
+     - `build_recommendations()` で資金上限（`max_position_pct`）と単元株制約（`odd_lot_allowed=false` 時は `min_lot` 刻み切り捨て）を反映。
+     - Discord通知で `suggested_qty == 0` の銘柄は単元未満の株数（例：4株・42株）ではなく `100株枠外（参考）` と表示し、レンジ見出しを `¥1,200以下（100株口座枠）` と明示した。
+  3. **`tools/check_strategy_plan.py` の当日安値誤発火バグ修正**:
+     - 引け後に作成した作戦台帳（`data_date` 当日）に対して、作成前の当日日中安値で `triggered`（買い入口到達）と誤判定していた不具合を修正。`px_date <= plan.data_date` の場合は新規到達判定をスキップ（`allow_trigger=False`）するようにした。
+- **根拠・検証**:
+  - 2026-12-02のAI推奨（1株単位・3,000円未満）と作戦台帳（100株・1,200円以下）の不一致、および17:03の作戦トリガー誤通知を再現・特定して修正。
+  - `python -m py_compile main8.py tools/check_strategy_plan.py`、`docs/strategy_params.json` のJSON検証、`evaluate_watch` の当日／翌日単体検証（`same_day: waiting` / `next_day: triggered`）、`python tools/check_strategy_plan.py --mode eod --force` による `status.json` 正常化を通過。
+- **影響・ロールバック**:
+  - 次回のAI推奨実行（`daily_main8_ai.yml` / `refresh_data_ai.yml`）から1,200円以下の口座適合枠でAI推奨が生成され、作戦台帳と候補が一致する。戻す場合は該当コミットを `git revert`。
+- **関連**: `docs/strategy_params.json` / `main8.py` / `tools/check_strategy_plan.py` / `docs/strategy/status.json` / `PROJECT_STATUS.md` / `docs/guide.html`
+
 ### ブリーフィング「悪魔の代弁者」の拒否権バイアス緩和・最新地合い優先化、および作戦ノート・台帳更新（再開初戦モード）
 - **commit**: この変更（ブリーフィング改善＋作戦ノート `2026-12-02-1612`）
 - **種別**: AIプロンプト / 通知 / 作戦更新

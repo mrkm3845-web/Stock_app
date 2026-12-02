@@ -139,13 +139,16 @@
     "max_per_sector": 1,
     "risk_per_trade_pct": 0.8,
     "reference_capital_jpy": 600000,
-    "max_risk_per_trade_jpy": 5000
+    "max_risk_per_trade_jpy": 5000,
+    "min_lot": 100,
+    "odd_lot_allowed": false,
+    "max_position_pct": 20
   },
   "price_filter": {
     "enabled": true,
     "min_price": 0,
-    "max_price": 3000,
-    "note": "価格レンジの第2推奨（母集団を分ける）。全体推奨はそのままに、このレンジ内だけを母集団としてAIが別途順位付けし recommendations.json の picks_in_range に出力する（値がさ回避・そのレンジ内での確実性順）。enabled=false で無効。"
+    "max_price": 1200,
+    "note": "口座適合枠（100株単位・参考資金60万円の20%＝12万円以内）の第2推奨。全体推奨は市場全体の主役把握用として残しつつ、1,200円以下だけを母集団としてAIが別途順位付けし recommendations.json の picks_in_range に出力する。enabled=false で無効。"
   },
   "ai": {
     "enabled": true,

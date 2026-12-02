@@ -328,7 +328,7 @@ def evaluate_position(item, px, now, near_pct):
     return "hold", "保有継続", price, high, low
 
 
-def evaluate_watch(item, px, now, near_pct, hist, meta, earnings):
+def evaluate_watch(item, px, now, near_pct, hist, meta, earnings, allow_trigger: bool = True):
     price = float(px["price"])
     high = float(px.get("high") or price)
     low = float(px.get("low") or price)
@@ -338,7 +338,9 @@ def evaluate_watch(item, px, now, near_pct, hist, meta, earnings):
     trigger_type = item.get("trigger_type") or "pullback"
     cond_ok, cond_reasons = check_conditions(item, hist, meta, earnings)
 
-    if trigger_type == "breakout":
+    if not allow_trigger:
+        price_hit = False
+    elif trigger_type == "breakout":
         price_hit = bool(entry and high >= entry)
     else:
         price_hit = bool(entry and low <= entry)
@@ -504,13 +506,17 @@ def main() -> int:
             }
         )
 
+    plan_data_date = parse_date(plan.get("data_date"))
     for item in watchlist:
         code = str(item.get("code"))
         px = prices.get(code)
         if not px:
             continue
+        px_date = parse_date(str(px.get("asof") or "")[:10])
+        # 台帳作成基準日（data_date）以前の日足・日中安値では新規到達判定しない（引け後作成当日の誤発火防止）
+        allow_trigger = not (plan_data_date and px_date and px_date <= plan_data_date)
         status, action, price, high, low, cond_ok, cond_reasons = evaluate_watch(
-            item, px, now, near_pct, hist, meta, earnings
+            item, px, now, near_pct, hist, meta, earnings, allow_trigger=allow_trigger
         )
         sec = sector_of(hist, code)
         sec_b = breadth_for(hist, sec) if sec else None

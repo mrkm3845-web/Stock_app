@@ -1672,6 +1672,10 @@ def build_recommendations(pool, fund_map, ai_map, news_map, params, date, regime
     ref_cap = portfolio.get("reference_capital_jpy", 1000000)
     max_risk_jpy = portfolio.get("max_risk_per_trade_jpy")
     max_per_sector = portfolio.get("max_per_sector")
+    min_lot = max(1, int(portfolio.get("min_lot", 100)))
+    odd_lot_allowed = bool(portfolio.get("odd_lot_allowed", False))
+    max_pos_pct = portfolio.get("max_position_pct")
+    max_pos_jpy = (ref_cap * (float(max_pos_pct) / 100.0)) if max_pos_pct else None
     eg = params.get("entry_guard", {})
     earnings_map = earnings_map or {}
 
@@ -1720,14 +1724,23 @@ def build_recommendations(pool, fund_map, ai_map, news_map, params, date, regime
         else:
             sl_price = _to_num(item.get("sl_price"))
 
-        # リスクベースの推奨サイズ（min(参考資金 × リスク%, 1トレード許容上限円) ÷ 損切幅）。打診は小口に縮小。
+        # リスク・資金上限ベースの推奨サイズ（odd_lot_allowed=False なら単元株 min_lot 刻み、買えない場合は 0）。
         stop_dist = (r["price"] - sl_price) if (sl_price and r["price"] > sl_price) else None
         risk_budget_jpy = ref_cap * (risk_pct / 100.0)
         if max_risk_jpy is not None:
             risk_budget_jpy = min(risk_budget_jpy, float(max_risk_jpy))
         base_qty = int(risk_budget_jpy // stop_dist) if stop_dist else None
+        if max_pos_jpy is not None and r["price"] and r["price"] > 0:
+            cap_qty = int(max_pos_jpy // r["price"])
+            base_qty = min(base_qty, cap_qty) if base_qty is not None else cap_qty
         qty_factor = eg.get("probe_qty_factor", 0.5) if entry_type == "probe_only" else 1.0
-        suggested_qty = int(base_qty * qty_factor) if base_qty else None
+        raw_qty = int(base_qty * qty_factor) if base_qty is not None else None
+        if raw_qty is None:
+            suggested_qty = None
+        elif odd_lot_allowed:
+            suggested_qty = raw_qty
+        else:
+            suggested_qty = (raw_qty // min_lot) * min_lot
 
         verdict = item.get("verdict") or "technical_only"
         ed = earnings_map.get(r["code"]) or {}
@@ -2168,9 +2181,9 @@ def send_recommendations_to_discord(recommendations, added_count, updated_count,
         except (TypeError, ValueError):
             lo = hi = None
         if lo and hi:
-            return f"¥{int(lo):,}〜¥{int(hi):,}"
+            return f"¥{int(lo):,}〜¥{int(hi):,}（口座枠）"
         if hi:
-            return f"¥{int(hi):,}未満"
+            return f"¥{int(hi):,}以下（100株口座枠）"
         if lo:
             return f"¥{int(lo):,}以上"
         return "価格レンジ内"
@@ -2200,6 +2213,8 @@ def send_recommendations_to_discord(recommendations, added_count, updated_count,
         line += f" / 利確 {_fmt_yen(p.get('tp_price'))} / 損切 {_fmt_yen(p.get('sl_price'))}"
         if p.get("suggested_qty"):
             line += f" / 推奨 {int(p['suggested_qty'])}株"
+        elif p.get("suggested_qty") == 0:
+            line += " / 100株枠外（参考）"
         s += line + "\n"
         reason = advice.get("reason") or p.get("news_note")
         if reason:

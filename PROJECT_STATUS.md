@@ -281,8 +281,8 @@ flowchart LR
 
 - `score_weights`: `{pos_52w:25, dist_sma200:15, sma200_slope:30, ret_120d:10, liquidity:20}`（v3）
 - `price_tiers`: 価格帯ごとの `tp_pct` / `sl_pct` / `max_hold_days` / `atr_sl_mult`（バックテストが自動更新。2026-11-14の月次更新で `low` / `mid_low` は `max_hold_days: 40`）
-- `portfolio`: `{max_positions:3, max_per_sector:1, risk_per_trade_pct:0.8, max_risk_per_trade_jpy:5000, reference_capital_jpy:600000}`（`max_per_sector` は同一業種の同時採用上限、`max_risk_per_trade_jpy` は1取引の最大許容損失額）
-- `price_filter`: `{enabled, min_price, max_price}`。**第2母集団（価格レンジ）の定義**。全体推奨（無制限）とは別に、レンジ内だけを母集団としてAIが順位付けし、`recommendations.json` の `picks_in_range` に「その中での確実性順の推奨」を併記する（値がさ回避・1取引リスク抑制が狙い）。フロントはレンジ選択時、**価格レンジ内の全銘柄を表示し、AI判定列はレンジAI（評価済みのみ・参考）に差し替える**。並び順は選択中のソートを尊重（既定はスコア順）。CLI `--min-price`/`--max-price` で上書き可（指定時は有効化）。
+- `portfolio`: `{max_positions:3, max_per_sector:1, risk_per_trade_pct:0.8, max_risk_per_trade_jpy:5000, reference_capital_jpy:600000, min_lot:100, odd_lot_allowed:false, max_position_pct:20}`（100株単元株＋OCO運用に統一。`odd_lot_allowed=false` 時は推奨株数を `min_lot` 刻みとし、100株買えない銘柄は `suggested_qty=0`＝「100株枠外（参考）」扱い）
+- `price_filter`: `{enabled:true, min_price:0, max_price:1200}`。**口座適合枠（100株単位・参考資金60万円の20%＝12万円以内）の第2母集団**。全体推奨（無制限・市場全体の主役把握用）とは別に、1,200円以下だけを母集団としてAIが順位付けし、`recommendations.json` の `picks_in_range` に作戦台帳へそのまま採用できる候補を出力する。フロントはレンジ選択時、**価格レンジ内の全銘柄を表示し、AI判定列はレンジAI（評価済みのみ・参考）に差し替える**。並び順は選択中のソートを尊重（既定はスコア順）。CLI `--min-price`/`--max-price` で上書き可（指定時は有効化）。
 - `signals`: gc_window 等（新スコアでは未使用。出力互換のため保持）
 - `warnings`: 低位/中位の出来高4倍超に加え、**価格帯非依存の過熱警告**（`overheat_sma25`/`overheat_rsi`/`overheat_ret5`/`overheat_gap`/`reject_upper_shadow`/`blowoff_combo`）
 - `entry_guard`: 過熱判定と押し目算出の閾値（`dist_sma25_moderate/strong/extreme`・`rsi_watch/hot`・`ret5_watch/hot`・`pullback_atr_shallow/deep`・`pullback_wait_days`（moderate用）・`probe_wait_days`（high=strong+extreme用）・`probe_qty_factor`）。押し目深さ/待機日数はバックテストの成行比較で**過熱度別に**更新されうる。
