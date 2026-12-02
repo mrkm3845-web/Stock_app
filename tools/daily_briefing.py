@@ -503,6 +503,8 @@ def collect_context(slot: str, today: date) -> dict:
         })
 
     csv_reminders = evaluate_csv_reminder(plan, status_doc, events_doc, recs_doc, slot, today, watch_evals)
+    plan_valid_until = str(plan.get("valid_until") or "")
+    plan_expired = bool(plan_valid_until and today > plan_valid_until)
 
     return {
         "slot": slot,
@@ -513,6 +515,8 @@ def collect_context(slot: str, today: date) -> dict:
             "history_meta_date": meta.get("date"),
             "plan_id": plan.get("plan_id"),
             "plan_data_date": plan.get("data_date"),
+            "plan_valid_until": plan_valid_until or None,
+            "plan_expired": plan_expired,
             "trade_history_last_date": plan.get("trade_history_last_date"),
         },
         "policy": plan.get("policy"),
@@ -625,8 +629,8 @@ def generate_ai_briefing(ctx: dict) -> tuple[str, str]:
         "内部で以下の4人の専門家合議（反証プロセス）を行ってから、要点だけを極限まで短くまとめてください：\n"
         "・①材料精査官：Web検索で直近ニュース・適時開示が株価に効く材料か（または出尽くしか）を精査。\n"
         "・②需給・タイミング判定官：指数200日線・セクター色・5分足・押し目距離を精査。\n"
-        "・③悪魔の代弁者（拒否権）：『今日買って/持ち続けて大負けする理由』を必ず1つ指摘。\n"
-        "・④投資委員長：『今すぐ動く／待つ／見送る／撤退・継続』を1つに絞って結論づける。\n"
+        "・③悪魔の代弁者（リスク検証役）：エントリーを無条件に止めるのではなく、『入る・持ち続ける場合の最大の失敗シナリオと撤退条件（損切りライン・崩れのサイン）』を1つ指摘。\n"
+        "・④投資委員長：地合い・条件が揃っていれば前向きにエントリー準備を認め、揃っていなければ待つ／見送るなど『今すぐ動く／待つ／見送る／撤退・継続』を1つに絞って結論づける。\n"
         "出力ルール（厳守）：\n"
         "1. 日本語のみ（中国語は絶対に使わない）。\n"
         "2. 銘柄は必ず『銘柄名（コード）』の形式にする（例：豊田合成（7282））。\n"
@@ -634,12 +638,12 @@ def generate_ai_briefing(ctx: dict) -> tuple[str, str]:
         "**🎯 結論**\n（1〜2行：今どう動くか／動かないか）\n"
         "**📰 地合い・材料**\n（2〜3行：外部環境とWeb検索の要点）\n"
         "**📊 保有・監視の動き**\n（2〜3行：現在値・OCO位置・5分足）\n"
-        "**⚠️ 悪魔の代弁者（注意点）**\n（1〜2行：最大の懸念・反証）\n"
+        "**⚠️ 悪魔の代弁者（撤退条件・注意点）**\n（1〜2行：最大の失敗シナリオと撤退ライン）\n"
         "**👉 次の行動**\n（1〜2行：具体的な次の1手）\n"
         "4. **本文全体は必ず750文字以内**に収める（スマホでスクロールせず一目で読める長さ）。\n"
         "5. 数字は率(%)・金額(円)・件数を混ぜずに書く。儲かると断定しない。\n"
         "6. policyにある資金上限・DDブレーキ・決算5日前ルールを必ず尊重する。\n"
-        "7. 入力JSONの事実とWeb検索で確認した最新事実のみを書く。推測で数値を補わない。"
+        "7. 入力JSONの事実とWeb検索で確認した最新事実のみを書く。推測で数値を補わない。地合い数値（1306.T・25日線上比率・5日平均など）は常に market の最新値を正とし、台帳の rules 内に書かれた過去の数値と矛盾する場合は market の最新値を優先する（plan_expired が true なら台帳更新の検討も添える）。"
     )
 
     user_prompt = (
