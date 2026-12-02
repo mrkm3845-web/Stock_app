@@ -1,6 +1,6 @@
 {
   "plan_id": "2026-12-02-1612",
-  "checked_at": "2026-12-02T16:16:59.882778+09:00",
+  "checked_at": "2026-12-02T18:04:57.471116+09:00",
   "source": "eod",
   "data_asof": "2026-12-02",
   "market": {
@@ -12,10 +12,10 @@
       "risk_on": true
     },
     "breadth": {
-      "n": 2908,
+      "n": 2906,
       "low_sample": false,
       "above_sma25_pct": 44.2,
-      "above_sma200_pct": 40.6,
+      "above_sma200_pct": 40.7,
       "avg_ret5_pct": 2.82
     },
     "bank_sector": {
@@ -81,7 +81,7 @@
       "kind": "watch",
       "sector": "情報・通信業",
       "sector_color": "yellow",
-      "sector_above_sma25_pct": 40.7,
+      "sector_above_sma25_pct": 40.5,
       "status": "waiting",
       "current_price": 528.0,
       "high": 528.0,
