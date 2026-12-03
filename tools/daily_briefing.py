@@ -503,8 +503,8 @@ def collect_context(slot: str, today: date) -> dict:
         })
 
     csv_reminders = evaluate_csv_reminder(plan, status_doc, events_doc, recs_doc, slot, today, watch_evals)
-    plan_valid_until = str(plan.get("valid_until") or "")
-    plan_expired = bool(plan_valid_until and today > plan_valid_until)
+    plan_valid_until = str(plan.get("valid_until") or "").strip()
+    plan_expired = bool(plan_valid_until and today.isoformat() > plan_valid_until[:10])
 
     return {
         "slot": slot,

@@ -8,6 +8,23 @@
 
 ---
 
+## 2026-12-03
+
+### 自律ブリーフィングの台帳期限判定における型比較バグ（TypeError）を修正（この変更）
+- **commit**: この変更（daily_briefing.py 日付比較修正）
+- **種別**: バグ修正 / 通知
+- **変更**:
+  1. **`tools/daily_briefing.py` の `plan_expired` 判定修正**:
+     - `collect_context()` 内で `datetime.date` 型の `today` と `str` 型の `plan_valid_until`（例：`"2026-12-12"`）を直接比較していた箇所を `today.isoformat() > plan_valid_until[:10]` へ修正。
+- **根拠・検証**:
+  - 2026-12-03 06:15 JST の朝ブリーフィング（run `46972423263`）で `TypeError: '>' not supported between instances of 'datetime.date' and 'str'` が発生したため修正。
+  - `python -m py_compile tools/daily_briefing.py` および境界日単体検証（期限前・当日・期限切れ・空文字）を通過。
+- **影響・ロールバック**:
+  - 朝・昼・引け前・夜の全ブリーフィングが正常動作する。戻す場合は該当コミットを `git revert`。
+- **関連**: `tools/daily_briefing.py`
+
+---
+
 ## 2026-12-02
 
 ### AI推奨の100株口座適合枠（1,200円以下）統一と、作戦トリガーの当日安値誤発火バグ修正
