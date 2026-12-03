@@ -404,12 +404,15 @@ def collect_context(slot: str, today: date) -> dict:
             "stop": item.get("stop"),
             "take_profit": item.get("take_profit"),
             "current_price": cur,
+            "day_high": px_obj["high"],
+            "day_low": px_obj["low"],
             "chg_pct": snap.get("chg_pct"),
             "live_status": st,
             "action": act,
             "intraday_5m": m5 or None,
         })
 
+    plan_data_date = csp.parse_date(plan.get("data_date"))
     watch_evals = []
     for item in watchlist:
         c = str(item.get("code"))
@@ -423,8 +426,14 @@ def collect_context(slot: str, today: date) -> dict:
             "high": m5.get("day_high") or snap.get("high") or cur or 0,
             "low": m5.get("day_low") or snap.get("low") or cur or 0,
         }
+        px_date_str = str(m5.get("asof") or "")[:10] if m5.get("asof") else snap.get("date")
+        px_date = csp.parse_date(px_date_str)
+        # 寄り付き前（morning）および台帳基準日以前のデータでは、前日安値による「本日到達」誤判定を防ぐ
+        allow_trigger = (slot != "morning") and not (plan_data_date and px_date and px_date <= plan_data_date)
         if cur:
-            st, act, _, _, _, cond_ok, cond_reasons = csp.evaluate_watch(item, px_obj, now_dt, near_pct, hist, meta, earnings)
+            st, act, _, _, _, cond_ok, cond_reasons = csp.evaluate_watch(
+                item, px_obj, now_dt, near_pct, hist, meta, earnings, allow_trigger=allow_trigger
+            )
         else:
             st, act, cond_ok, cond_reasons = "unknown", "価格未取得", False, ["価格未取得"]
 
@@ -455,6 +464,8 @@ def collect_context(slot: str, today: date) -> dict:
             "stop": item.get("stop"),
             "take_profit": item.get("take_profit"),
             "current_price": cur,
+            "day_high": px_obj["high"],
+            "day_low": px_obj["low"],
             "chg_pct": snap.get("chg_pct"),
             "sma5": ctx.get("sma5"),
             "sma25": ctx.get("sma25"),
@@ -813,9 +824,16 @@ def build_discord_embeds(ctx: dict, body: str, model_used: str) -> list[dict]:
             f"　損切 {_fmt_price(p.get('stop'))} / 利確 {_fmt_price(p.get('take_profit'))}"
         )
     for w in watchlist:
-        st_lbl = _status_ja(w.get("live_status"))
+        st_raw = w.get("live_status")
+        st_lbl = _status_ja(st_raw)
+        touch_note = ""
+        if st_raw in ("triggered", "triggered_then_stop"):
+            if w.get("trigger_type") == "breakout" and w.get("day_high"):
+                touch_note = f" (高値 {_fmt_price(w.get('day_high'))})"
+            elif w.get("day_low"):
+                touch_note = f" (安値 {_fmt_price(w.get('day_low'))})"
         item_lines.append(
-            f"監視 {w.get('name')}（{w.get('code')}） {_fmt_price(w.get('current_price'))}円 [{st_lbl}]\n"
+            f"監視 {w.get('name')}（{w.get('code')}） {_fmt_price(w.get('current_price'))}円{touch_note} [{st_lbl}]\n"
             f"　入口 {_fmt_price(w.get('entry_price'))} / 損切 {_fmt_price(w.get('stop'))}"
         )
     pos_val = "\n".join(item_lines) if item_lines else "保有0・監視0（新規待機）"
