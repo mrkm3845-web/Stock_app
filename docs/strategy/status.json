@@ -1,56 +1,26 @@
 {
   "plan_id": "2026-12-02-1612",
-  "checked_at": "2026-12-03T14:51:27.684856+09:00",
-  "source": "intraday",
-  "data_asof": "2026-12-03T14:35:00+09:00",
+  "checked_at": "2026-12-03T20:22:05.051838+09:00",
+  "source": "eod",
+  "data_asof": "2026-12-03",
   "market": {
-    "regime": {
-      "ticker": "1306.T",
-      "close": 411.0,
-      "sma": 404.3,
-      "sma_days": 200,
-      "risk_on": true
-    },
+    "regime": null,
     "breadth": {
-      "n": 2910,
+      "n": 2895,
       "low_sample": false,
-      "above_sma25_pct": 38.8,
-      "above_sma200_pct": 39.9,
-      "avg_ret5_pct": 2.16
+      "above_sma25_pct": 54.8,
+      "above_sma200_pct": 43.4,
+      "avg_ret5_pct": 3.6
     },
     "bank_sector": {
       "n": 77,
       "low_sample": false,
-      "above_sma25_pct": 14.3,
-      "above_sma200_pct": 29.9,
-      "avg_ret5_pct": 0.83
+      "above_sma25_pct": 28.6,
+      "above_sma200_pct": 39.0,
+      "avg_ret5_pct": 5.89
     }
   },
   "items": [
-    {
-      "code": "4689",
-      "name": "ＬＩＮＥヤフー",
-      "kind": "watch",
-      "sector": "情報・通信業",
-      "sector_color": "yellow",
-      "sector_above_sma25_pct": 32.4,
-      "status": "triggered",
-      "current_price": 520.0,
-      "high": 526.8,
-      "low": 515.6,
-      "entry_price": 520,
-      "stop": 498,
-      "take_profit": 565,
-      "distance_pct": 0.0,
-      "conditions_ok": true,
-      "condition_reasons": [],
-      "action": "買い入口520に到達。約定したらOCO 498/565",
-      "source": "yfinance-5m",
-      "asof": "2026-12-03T14:35:00+09:00",
-      "last_notified_status": "triggered",
-      "last_notified_at": "2026-12-03T14:51:27.684856+09:00",
-      "last_near_date": null
-    },
     {
       "code": "8766",
       "name": "東京海上ホールディングス",
@@ -58,21 +28,23 @@
       "sector": "保険業",
       "sector_color": "green",
       "sector_above_sma25_pct": 70.0,
-      "status": "waiting",
-      "current_price": 600.8,
-      "high": 601.6,
-      "low": 593.1,
+      "status": "blocked_waiting",
+      "current_price": 605.0,
+      "high": 605.0,
+      "low": 605.0,
       "entry_price": 590,
       "stop": 567,
       "take_profit": 636,
-      "distance_pct": 1.7976012004664599,
-      "conditions_ok": true,
-      "condition_reasons": [],
-      "action": "買い入口590待ち",
-      "source": "yfinance-5m",
-      "asof": "2026-12-03T14:35:00+09:00",
-      "last_notified_status": "waiting",
-      "last_notified_at": "2026-12-02T16:16:59.882778+09:00",
+      "distance_pct": 2.479338842975207,
+      "conditions_ok": false,
+      "condition_reasons": [
+        "地合いがリスクオフ"
+      ],
+      "action": "条件NG（地合いがリスクオフ）。価格が来ても買わない",
+      "source": "history-close",
+      "asof": "2026-12-03",
+      "last_notified_status": "blocked_waiting",
+      "last_notified_at": "2026-12-03T20:22:05.051838+09:00",
       "last_near_date": null
     },
     {
@@ -81,28 +53,56 @@
       "kind": "watch",
       "sector": "小売業",
       "sector_color": "yellow",
-      "sector_above_sma25_pct": 36.6,
-      "status": "waiting",
-      "current_price": 826.3,
-      "high": 837.3,
-      "low": 822.4,
+      "sector_above_sma25_pct": 41.1,
+      "status": "blocked_waiting",
+      "current_price": 829.0,
+      "high": 829.0,
+      "low": 829.0,
       "entry_price": 800,
       "stop": 776,
       "take_profit": 850,
-      "distance_pct": 3.1828619365244704,
-      "conditions_ok": true,
-      "condition_reasons": [],
-      "action": "買い入口800待ち",
-      "source": "yfinance-5m",
-      "asof": "2026-12-03T14:35:00+09:00",
-      "last_notified_status": "triggered",
-      "last_notified_at": "2026-12-03T12:15:27.954107+09:00",
+      "distance_pct": 3.4981905910735827,
+      "conditions_ok": false,
+      "condition_reasons": [
+        "地合いがリスクオフ"
+      ],
+      "action": "条件NG（地合いがリスクオフ）。価格が来ても買わない",
+      "source": "history-close",
+      "asof": "2026-12-03",
+      "last_notified_status": "blocked_waiting",
+      "last_notified_at": "2026-12-03T20:22:05.051838+09:00",
+      "last_near_date": null
+    },
+    {
+      "code": "4689",
+      "name": "ＬＩＮＥヤフー",
+      "kind": "watch",
+      "sector": "情報・通信業",
+      "sector_color": "green",
+      "sector_above_sma25_pct": 51.1,
+      "status": "blocked_waiting",
+      "current_price": 521.0,
+      "high": 521.0,
+      "low": 521.0,
+      "entry_price": 520,
+      "stop": 498,
+      "take_profit": 565,
+      "distance_pct": 0.19193857965451055,
+      "conditions_ok": false,
+      "condition_reasons": [
+        "地合いがリスクオフ"
+      ],
+      "action": "条件NG（地合いがリスクオフ）。価格が来ても買わない",
+      "source": "history-close",
+      "asof": "2026-12-03",
+      "last_notified_status": "blocked_waiting",
+      "last_notified_at": "2026-12-03T20:22:05.051838+09:00",
       "last_near_date": null
     }
   ],
   "today_actions": [
-    "4689 ＬＩＮＥヤフー：買い入口520に到達。約定したらOCO 498/565",
-    "8766 東京海上ホールディングス：買い入口590待ち",
-    "9831 ヤマダホールディングス：買い入口800待ち"
+    "8766 東京海上ホールディングス：条件NG（地合いがリスクオフ）。価格が来ても買わない",
+    "9831 ヤマダホールディングス：条件NG（地合いがリスクオフ）。価格が来ても買わない",
+    "4689 ＬＩＮＥヤフー：条件NG（地合いがリスクオフ）。価格が来ても買わない"
   ]
 }
