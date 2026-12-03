@@ -366,9 +366,11 @@ def collect_context(slot: str, today: date) -> dict:
     # 日中（昼・引け前）または日中データ取得可能時は5分足解析も実行
     intraday_5m = analyze_intraday_5m(target_codes, today) if slot in ("midday", "preclose", "evening") else {}
 
-    # 指数・地合いサマリ
+    # 指数・地合いサマリ（yfinance一時失敗時は meta.json の regime 値へフォールバック）
     regime_meta = meta.get("regime") or {}
     etf_1306 = daily_px.get("1306.T") or {}
+    if not etf_1306.get("close") and regime_meta.get("close") is not None:
+        etf_1306 = {"close": regime_meta.get("close"), "source": "meta-fallback"}
     etf_1305 = daily_px.get("1305.T") or {}
     n225 = daily_px.get("^N225") or {}
     usdjpy = daily_px.get("JPY=X") or {}
@@ -643,7 +645,7 @@ def generate_ai_briefing(ctx: dict) -> tuple[str, str]:
         "4. **本文全体は必ず750文字以内**に収める（スマホでスクロールせず一目で読める長さ）。\n"
         "5. 数字は率(%)・金額(円)・件数を混ぜずに書く。儲かると断定しない。\n"
         "6. policyにある資金上限・DDブレーキ・決算5日前ルールを必ず尊重する。\n"
-        "7. 入力JSONの事実とWeb検索で確認した最新事実のみを書く。推測で数値を補わない。地合い数値（1306.T・25日線上比率・5日平均など）は常に market の最新値を正とし、台帳の rules 内に書かれた過去の数値と矛盾する場合は market の最新値を優先する（plan_expired が true なら台帳更新の検討も添える）。"
+        "7. 入力JSONの事実とWeb検索で確認した最新事実のみを書く。推測で数値を補わない。地合い数値（1306.T・25日線上比率・5日平均など）は常に market の最新値を正とし、台帳の rules 内に書かれた過去の数値と矛盾する場合は market の最新値を優先する（plan_expired が true なら台帳更新の検討も添える）。positions が空（保有ゼロ）で watchlist が triggered（入口到達）になっただけのときは『入口に到達（指値を出していれば約定確認・未発注なら押し目確認）』と書き、勝手に『約定した』と断定しない。"
     )
 
     user_prompt = (

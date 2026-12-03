@@ -274,6 +274,9 @@ def check_conditions(item, hist, meta, earnings):
     for condition in item.get("conditions") or []:
         if condition == "market_risk_on":
             regime = (meta or {}).get("regime") or {}
+            if regime.get("close") is None and regime.get("sma") is None:
+                # 1306.Tの一時取得失敗でregimeが空のときは強制リスクオフ誤判定を避ける
+                continue
             if not regime.get("risk_on"):
                 ok = False
                 reasons.append("地合いがリスクオフ")

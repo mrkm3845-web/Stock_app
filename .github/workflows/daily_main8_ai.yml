@@ -32,16 +32,47 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: フォールバック判定（schedule起動時のみ・当日AI推奨が完了済みならスキップ）
+        id: guard
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          python3 - <<'PY'
+          import json, os
+          from datetime import datetime, timedelta, timezone
+          today_jst = datetime.now(timezone(timedelta(hours=9))).strftime("%Y-%m-%d")
+          rec_date = ""
+          try:
+              with open("docs/recommendations.json", encoding="utf-8") as f:
+                  rec_date = str((json.load(f) or {}).get("date") or "")
+          except Exception:
+              pass
+          out_path = os.environ["GITHUB_OUTPUT"]
+          if rec_date == today_jst:
+              print(f"当日({today_jst})のAI推奨は既に完了済みのため schedule フォールバックをスキップします。")
+              with open(out_path, "a", encoding="utf-8") as f:
+                  f.write("skip=true\n")
+          else:
+              print(f"当日({today_jst})のAI推奨が未完了(rec_date={rec_date})のためフォールバック実行します。")
+              with open(out_path, "a", encoding="utf-8") as f:
+                  f.write("skip=false\n")
+          PY
+
       - name: Set up Python
+        if: steps.guard.outputs.skip != 'true'
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
       - name: Install dependencies
+        if: steps.guard.outputs.skip != 'true'
         run: |
           pip install pandas==3.0.5 numpy==2.4.6 requests==2.34.2 yfinance==1.7.0 openpyxl==3.1.5 xlrd==2.0.2 pandas_market_calendars
 
       - name: Cache price data
+        if: steps.guard.outputs.skip != 'true'
         uses: actions/cache@v4
         with:
           path: |
@@ -52,6 +83,7 @@ jobs:
             price-cache-${{ runner.os }}-
 
       - name: Run main8 screener with AI analysis
+        if: steps.guard.outputs.skip != 'true'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
@@ -68,12 +100,14 @@ jobs:
           python main8.py $ARGS
 
       - name: 作戦トリガー（AI実行後の確定チェック）
+        if: steps.guard.outputs.skip != 'true'
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
         run: |
           python tools/check_strategy_plan.py --mode eod
 
       - name: コミット＆プッシュ
+        if: steps.guard.outputs.skip != 'true'
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
@@ -92,6 +126,7 @@ jobs:
           fi
 
       - name: 夜のブリーフィング＆CSV催促をDiscordへ送信
+        if: steps.guard.outputs.skip != 'true'
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

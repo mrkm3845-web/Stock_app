@@ -25,6 +25,27 @@
 
 ---
 
+## 2026-12-03
+
+### 1306.T取得失敗時のリスクオフ誤判定防止・夜AI/ブリーフィング二重実行ガード・入口到達の約定断定防止
+- **commit**: この変更（地合いフォールバック＋夜AI重複防止＋到達表現修正）
+- **種別**: バグ修正 / ワークフロー / AIプロンプト
+- **変更**:
+  1. **`main8.py` / `tools/check_strategy_plan.py` / `tools/daily_briefing.py` の地合い取得失敗フォールバック**:
+     - `main8.py` で `fetch_market_regime()` が `None` を返した際、既存の `docs/history/meta.json` の `regime` を引き継ぐ（`stale_fallback: true`）よう修正し、`1306.T` の一時取得失敗で `regime` が空上書きされるのを防止。
+     - `tools/check_strategy_plan.py` の `check_conditions()` で `regime` が空（`close` / `sma` が `None`）のときは強制リスクオフ誤判定を回避。
+     - `tools/daily_briefing.py` で `yfinance` の `1306.T` 取得失敗時は `meta.json` の `regime.close` へフォールバックするよう修正。
+  2. **`.github/workflows/daily_main8_ai.yml` の `schedule` 二重実行防止ガード**:
+     - `weekly_review.yml` と同様に、`schedule` 起動時のみ `docs/recommendations.json` の `date` が当日（JST）と一致していれば既にGAS経由で完了済みとみなして全ステップをスキップするガードを追加。
+  3. **`tools/daily_briefing.py` の「到達＝約定断定」防止**:
+     - `positions` が空（保有ゼロ）で `watchlist` が `triggered` になっただけのときは「入口に到達（指値を出していれば約定確認・未発注なら押し目確認）」と表現し、勝手に約定済みと断定しないようプロンプトへ明記。
+- **根拠・検証**:
+  - 2026-12-03 の夜ブリーフィングが17:21と20:22以降で二重配信され、20:22回では `1306.T` 取得失敗により全監視銘柄が `blocked_waiting`（リスクオフ誤判定）となった事象への対策。
+  - `python -m py_compile main8.py tools/check_strategy_plan.py tools/daily_briefing.py` および `check_conditions` の単体検証（空 `regime` → 誤ブロック回避、実 `risk_on=False` → 正常ブロック）を通過。
+- **影響・ロールバック**:
+  - 夜AI推奨・夜ブリーフィングはGAS定刻起動の1回（GAS未達時のみ `schedule` がフォールバック）に整理され、一時的なYahoo Finance取得失敗によるリスクオフ誤報が再発しなくなる。戻す場合は該当コミットを `git revert`。
+- **関連**: `main8.py` / `tools/check_strategy_plan.py` / `tools/daily_briefing.py` / `.github/workflows/daily_main8_ai.yml`
+
 ## 2026-12-02
 
 ### AI推奨の100株口座適合枠（1,200円以下）統一と、作戦トリガーの当日安値誤発火バグ修正

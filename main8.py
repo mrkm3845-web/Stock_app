@@ -2364,6 +2364,18 @@ def main():
 
     save_to_sqlite(results, date)
     regime = None if OFFLINE else fetch_market_regime()
+    if regime is None:
+        meta_path = os.path.join(HISTORY_DIR, "meta.json")
+        if os.path.exists(meta_path):
+            try:
+                with open(meta_path, "r", encoding="utf-8") as f:
+                    prev_regime = (json.load(f) or {}).get("regime")
+                if isinstance(prev_regime, dict) and prev_regime.get("close") is not None:
+                    regime = dict(prev_regime)
+                    regime["stale_fallback"] = True
+                    print(f">> 地合い: 取得失敗のため前回値を引き継ぎ ({regime.get('close')} vs SMA{regime.get('sma_days')} {regime.get('sma')})")
+            except Exception:
+                pass
     if regime:
         state = "risk-on" if regime["risk_on"] else "risk-off"
         print(f">> 地合い: {state} ({regime['ticker']} {regime['close']} vs SMA{regime['sma_days']} {regime['sma']})")
