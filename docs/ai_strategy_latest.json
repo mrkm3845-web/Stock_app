@@ -1348,69 +1348,60 @@
   },
   "7867": {
     "code": "7867",
-    "rank": 6,
+    "rank": 11,
     "verdict": "watch",
-    "entry_type": "wait",
-    "reason": "過熱度低で悪くないが材料薄く押し目待ちが無難",
-    "news_note": "2026-12-03 ディズニーロルカナ関連発表、株価材料は乏しい / [Web合議] ④委員長: 業績・還元ともに文句なし。需給も適温で、スイングでの上値追いに適した銘柄。",
-    "entry_strategy": "5日線5301近辺の押し目まで待機",
-    "entry_price": 5301,
-    "support": 5072,
+    "entry_type": "breakout_chase",
+    "reason": "低過熱で25日線上の底堅さ。ただし5694円まで距離あり決算前は様子見。",
+    "news_note": "2026-12-04 HOBBY Watch: トミカ新ロゴ43年ぶり刷新、新商品。",
+    "entry_strategy": "5271〜5297円で成行、5297円超え確認で追加。",
+    "entry_price": 5271,
+    "support": 4802,
     "resistance": 5694,
     "tp_price": 5694,
-    "sl_price": 5050,
-    "trailing_plan": "押し目形成後に再評価",
+    "sl_price": 5100,
+    "trailing_plan": "5297超定着でSLを5200へ。5694で半分利確、残り5日線追随。",
     "sector": "その他製品",
     "sector_color": "green",
     "sector_above_sma25_pct": 51.2,
     "sector_n": 82,
-    "committee_verdict": "approve_strong",
-    "catalyst_quality": "strong",
-    "priced_in_risk": "fair",
-    "committee_notes": {
-      "bull": "①材料精査官: 10/29に上方修正、11/10に増配発表。キダルト向け玩具が国内外で爆発的。",
-      "timing": "②需給判定官: 5日騰落ほぼ横ばい。過熱感なく、25日乖離3.9%と安定した上昇トレンド。",
-      "bear": "③リスク審査官: 重大な悪材料未確認。クリスマス商戦の結果待ちとなるが、足元は盤石。",
-      "chair": "④委員長: 業績・還元ともに文句なし。需給も適温で、スイングでの上値追いに適した銘柄。"
-    },
-    "date": "2026-12-03",
-    "updated_at": "2026-12-03T22:25:12",
+    "date": "2026-12-04",
+    "updated_at": "2026-12-04T20:22:56",
     "prompt_version": "2026-11-22-1",
     "news_headlines": [
       {
-        "title": "『勇者指令ダグオン』トイライズ パワーダグオン登場！ファイヤーショベルに変形＆スーパーファイヤーダグオンへ合体！",
+        "title": "車体への照り返しまで考えたリアルな情景「tomica VIEW」のこだわり 「ガソリンスタンド ENEOS」、「たこ焼き屋」など新商品も続々",
+        "source": "hobby Watch",
+        "domain": "hobby.watch.impress.co.jp",
+        "date": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Ya3B6UkY2ZktrNTZrUXhRbkk2NVpBS3JyNklIMkE4WDZNVDJxdFRBUlZjZEtoVkZNaVpWWWRMTDhnSnd4M01Ma2hwM1ZIdktzNVIzbjlwTGdoQVQ1MFc2cHVSR0hZcTg?oc=5"
+      },
+      {
+        "title": "シャープな車体、ゴムのタイヤ表現、「トミカ」の新次元を提示する「トミカプレミアムRacing フェラーリ SF-25」（HOBBY Watch）",
+        "source": "Yahoo!ニュース",
+        "domain": "news.yahoo.co.jp",
+        "date": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DdG5hc01oczc4THczcWMwYUlDTmpIS1ZpcE0ySDM5bE4xeFdYc1BtU05aTU1aZmg1UW95ck05NlBwTzNFRnVTZkY5eU5xQXpCUEcwZnNaeHZrS2xlb014V1h3enVJQk9DQWhDRndLbFplT3QyZGhTMkw3WFZ2Q0k?oc=5"
+      },
+      {
+        "title": "トミカが新ロゴ設定、43年ぶりに刷新したわけ…TOMICA OWNERS MEETING",
+        "source": "Infoseek",
+        "domain": "news.infoseek.co.jp",
+        "date": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA5SGFLR05EWWZJU0Nrcm1pUnpLb1Fyek5QZHFIT01LUXdydnF0VjB0dUstVXJKamVzOGtLTExSV3NxNnV4SEpORDNHVXFmTlBVNVlSQ0VQbWI1TE83SFZDMXB3?oc=5"
+      },
+      {
+        "title": "TOMYTEC「トミカリミテッドヴィンテージ LV デスクトップクルーズ01」登場！ベルトコンベアとLEDで1/64ミニカーのトンネル走行を再現",
         "source": "玩具人 TOY PEOPLE",
         "domain": "toy-people.com",
-        "date": "2026-12-03",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9VajladVZuYm9SZlp2eTJVMnNhZ1JHQ1pTb1UzdjJOcUZMZ1V2bWx3ejRJLWVNNUVoMWJNaUlLR09FeGh6cXNNdG5PenN1MTRv?oc=5"
+        "date": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4WURkcFUydG5HaEhjTVlzbUo2cHZCdlpzd3BkZmlqSmNDSGtQbDBkUlJDNGtCVFk3LWNYM0JVMXQzR01Xd0FuN1VuQ2ZKOVpo?oc=5"
       },
       {
-        "title": "「ディズニーロルカナ 世界選手権2026」 出場選手インタビュー～ニシオカ選手編～",
+        "title": "【バトル攻略コラム】ウィクロスアカデミー ついにハイティとふたせが参戦！サンプルデッキ紹介！",
         "source": "タカラトミー",
         "domain": "takaratomy.co.jp",
-        "date": "2026-12-03",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kdDZuNGNST2FsTzJWQTVkMlRhT3dpdjFkTElZQk9kY0JnT01HY2wyRDNrbGpYeXNrRDdtT19CV3JCa3I4TnVLOUhfTzZoU1RkdTRGMXh0TWdOZTlNSmJETVdBR2owQkFLSWk5ckhfblJFNHpobFFySFhXbw?oc=5"
-      },
-      {
-        "title": "「ディズニーロルカナ 世界選手権2026」 出場選手インタビュー～はやお選手編～",
-        "source": "タカラトミー",
-        "domain": "takaratomy.co.jp",
-        "date": "2026-12-03",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53b1BnODJWYU5Ca3F5Z2VNLUh0UWF2dUZxbmVDTHItZlloYUMyOWxla1VTWjA5WU90eW9tWGRJMlBiWXNHWUZQWjRRTjUtMFUtblJBU3FiS2ZxZ2xmVTlwNFViUTFJSEVUcVZPWUMzMUpaSktSSkVyQ3JPVQ?oc=5"
-      },
-      {
-        "title": "T-SPARK トランスフォーマー Dramatic Capture Series ダイノボットアイランド part3 可動フィギュア",
-        "source": "Howl.Link",
-        "domain": "t.co",
-        "date": "2026-12-03",
-        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE10UHg4cHZqMlZxTjFxdnRYU1BnLXFhcDRkcUwtZmlEMGxscnFIdU43MGhiNjJZUFcyY3Jr?oc=5"
-      },
-      {
-        "title": "世界の子どもたちに、遊びと学びの機会を",
-        "source": "日本ユニセフ協会",
-        "domain": "unicef.or.jp",
-        "date": "2026-12-03",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tOTdPbzdJV19JWjM2NnQ2ZTBBTDg0cUp1dDNwZnlmZDh2NUxROVhTbzkxVmtKaUoxSXVSblZOcFQ5TTM1WS05dGgyS2pWNEMyLXVWTWN3TnlMbWo4WklYQVJjMnhEV0tL?oc=5"
+        "date": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5EZ3hkZEE1SEl1OGFqRHJtM2ZlOXp5b3c1UWJZVXRqdmhBZXN6NWQ0OEEwYUE5b1ZNc3RwOGpJbktYZms1Q2c2X3Q1VFFWS00yUGRLOWo0QkdLV0Z1cG5fd1ZJMlFxdWtKZi1yeEUyYzBvUQ?oc=5"
       }
     ]
   },
@@ -6858,69 +6849,69 @@
   },
   "7272": {
     "code": "7272",
-    "rank": 4,
+    "rank": 2,
     "verdict": "recommend",
     "entry_type": "breakout_chase",
-    "reason": "PER7.9倍と割安・GC直後・連騰で上昇初動",
-    "news_note": "2026-12-03 ジョグ125新色発表、株価材料は薄め要確認 / [Web合議] ④委員長: 実績ベースでの利益超過は明白。増配も追い風で、出遅れ修正の買いを推奨。",
-    "entry_strategy": "現値1844〜5日線1814の押し目で買い",
-    "entry_price": 1844,
-    "support": 1772,
-    "resistance": 1900,
-    "tp_price": 1950,
-    "sl_price": 1770,
-    "trailing_plan": "1900超えでトレール、5日線割れで利確",
+    "reason": "PER7.9倍・PBR1.36倍と割安。低過熱で25日線上、配当2.89%。",
+    "news_note": "2026-12-04 中日BIZ: 本社展示刷新、33年ぶり休日増。MotoGPテスト順調。 / [Web合議] ④委員長: 業績回復が鮮明。需給も軽く、安定した上昇が期待できる。",
+    "entry_strategy": "1816〜1824円で成行、1824円超え確認なら追加。",
+    "entry_price": 1816,
+    "support": 1754,
+    "resistance": 1860,
+    "tp_price": 1900,
+    "sl_price": 1750,
+    "trailing_plan": "1860突破でSLを1816へ。1900手前で半分利確、残り5日線追随。",
     "sector": "輸送用機器",
-    "sector_color": "green",
-    "sector_above_sma25_pct": 52.8,
+    "sector_color": "yellow",
+    "sector_above_sma25_pct": 45.8,
     "sector_n": 72,
     "committee_verdict": "approve",
     "catalyst_quality": "moderate",
     "priced_in_risk": "early",
     "committee_notes": {
-      "bull": "①材料精査官: 11/5に増配発表。3Q累計で通期利益予想を超過しており、再上方修正の期待。",
-      "timing": "②需給判定官: 5日騰落+4%と反発初動。過熱度lowで、ここからの上値追いに優位性あり。",
-      "bear": "③リスク審査官: 4Qが赤字想定となっている保守的な計画が重石。為替変動リスクに注意。",
-      "chair": "④委員長: 実績ベースでの利益超過は明白。増配も追い風で、出遅れ修正の買いを推奨。"
+      "bull": "①材料精査官: 11/6決算で営業益109%増と急回復。通期予想も堅調で配当増額もポジティブ。",
+      "timing": "②需給判定官: 乖離2%台、RSI54と過熱感なし。初動の押し目として絶好のタイミング。",
+      "bear": "③リスク審査官: 重大な悪材料未確認。為替感応度が高く円高進行がリスク。",
+      "chair": "④委員長: 業績回復が鮮明。需給も軽く、安定した上昇が期待できる。"
     },
-    "date": "2026-12-03",
-    "updated_at": "2026-12-03T22:25:12",
+    "date": "2026-12-04",
+    "updated_at": "2026-12-04T20:22:56",
     "prompt_version": "2026-11-22-1",
     "news_headlines": [
       {
-        "title": "JR東海とヤマハ発動機、産学でアプリ開発＝建設中リニア駅、にぎわい創出へ(時事通信)",
-        "source": "Yahoo!ファイナンス",
-        "domain": "finance.yahoo.co.jp",
-        "date": "2026-12-03",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMDFmVmJsX01mTWNXWUwybWNmNGF6UExqY25uV1lTY2MzeC12S1FRNzJ1LV9FcWJneUk1aEE4d2FPVkVwbGMyejEwR2c3RFVCUU1wakpUeGpWX2c3a1NKR1lCcG9aMXR0c2tlcnkybG9RNWdnQWY1ZmRWd3hmM0htLXlEcmxIOUk?oc=5"
+        "title": "850cc新時代へ始動！ヤマハがMotoGPバレンシアテストで順調なスタート",
+        "source": "MotoMegane(モトメガネ)",
+        "domain": "motomegane.com",
+        "date": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYlpCOE5YOUhla1JMODZsRTYtaEJYc1pqajV4VzkyNndKQ0hUSDV3MlVaa3hHVVhBRXRDbVEzclVabUU3QTJQMlRKVHhORXdjMi00emhjamNYUFJUa2xnZWxWVF8xTnRCaC01LWUwcFo4a3RTLUlUN3o0dnhqSkNxR3FPYTRmRlg1Mm9iQ1J0b05neUNUa1E?oc=5"
       },
       {
-        "title": "JOG ONEに新色を設定",
-        "source": "WEB Mr.Bike",
-        "domain": "mr-bike.jp",
-        "date": "2026-12-03",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE52UVdPeWNYR1F3SXRrN0J3U0lfVEgwdjZhNlBWSmNVZFFHaThkWHp4bUlyNEhienh1TkdRQ0Nnd0Vpam9MOGdEWnNmazU?oc=5"
+        "title": "ヤマハ発動機、本社展示スペースを刷新 製品の歴史より伝わる展示に：ニュース",
+        "source": "中日BIZナビ",
+        "domain": "biz.chunichi.co.jp",
+        "date": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9EVHVCaXhaTjJhb2x6RzNxV083X2ItdVlrcnNyVER5ZXRSMElBSzB1azVNNUlQVFY4TVlOcTJtYVdsMUVHcUlqcWREWkZ5S0ZiWDNGSDZiTXRrSjNSbnJj?oc=5"
       },
       {
         "title": "静岡の自動車業界、独自の休日見直し進む ヤマハ発33年ぶり休日増 スズキ、トヨタ稼働日変更：ニュース",
         "source": "中日BIZナビ",
         "domain": "biz.chunichi.co.jp",
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYR0JGMFdLZkpoNXBqX2Jzb2V0TGlKTzhxVnFsZ0ZXS1ltN2ZTN28xZ2FRcEFCZ3lQa1ZUQWFCS1hrcFEzLVgtM0FWc3J2QUNZMXRKYzhabEprajJpaDZj?oc=5"
       },
       {
-        "title": "ヤマハ発、原付二種スクーター「JOG125」27年モデルは全4色、燃費51.9km/L",
-        "source": "Infoseek",
-        "domain": "news.infoseek.co.jp",
-        "date": "2026-12-03",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51OGRhU1JJci0tT3I5N0hZcTlpTElPcUhuZENWNmZoTjczS3drM0RhM1A5SFpwOFZFVVh6d2NyUDlJRjRoa2ZYZEtSOWJDT1FoaG1JODZZcVpxYXpJd3Yw0gFkQVVfeXFMTUllekZJSThyUHZXMXFfYXo1aFFPTFEyaDVMSGVicExheXgwc002elNqNXVBRks5dUI3bjlicE9WVkRYeks3VmN5R3M3QzB3SHU0SC1sNUkyN1FBOG1xSUdDTm5KUA?oc=5"
+        "title": "企業ミュージアム「コミュニケーションプラザ」の特別展",
+        "source": "Digital PR Platform",
+        "domain": "digitalpr.jp",
+        "date": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1qQm8wRnRQVWpYX3EtbGJIY2pHYTgzQnhQaERVU2oyaHBhT2MzR2gxZlNNTGtDMUlHbTZUbWxhQWxtOFE?oc=5"
       },
       {
-        "title": "ヤマハ発、新基準原付「JOG ONE」の27年モデルを1月発売　26万5100円",
-        "source": "Infoseek",
-        "domain": "news.infoseek.co.jp",
-        "date": "2026-12-03",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OWHhKeW8zdzkyRUpPVHhYM0cxZlFKYTc3UzVMR1hzbEtOa0lkUjJKeHo5MmVwRmR1T3lCbXJYRkI1RjZ6dDlGNi1malJqUldEMUlOb0Z4U01MNHFSaDlj0gFkQVVfeXFMTnRPbFUtMEZWOGp1alpmVjdFREhsWmlmSzgwUUpwTzlWTjdkRTJPV1RUOW5UcC1ITi1yQzdqX3E3ci1CQ05CZGRYMXI0a0ItMWZQN3c5eGx2MmFzd2NpSmtKcVZURA?oc=5"
+        "title": "「モノ」から「コト」へ、ヤマハが企業ミュージアムの2階を10年ぶり全面刷新…「6つの挑戦」に見るヤマハDNAとは（レスポンス）",
+        "source": "Yahoo!ニュース",
+        "domain": "news.yahoo.co.jp",
+        "date": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92WnFaNWY2T29XRE1vSThLWl80bGM5a0s4TF82dWFTeHAtU2ZaODM4WWd5T0JVWF92YlpWbzJXejJJYi1BNTZyOF9naE5weFd2WDVYdENxUTJvcm43cnNyZ05rVTZuZDFjMmNpdUJVMXNnbTVhVlZ0ODdxNHp0a0U?oc=5"
       }
     ]
   },
@@ -7158,26 +7149,49 @@
   },
   "8766": {
     "code": "8766",
-    "rank": 15,
-    "verdict": "caution",
-    "entry_type": "wait",
-    "reason": "バフェット死去連想の需給売り、分割後の妙味はあるが方向感待ち",
-    "news_note": "26/12/2 Bloomberg: バフェット氏死去で連想売り、追加出資期待巡り下落",
-    "entry_strategy": "571〜560の支持帯まで待ち、反転確認まで見送り",
-    "entry_price": 571,
-    "support": 560,
-    "resistance": 616,
-    "tp_price": 616,
-    "sl_price": 550,
-    "trailing_plan": "反転確認後に少額、560割れは静観",
+    "rank": 9,
+    "verdict": "watch",
+    "entry_type": "breakout_chase",
+    "reason": "低過熱で25日線上。ただし上値616.5円抵抗、値幅小さく優先度低い。",
+    "news_note": "2026-12-03 東洋経済: 社長インタビュー。保険＋ソリューション戦略。 / [Web合議] ④委員長: 分割後の値ごろ感と安定した業績。ディフェンシブ兼ねて買い。",
+    "entry_strategy": "605円〜607円で成行、577円(5日線)割れは撤退。",
+    "entry_price": 605.1,
+    "support": 577,
+    "resistance": 616.5,
+    "tp_price": 630,
+    "sl_price": 577,
+    "trailing_plan": "616.5突破でSLを605へ。630で半分利確、残り5日線追随。",
     "sector": "保険業",
     "sector_color": "green",
-    "sector_above_sma25_pct": 70.0,
+    "sector_above_sma25_pct": 60.0,
     "sector_n": 10,
-    "date": "2026-12-02",
-    "updated_at": "2026-12-02T20:21:15",
+    "committee_verdict": "approve",
+    "catalyst_quality": "moderate",
+    "priced_in_risk": "fair",
+    "committee_notes": {
+      "bull": "①材料精査官: 11/19決算で中間益7.9%増。政策保有株売却による資本効率向上。",
+      "timing": "②需給判定官: 10/1分割後の需給整理が進み、乖離2.7%と過熱感なく拾い時。",
+      "bear": "③リスク審査官: 委託先での情報漏えい発表(11/27)があるが、業績への影響は限定的。",
+      "chair": "④委員長: 分割後の値ごろ感と安定した業績。ディフェンシブ兼ねて買い。"
+    },
+    "date": "2026-12-04",
+    "updated_at": "2026-12-04T20:22:56",
     "prompt_version": "2026-11-22-1",
     "news_headlines": [
+      {
+        "title": "損保大手3社のM&Aとグループ再編史 SOMPO介護買収・東京海上建設DX・MS&AD生保合併",
+        "source": "RAXUS INC.",
+        "domain": "ma.raxus.inc",
+        "date": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd0pGc1YxLWVOWWstZFo0VGpNdkVzbE4tTFBXQWNFVmpUeEEzLVVLMzRJOWFfcnBicWZ5UjFPTUpKQ2tfWG5SSHhyaE9YSUpLeXBOS2hQS3JidHc0aHl5ajhWQlkzenZ5TjJ6aUJlTWljUVpwS3VzTHlGX09UOHRGbjZpaVI4MEM2dnIwZE9R?oc=5"
+      },
+      {
+        "title": "損害保険トップに聞く 東京海上ホールディングス 小池昌洋社長｢『保険＋ソリューション』で次の10年へ｣",
+        "source": "東洋経済オンライン",
+        "domain": "toyokeizai.net",
+        "date": "2026-12-03",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGVnlNeUR0RGJiYmxYWDVUWGVVQWo3MFZ2dThmLTVnX0IxZVRLeHRkeFZicFFPNjhWNmRnRkt3ZEYxbUF5bERXeFE5SkZ5aHVldG44b25TTHN5VlpjemVV?oc=5"
+      },
       {
         "title": "米コアPCE再加速で利下げ観測に揺れ【今日の市場はどう動いた？】",
         "source": "Yahoo!ファイナンス",
@@ -7189,29 +7203,15 @@
         "title": "NISAの年内枠は12月28日約定まで＞残った成長投資枠、10万円以下で買える大型株は？NTTは100株1万6,900円、15分割の東京海上は5万9,570円(LIMO)",
         "source": "Yahoo!ファイナンス",
         "domain": "finance.yahoo.co.jp",
-        "date": "2026-12-01",
+        "date": "2026-11-30",
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaHZCdDJOdU82YlZvT0JWcVZJQjdnQ1U2ZFc1djVacE8xbGd6X0RtSWhuZTkxYXhNSFNsVWFNVUdIc2ZRVTBJTDk1cUJjV1NOb3ZOYUtZbzBTRm03ODFYSmlld29mdC0xeS00WndCa3QyelBJeDJJMjdaNzlXX2d3N2xPUDJmS3c?oc=5"
       },
       {
-        "title": "＜NISAの年内枠は12月28日約定まで＞残った成長投資枠、10万円以下で買える大型株は？NTTは100株1万6,900円、15分割の東京海上は5万9,570円",
-        "source": "LIMO | くらしとお金の経済メディア",
-        "domain": "limo.media",
+        "title": "【新NISAの残り枠】東京海上は分割で100株89万円台→「5万9570円」に。NTTなど10万円以下の大型株4銘柄（LIMO）",
+        "source": "Yahoo!ニュース",
+        "domain": "news.yahoo.co.jp",
         "date": "2026-11-30",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9CNXVvZHRQUUJQTk14V25aeEhwOUdIWjV2WHNSQUYzWUZTdnY0ZHd5bW44aVp3Tnd5ajYxV1drVFpJT09vMHhWbDV1ZEk?oc=5"
-      },
-      {
-        "title": "日銀総裁が追加利上げ判断示唆、金利敏感株に思惑【今日の市場はどう動いた？】",
-        "source": "Yahoo!ファイナンス",
-        "domain": "finance.yahoo.co.jp",
-        "date": "2026-11-30",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91THV0R2tsU1VUdWRtd0VMd3p6c25YV3Zmc3lCVGx2LTNyMkJ6dmNsZkRCQWpGZmZxcDY3aXJCV2VJdVlJZXVISnhFX3dOZkxpcE4xUzYwZkJpcEtGVDRUM1RxbXA?oc=5"
-      },
-      {
-        "title": "東京海上だけ増益、SOMPOは4割減…損保3社決算で見えた「政策株ゼロ」後の残酷な選別 ｜FinTech Journal",
-        "source": "ビジネス+IT",
-        "domain": "sbbit.jp",
-        "date": "2026-11-28",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JUktZaWpqczM3d1ZsRE9HVURJZnpiZTFjTHc3YzUxaWJQcXlyLW1XVkpRcGtxajV4VEJsbUYzR3YyTUpaMFFEQlNuN0ItakE?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EcVdOTkZqWTdfNEE2ZkhXZ21GVnFPZ0kwcjZqaGwzZDZudWdIc1hGMEI2SEItNUxRcm92ZjVHMmRpb1MtbDV2VFltMTNab2h4dXN1bkhOdnpFQUg0VDEtVUVQMlA3dnRpdTZuUUFqclV4SERyUFk2UnhUY2FjOTA?oc=5"
       }
     ]
   },
@@ -7388,35 +7388,49 @@
   },
   "7832": {
     "code": "7832",
-    "rank": 1,
+    "rank": 3,
     "verdict": "recommend",
     "entry_type": "breakout_chase",
-    "reason": "過熱度低・5日押し目・目標株価引上げで再上昇狙い",
-    "news_note": "2026-12-03 東海東京が目標株価引上げ、ガンダム万博展示も / [Web合議] ④委員長: 大幅上方修正後の調整を経て、需給は良好。スイングの買い場として高く評価する。",
-    "entry_strategy": "現値〜5日線7286の浅い押し目で買い、7558超え追加",
-    "entry_price": 7228,
-    "support": 6856,
+    "reason": "低過熱で25日線上の押し目圏。下ヒゲ厚く、資金シフトの受け皿。",
+    "news_note": "2026-12-04 日経: AI・半導体株から資金シフト。万博ガンダム頭部展示。 / [Web合議] ④委員長: 修正後の期待値調整が完了。IPの強さを背景にリバウンド狙い。",
+    "entry_strategy": "7135〜7180円で成行、7251円(5日線)回復で追加。",
+    "entry_price": 7135,
+    "support": 6905,
     "resistance": 7558,
-    "tp_price": 7550,
-    "sl_price": 6850,
-    "trailing_plan": "7558超えで建値+、5日線割れで半分利確",
+    "tp_price": 7558,
+    "sl_price": 6900,
+    "trailing_plan": "7251超定着でSLを7100へ。7558突破なら7800目標、5日線追随。",
     "sector": "その他製品",
     "sector_color": "green",
     "sector_above_sma25_pct": 51.2,
     "sector_n": 82,
-    "committee_verdict": "approve_strong",
-    "catalyst_quality": "strong",
+    "committee_verdict": "approve",
+    "catalyst_quality": "moderate",
     "priced_in_risk": "fair",
     "committee_notes": {
-      "bull": "①材料精査官: 11/10に通期経常を17%上方修正。ガンダム等のIP好調で構造的な成長が継続。",
-      "timing": "②需給判定官: 5日騰落マイナスで過熱感なし。25日乖離5%台と適温で、押し目買いの好機。",
-      "bear": "③リスク審査官: 不正アクセス被害の報告があるが、業績への致命的影響は現時点で確認されず。",
-      "chair": "④委員長: 大幅上方修正後の調整を経て、需給は良好。スイングの買い場として高く評価する。"
+      "bull": "①材料精査官: 11/10上方修正。トイホビー55%増益と強力。デジタル事業の底打ちが鍵。",
+      "timing": "②需給判定官: 5日騰落マイナスで調整済み。過熱度lowの押し目圏で拾いやすい。",
+      "bear": "③リスク審査官: 下期計画が上期比で慎重な点に注意。重大な悪材料は未確認。",
+      "chair": "④委員長: 修正後の期待値調整が完了。IPの強さを背景にリバウンド狙い。"
     },
-    "date": "2026-12-03",
-    "updated_at": "2026-12-03T22:25:12",
+    "date": "2026-12-04",
+    "updated_at": "2026-12-04T20:22:56",
     "prompt_version": "2026-11-22-1",
     "news_headlines": [
+      {
+        "title": "バンダイナムコHD株が下げ幅縮小 AI・半導体株から資金シフト",
+        "source": "日本経済新聞",
+        "domain": "nikkei.com",
+        "date": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ialhVc3JnTXlxVk9CZVJTSXJtRGQ1VU1ZVDFEZ3EzbWppNjFnY1FrTWVIV0ZTblEtcnROZkxGQlM3S1BCb1UzSEV3UFFBdjZrR24wUG1leGdheDBwT2Q4YS1MLWVXU2xyNy1aYQ?oc=5"
+      },
+      {
+        "title": "(株)バンダイナムコホールディングス【NCBDY】：株価・株式情報",
+        "source": "Yahoo!ファイナンス",
+        "domain": "finance.yahoo.co.jp",
+        "date": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1HYWcwZTlQQXA1MElGSk9tVmVNV3RVMnhDMXotV2o5eElEMlUxZE5RelBnMDRRTWlOZXpseTNpalNzb2tJeVNsWlZ0WVFnRUFS?oc=5"
+      },
       {
         "title": "12月4日より大阪・関西万博で展示した実物大ガンダム像の頭部が大阪・ルクア サウスで展示！「お披露目セレモニー」レポート",
         "source": "GUNDAM Official Website",
@@ -7437,20 +7451,6 @@
         "domain": "finance.yahoo.co.jp",
         "date": "2026-12-02",
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQem5KUmF1VnNPYnpxbHo5OUU1Z3RTY3J5X0gyVTRzdzU2UmNTQVpxdHppQUxLb2J5SEpBdUVSX2tmUlBSaFBEaXVLOVRncXI1QXhuSm55WXlSb2N4WVdwZGpkQVZoeUtLSEtuMGszZmhBOWUxWDJqQ1ZnSXpoeDhxYWt3dXdYa2c?oc=5"
-      },
-      {
-        "title": "【ゲームエンタメ株概況(12/2)】目標株価引き上げのバンナムHDとスクエニHDは一段高 後場に入ってプラ転銘柄が増加",
-        "source": "Yahoo!ファイナンス",
-        "domain": "finance.yahoo.co.jp",
-        "date": "2026-12-02",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbTluUTNnMUFzVXRWSDd4R19OeHhiUkFHS2didzVHeWNMNk45MnQzVlp1RkVsaUxBRDNXdExYUS02Slhrc0ZFRFRVdk5OakJVMm9POXRUQzMwQ29zLU1PaVgwdU94dlBYS1N0ODQzQ0p5NElhUGx2OHdYQ0tWcFdTOWtDOFdqNm8?oc=5"
-      },
-      {
-        "title": "【ゲームエンタメ株前場(12/2)】小安く推移していたバンナムHDとスクエニHDが前引け前にプラスに転じる(gamebiz)",
-        "source": "Yahoo!ファイナンス",
-        "domain": "finance.yahoo.co.jp",
-        "date": "2026-12-02",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbWdqY3J2ZXF6U3Yxb0N3NVp6RGs5X0pzakR3WTlURG9RazBsWWFhZVNrWFl5WkFzdENHUkR4bGo5TG5tNFRfbFJtb3VOam45a1BVUVY2U0hFQ1RBUk56SUp6eDJVTC1aMjFaSV9iTzRfZ3hUdTVoQzJfekFLbW5yeVZnSUR5LW8?oc=5"
       }
     ]
   },
@@ -8034,33 +8034,24 @@
   },
   "6532": {
     "code": "6532",
-    "rank": 7,
+    "rank": 14,
     "verdict": "caution",
-    "entry_type": "pullback_wait",
-    "reason": "RSI77・4連騰・高値圏でイナゴ高値掴み警戒",
-    "news_note": "2026-11-27 上場来高値更新、材料は過熱を裏付ける / [Web合議] ④委員長: 材料は良いが、足元の株価は過熱。深い押し目を待つべき局面と判断。",
-    "entry_strategy": "5日線14098までの押し目限定、深追い禁物",
-    "entry_price": 14098,
-    "support": 13747,
-    "resistance": 14600,
-    "tp_price": 14600,
-    "sl_price": 13500,
-    "trailing_plan": "5日線14098割れで即撤退",
+    "entry_type": "wait",
+    "reason": "RSI78.2・5連騰で過熱moderate。14306円(5日線)までの押し目待ち。",
+    "news_note": "2026-11-27 株探: 上場来高値更新。ゴルフ記事は材料外、要確認。",
+    "entry_strategy": "14306円まで待つ。",
+    "entry_price": 14306,
+    "support": 13941,
+    "resistance": 15140,
+    "tp_price": 15140,
+    "sl_price": 13900,
+    "trailing_plan": "15140突破でSLを14500へ。15140で半分利確、残り5日線追随。",
     "sector": "サービス業",
     "sector_color": "yellow",
-    "sector_above_sma25_pct": 45.6,
+    "sector_above_sma25_pct": 45.0,
     "sector_n": 318,
-    "committee_verdict": "hold_watch",
-    "catalyst_quality": "moderate",
-    "priced_in_risk": "priced_in",
-    "committee_notes": {
-      "bull": "①材料精査官: 10/15発表の上期利益28%増。コンサル需要は旺盛で成長性は維持。",
-      "timing": "②需給判定官: 25日乖離14.5%、RSI77と明確に過熱。短期的な調整リスクが高い。",
-      "bear": "③リスク審査官: 需給の過熱が最大のリスク。押し目なしの急騰で、高値掴みの懸念あり。",
-      "chair": "④委員長: 材料は良いが、足元の株価は過熱。深い押し目を待つべき局面と判断。"
-    },
-    "date": "2026-12-03",
-    "updated_at": "2026-12-03T22:25:12",
+    "date": "2026-12-04",
+    "updated_at": "2026-12-04T20:22:56",
     "prompt_version": "2026-11-22-1",
     "news_headlines": [
       {
@@ -8078,25 +8069,18 @@
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NZXh2SVNjRU15TFJvSWxuQ29PcmVUTlRTSkV4Z3AxcmZfZTdvazlxUWdwd1M5VmhSYWxnMmJYS2pmaUhDU1BXTWRidEJldDl4OVE1VmxlNElpRms?oc=5"
       },
       {
-        "title": "【アナリスト予想】ベイカレント、27年2月期経常予想。対前週0.4%上昇。(アイフィス株予報)",
-        "source": "Yahoo!ファイナンス",
-        "domain": "finance.yahoo.co.jp",
-        "date": "2026-11-27",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbHpndEF4UVNiZEhPNFBoaEItU0NYMWkwbHBBY1QwZUdTMWdubzlTeVBKQVFrZ05Yby1CRURmbzBpelkxVDZUZk0zS3VoallQaUlMczBPWVluYzMtUE1fUjRMRG1kOG91U3NGVXdPTGpULWhjT3JPUFpqcGpDcF9PN0hWNHZEamc?oc=5"
-      },
-      {
-        "title": "【アナリスト評価】ベイカレント、レーティング中立に引下げ、目標株価13,000円に引上げ（日系中堅証券）(アイフィス株予報)",
-        "source": "Yahoo!ファイナンス",
-        "domain": "finance.yahoo.co.jp",
-        "date": "2026-11-27",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ0YwSFhzaDZlTXJiWTlYYVk5TkhrZm53V0hhRFQzUS0xaHJodUxxbl9pcURSQXlOR2ZZQWpJWUJJaHJyM3RlWGhPOVFhU0pITU1PcFdoZ29XQ0pSVGNsWWktMERpOG90eFZNS2pNRUlSWlRtWC1UbHNTRUU4S3ZiSWxTM3lWM0E?oc=5"
-      },
-      {
         "title": "本日の【上場来高値更新】 ハウス食Ｇ、ベイカレントなど19銘柄(株探ニュース)",
         "source": "Yahoo!ファイナンス",
         "domain": "finance.yahoo.co.jp",
         "date": "2026-11-27",
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQjlUaVBpMWdHa0FBenMybWVtb1NmaFltNFhPYUJ2ek8zS3VqV0dmbk1UWllXajlFQzJmcFlNcW9WNUZETzJIdGFtcUxibEd5U3FHalF3dEtic0NLeGpIU3VxYlhPdDQ2MDVSTl9LOWNwalNkRFhDX2ktbXFiWDFhRld2Q3I3X1U?oc=5"
+      },
+      {
+        "title": "「専門性より柔軟性」 ベイカレントや山岡家、人材戦略が呼ぶ株高",
+        "source": "日本経済新聞",
+        "domain": "nikkei.com",
+        "date": "2026-11-25",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBidzhUMkNlNFY1WkpXYmtueTlUZ3ppMFBrSm4xeXEwMmJPODFLcjlsNjJyLTkydkNlZmItR3l3QTE1Q1BVTXBtbDRqZGFOeDhhNnZWSE5MODYxNmF4V0dwZUZiajhDTXVwT3FXNQ?oc=5"
       }
     ]
   },
@@ -8229,33 +8213,69 @@
   },
   "2121": {
     "code": "2121",
-    "rank": 3,
+    "rank": 6,
     "verdict": "watch",
-    "entry_type": "breakout_chase",
-    "reason": "RSI56で過熱薄く、PER12倍・配当4.7%と割安。4160突破で上昇加速。 / 業種が赤（25日線上23.8%・328銘柄）のため推奨から外す",
-    "news_note": "2026-11-19 電波タイムズ: 会話AIロボRomi初のオリジナルアニメ公開",
-    "entry_strategy": "4160突破で成行、4066割れは損切",
-    "entry_price": 4160,
-    "support": 4066,
-    "resistance": 4160,
-    "tp_price": 4400,
-    "sl_price": 3980,
-    "trailing_plan": "4250超で建値、5日線割れ撤退",
+    "entry_type": "pullback_wait",
+    "reason": "PER12倍・配当4.69%で割安。ただし4140円抵抗目前で押し目待ち。",
+    "news_note": "2026-12-04 毎日: MIXIとHR高等学院がAI開発ゼミ開始。 / [Web合議] ④委員長: 需給は悪くないが、スイングで狙うべき強いカタリストが不足。",
+    "entry_strategy": "3949〜4040円まで待つ。",
+    "entry_price": 4040,
+    "support": 3949,
+    "resistance": 4140,
+    "tp_price": 4300,
+    "sl_price": 3860,
+    "trailing_plan": "4140突破でSLを4050へ。4300で半分利確、残り5日線追随。",
     "sector": "情報・通信業",
-    "sector_color": "red",
-    "sector_above_sma25_pct": 23.9,
-    "sector_n": 327,
-    "sector_blocked": true,
-    "date": "2026-11-19",
-    "updated_at": "2026-11-20T04:32:53",
-    "prompt_version": "2026-11-16-1",
+    "sector_color": "green",
+    "sector_above_sma25_pct": 57.6,
+    "sector_n": 328,
+    "committee_verdict": "hold_watch",
+    "catalyst_quality": "weak",
+    "priced_in_risk": "fair",
+    "committee_notes": {
+      "bull": "①材料精査官: 11/6半期報告書提出。目立った新規材料に乏しく、既存事業の維持が主。",
+      "timing": "②需給判定官: 5日騰落3.5%と反発気味だが、トレンドを決定づける材料不足。",
+      "bear": "③リスク審査官: 重大な悪材料未確認。モンスト依存からの脱却が依然課題。",
+      "chair": "④委員長: 需給は悪くないが、スイングで狙うべき強いカタリストが不足。"
+    },
+    "date": "2026-12-04",
+    "updated_at": "2026-12-04T20:22:56",
+    "prompt_version": "2026-11-22-1",
     "news_headlines": [
       {
-        "title": "MIXI、会話AIロボット「Romi」初のオリジナルアニメ公開",
-        "source": "電波タイムズ",
-        "domain": "dempa-times.co.jp",
-        "date": "2026-11-19",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MbHpOSE91dWY4czNoWUFvSnFQaUxLRHMyemJua212UVN2d2p4dm43VkVsdGVNNjFjRkJ3aUtUcTBoMEEzOFZlc1lybkxiYnBOZ0MyYktydWM1Zlk?oc=5"
+        "title": "プレスリリース：HR高等学院、MIXIとAIを活用したプロダクト開発ゼミを開始（PR TIMES）",
+        "source": "毎日新聞",
+        "domain": "mainichi.jp",
+        "date": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wcHJHRXRCdlZtTFlDSERwa0VzNVRiRnVXelVxOTZrSzlGejdUOVgxS1pPYUpDUjhSN3RKdUQ3VUtwVWxCYm9VS1FIeWZ6UFpkd0c1bDZGNGhHRHk3MkxFQ2Nxd2MwaEp2?oc=5"
+      },
+      {
+        "title": "“初恋が殺しにやってきた”新作TVアニメ「メラ×デス 死神と僕の異常な恋」OP主題歌は、Midnight Grand Orchestraの「初となるフィーチャリングアーティストを迎えた楽曲」に決定！ | 株式会社MIXIのプレスリリース",
+        "source": "PR TIMES",
+        "domain": "prtimes.jp",
+        "date": "2026-12-03",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81aGdMQUFxM3kxZjVzV3lHYkR1TGlhemVteEs2al9SemhvU0ZtMDdKODlYUTJRbFRhQldrMFlwT1RVaVg5bURmUXZGM1pFMWwzX2t0UVllSXpQeEFuWnR6TWxwOGNFYnJEbEE?oc=5"
+      },
+      {
+        "title": "MIXI、CDP2026「気候変動」「水セキュリティ」の両分野で「B」スコアを獲得",
+        "source": "株式会社MIXI",
+        "domain": "mixi.co.jp",
+        "date": "2026-12-03",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1eVZvLXVPQmJ3NGxlSDZMbWxENFRHQWk3SUY3Q1E3VHZOem1MOXZQaXlhdzl2YUZZS0N3NU9VSVhzMF9XSkRGZm5PdjYzZ3FUUkE?oc=5"
+      },
+      {
+        "title": "『ラタタン』のTVTがMIXIから2億円を調達―IP展開に向け事業提携も検討",
+        "source": "Game*Spark",
+        "domain": "gamespark.jp",
+        "date": "2026-12-02",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oN1VkZmo5TE1mUHB4a21lUHlOcDJfZVI1QnF1LWhuS2lrQ3dxQVl6SWJwWU1EM0dSUG0xUkpMR3hCZDZudk1kQ1hfbThtMFhIYkd2RVQ5a3hnUHVvcWFpVGxCeC0yUQ?oc=5"
+      },
+      {
+        "title": "AIは本当に「若手の成長機会」を奪ったのか？ MIXI・CAIOが説く“下積み消失時代”の学び方",
+        "source": "転職サイト「type」",
+        "domain": "type.jp",
+        "date": "2026-12-02",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ScThCZkRnQzF4QTh4emQtNmtBTGZLekNtRDN2ZVFGODc2eERvNDhWQXhIUzVTdmJpelNPX3k0NmNRck9HeEw1Zg?oc=5"
       }
     ]
   },
@@ -8379,60 +8399,69 @@
   },
   "4502": {
     "code": "4502",
-    "rank": 13,
+    "rank": 8,
     "verdict": "watch",
-    "entry_type": "wait",
-    "reason": "低過熱・カップだがPER高、押し目待ち",
-    "news_note": "2026-11-27 アナリスト経常予想2.1%上昇、パイプライン自信",
-    "entry_strategy": "6918〜7000円の押し目を監視",
-    "entry_price": 6918,
-    "support": 6918,
-    "resistance": 7480,
-    "tp_price": 7600,
-    "sl_price": 6800,
-    "trailing_plan": "7480突破で追随、5日線割れ撤退",
+    "entry_type": "pullback_wait",
+    "reason": "低過熱で年初来高値圏。ただ7499円抵抗とRSI68で押し目待ち。",
+    "news_note": "2026-12-03 日経: 武田が年初来高値。アジア流通大手と提携。 / [Web合議] ④委員長: 材料は豊富だが、足元の過熱感が強い。CMD後の反応を確認したい。",
+    "entry_strategy": "7256円(5日線)まで待つ。",
+    "entry_price": 7256,
+    "support": 7100,
+    "resistance": 7499,
+    "tp_price": 7800,
+    "sl_price": 7000,
+    "trailing_plan": "7499突破でSLを7300へ。7800で半分利確、残り5日線追随。",
     "sector": "医薬品",
     "sector_color": "green",
-    "sector_above_sma25_pct": 57.9,
+    "sector_above_sma25_pct": 76.3,
     "sector_n": 38,
-    "date": "2026-11-30",
-    "updated_at": "2026-12-01T09:07:37",
+    "committee_verdict": "hold_watch",
+    "catalyst_quality": "moderate",
+    "priced_in_risk": "priced_in",
+    "committee_notes": {
+      "bull": "①材料精査官: 10/29上方修正。新薬オーゼイフル米国発売(11/12)など進展。",
+      "timing": "②需給判定官: 乖離6.5%超、RSI68と過熱圏。材料出尽くし感もあり調整警戒。",
+      "bear": "③リスク審査官: 12/11に投資家説明会(CMD)を控え、内容次第で乱高下リスク。",
+      "chair": "④委員長: 材料は豊富だが、足元の過熱感が強い。CMD後の反応を確認したい。"
+    },
+    "date": "2026-12-04",
+    "updated_at": "2026-12-04T20:22:56",
     "prompt_version": "2026-11-22-1",
     "news_headlines": [
       {
-        "title": "武田薬品工業[4502]：第150期中間期 事業活動のご報告 2026年11月30日(適時開示) ：日経会社情報DIGITAL",
+        "title": "武田薬品、アジア流通大手と提携—３カ国で医薬品供給を強化",
+        "source": "Jakarta Nippo",
+        "domain": "jakarta-nippo.com",
+        "date": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5OWXhuVEJDdURGaVdrdzRmdDltcUlWM0dyeFFwZHVlYkZZWnp3a0Jxb1hHSXkwa2huckVwUWtPaUx6QkUzdDFrZmxsdjU?oc=5"
+      },
+      {
+        "title": "武田薬品工業株が年初来高値 米ヘルスケア株の上昇が追い風との見方",
         "source": "日本経済新聞",
         "domain": "nikkei.com",
-        "date": "2026-11-30",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83RjI1aUFjMWlPd3J3Z2NSd01FenU5QjJCZk5fb1ZCdUk4bU1kLUh2SFFieTVsZTlvWGZXRnhydG1kcFQ4ckw2bG5VNzl6V1RYeERic29sM0Q3NDhPTTFIMHV1YnZZR1hTaVE?oc=5"
+        "date": "2026-12-03",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80YjFwaEtjTldsTlFJWGJuZ0d2QTdhR29jazVtWWVjSW5ZR2xBeEpsb2x1dk53enFOZmtvTFpUaGwtTDI4VnA4Q0dhTDl3dTVyc2lHQTdPc1kwcV9GUFFPNlpsU0FOZWNsdEo3Vw?oc=5"
       },
       {
-        "title": "【アナリスト予想】武田薬品工業、27年3月期経常予想。対前週2.1%上昇。(アイフィス株予報)",
-        "source": "Yahoo!ファイナンス",
-        "domain": "finance.yahoo.co.jp",
-        "date": "2026-11-27",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQc0xIdWRJS3FkdUxmT0s0S0lWWGN5QkhKU0VtaHc2SWJyMVIxU3U5X0g0SWZZSzNUNC0zZjM2RWc2STkyVTZUcmdyNUNEbER2V0VkbWZMeFNlaGZfbHh6Y0MzYlp5Q2kwT0tIRU5LQzdNam5VdEpLWllJZG1OblU5ZDVoenlxWWs?oc=5"
+        "title": "武田など3社、ゲーム取り入れたリハビリ支援システム 都内で試験販売",
+        "source": "日本経済新聞",
+        "domain": "nikkei.com",
+        "date": "2026-12-02",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fYW5IZHNvR3JvdGF2bE5kcGNCRV9qbnRtZUdVeGx2Z2h0c3Y2T0doczhmMXN5OWhSWk51RUlVWHcwY0UtSUY2V1J3d1BXbHF3NXZyUldYS2k4ZTRZcWRnYjhEaFpTTU9fMUtPTg?oc=5"
       },
       {
-        "title": "オレキシン創薬、さらなる疾患へ 武田、オーゼイフルの薬効に自信 | 日刊薬業 - 医薬品産業の総合情報サイト",
+        "title": "MindMaze、酒井医療との連携でリハビリサポートシステムのパイロット販売開始 武田薬品",
+        "source": "医薬通信社",
+        "domain": "iyakutsushinsha.com",
+        "date": "2026-12-02",
+        "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQcXdkV2FnZ1dQRC03T1JiQnUyOTZ0N3JOZ3BieUstNTlzOWV5UzVTUjROSURPQW1mQl81SjdXZlFtZTBXWFpwbldjYXQ3WExZSEg4NVB6M3k3MlVLTHlIVVN6bVc5UjFrOGtucU5VejVkLUgySF9BckN3bUVKOGMxYVhiN0JfVTNuQlExdGFkQWFBaUV5WDNPclRvRGk4NkNLdW1zU25neHY3anNBWWVTa3d0dUZsVXA0ZTNaUUtWSTItbXhYLURIa1BkRktnMlU2LW9xQy1FMFVMQW81QmFZdzlQX3ZYRFl3dTlzZFBLNFh1UUl5MV9rM3ZnaFJocGJlWGVMOFJTYkxYeGo0aE9OVVo4NWhRbURHOEpId2pRMlgwRG5LZ2k3eVgxMFBKdF9iNzVvazMxRWVQemU3NDJKbndDOGNUTWc0M0JqOS1LV1pTZ1BYRUNyZg?oc=5"
+      },
+      {
+        "title": "サイエンス＆テクノロジー委を設置 武田薬品、担当部門に助言 | 日刊薬業 - 医薬品産業の総合情報サイト",
         "source": "日刊薬業",
         "domain": "nk.jiho.jp",
-        "date": "2026-11-27",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1TanNWQUtXZ2RkdF8zWE5oU1FtNFEycF92SWRDdmsyWVpTSmRmb1RoYm1ySHVjUzV5SEFVaWM4Y2poaWhOa1dBeg?oc=5"
-      },
-      {
-        "title": "武田薬品工業－みずほが目標株価引き上げ 中長期のHorizon2を評価する局面入り〔DZH 個別株情報〕(時事通信)",
-        "source": "Yahoo!ファイナンス",
-        "domain": "finance.yahoo.co.jp",
-        "date": "2026-11-27",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcmMxRjBIcnNoYmRrYldZdXdwT0Mxc3hycFBqMzlUeVBmQTBveFVvdnF2aDR0WGJqdkR5MEdJamg5Sm5Ta2VRT0RCSzlwTzVLUzdpdWxPNHM4VHlyLXo3bGVwVndLdnFjd3FvMDY3ZlA3c1M2Tjh3a3RUSGdrWlVWYUFTQWRqNlE?oc=5"
-      },
-      {
-        "title": "Chordia Research Memo（2）：武田薬品工業からスピンアウトし、低分子化合物の抗がん薬開発を進める",
-        "source": "ｄメニューニュース",
-        "domain": "topics.smt.docomo.ne.jp",
-        "date": "2026-11-27",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeVRJMzljbWI4QUcyWG5SNmRkb1FlV2c1ZktPZGltTjd0UUN4cHpwYmlaeXVYZVBCY0hHdlMxOFIwMGVNeGhwVy1FUUFlemJtS1V6ZHJqcUhuT0Fka2dNT2lBbUVTQkYzLXJGRkRBejdJSHQwNTF3emRISEY1SVNOMmkyMDNmR21QRVZtedIBjAFBVV95cUxPeVRJMzljbWI4QUcyWG5SNmRkb1FlV2c1ZktPZGltTjd0UUN4cHpwYmlaeXVYZVBCY0hHdlMxOFIwMGVNeGhwVy1FUUFlemJtS1V6ZHJqcUhuT0Fka2dNT2lBbUVTQkYzLXJGRkRBejdJSHQwNTF3emRISEY1SVNOMmkyMDNmR21QRVZteQ?oc=5"
+        "date": "2026-12-01",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5SMGFMMW9lQldmdUZHV3NTSkduS3ZjMkFtdkpwbUY4YnlxY1JWY1BKdk5EaFlaTDRURHh0aFdOZTlkOTFHZnlWYg?oc=5"
       }
     ]
   },
@@ -8528,69 +8557,69 @@
   },
   "6869": {
     "code": "6869",
-    "rank": 8,
-    "verdict": "watch",
-    "entry_type": "wait",
-    "reason": "低過熱で上昇、決算と子会社売却検討",
-    "news_note": "11/25ライフサイエンス見直し、子会社売却検討 / [Web合議] ④委員長: 業績修正はポジティブだが、株価は既に反応済み。需給の過熱感が引くのを待つのが賢明。",
-    "entry_strategy": "2158近辺まで待つ",
-    "entry_price": 2203,
-    "support": 2158,
+    "rank": 5,
+    "verdict": "recommend",
+    "entry_type": "breakout_chase",
+    "reason": "低過熱で4連騰も乖離小さく、目標引き上げと大量保有増加。",
+    "news_note": "2026-12-03 変更報告書でブラックロック保有増加。野村が目標株価引き上げ。 / [Web合議] ④委員長: 大手機関の買い増し判明は強力な需給シグナル。強気で臨む。",
+    "entry_strategy": "2205〜2227円で成行、2161円(5日線)近辺の押し目も可。",
+    "entry_price": 2205.5,
+    "support": 2113,
     "resistance": 2227.5,
-    "tp_price": 2400,
-    "sl_price": 2100,
-    "trailing_plan": "2227突破で追随、2158割れ撤退",
+    "tp_price": 2350,
+    "sl_price": 2113,
+    "trailing_plan": "2227突破でSLを2180へ。2350で半分利確、残り5日線追随。",
     "sector": "電気機器",
-    "sector_color": "red",
-    "sector_above_sma25_pct": 14.4,
+    "sector_color": "green",
+    "sector_above_sma25_pct": 58.4,
     "sector_n": 202,
-    "committee_verdict": "hold_watch",
+    "committee_verdict": "approve",
     "catalyst_quality": "moderate",
-    "priced_in_risk": "priced_in",
+    "priced_in_risk": "fair",
     "committee_notes": {
-      "bull": "①材料精査官: 2Qで減損計上も米州好調で通期上方修正。AI活用診断など新領域への投資も積極的。",
-      "timing": "②需給判定官: RSI69.4と過熱圏に接近。上方修正は概ね織り込まれ、目先は材料出尽くしの感。",
-      "bear": "③リスク審査官: 子会社の減損損失計上など、一部事業の立ち上げ遅れが懸念材料。",
-      "chair": "④委員長: 業績修正はポジティブだが、株価は既に反応済み。需給の過熱感が引くのを待つのが賢明。"
+      "bull": "①材料精査官: 11/10上方修正。ブラックロックが12/3に買い増し報告(6.14%)。",
+      "timing": "②需給判定官: 乖離5%だが機関の買いが下支え。押し目があれば積極的に狙いたい。",
+      "bear": "③リスク審査官: 11月に減損計上済みだが、通期修正で織り込み済み。",
+      "chair": "④委員長: 大手機関の買い増し判明は強力な需給シグナル。強気で臨む。"
     },
-    "date": "2026-11-27",
-    "updated_at": "2026-11-28T05:01:00",
+    "date": "2026-12-04",
+    "updated_at": "2026-12-04T20:22:56",
     "prompt_version": "2026-11-22-1",
     "news_headlines": [
       {
-        "title": "シスメックス決算、ライフサイエンス分野見直しで関連子会社の売却も検討",
-        "source": "日経バイオテクONLINE",
-        "domain": "bio.nikkeibp.co.jp",
-        "date": "2026-11-25",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xY1oyanNPdE91WG1zQUxhSlFjLVpkbXVIZ19sSkptdXlJSHNOWHFmNUxnNndyeUZSdzc3d3pJandvSXU3U1ZFdDVqQUN4MDc5MWx4VW1TNkhJTXJ1Ym1QN2tCY0pLQQ?oc=5"
+        "title": "ブラックロック・ジャパン株式会社とアペリオ・グループ・エルエルシー(Aperio Group, LLC)他10者がシスメックス株式会社＜6869＞株式の変更報告書を提出（保有増加）",
+        "source": "Excite エキサイト",
+        "domain": "excite.co.jp",
+        "date": "2026-12-03",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNbzJpVXVHbEt4c3laY3pzcTVldzNIRlI2MTc4Y2FiSFl5NTROZFhCcWI5cllBX3E0VS1hVHVXbWltakFyeUNxQWwzWmtNVUQzTnJYRU1OZVREWFVjM1YybnVpc2VFUktXNnc?oc=5"
       },
       {
-        "title": "【アナリスト予想】シスメックス、27年3月期経常予想。対前週1.6%上昇。(アイフィス株予報)",
+        "title": "シスメックス－野村が目標株価引き上げ 事業ポートフォリオの見直しは途上〔DZH 個別株情報〕(時事通信)",
         "source": "Yahoo!ファイナンス",
         "domain": "finance.yahoo.co.jp",
-        "date": "2026-11-24",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQmd0VnhRU21qNjY3UUN0OU83c2R0YThaeGF1Z1VzRlpiakd1VTdaLXJOVXNuYm5DM3lQVlpEZzY5N1VvLVZKZGIzSkZYVU1lU284QU1Eb0RDU3pDRFlJNkJ6Z2pOV3F1SFB2TzV2MDU1ejFGWF9TbFBNb3ZFNC1ReEV3QWo3T0k?oc=5"
+        "date": "2026-12-02",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd3o3RFlOVUhabUZmX2xhUnFfa1hHdEpjWVo1SEFoanFLTW1QenRRMXdkbnU5VVEzdkg2cEZJbW4wRlRoMTZXVVdWcWdIZFJsd09mSksxNTg3Uk5yZl9zTWFhbTdYbTZYamlTUlhmUzNXbHdBWjJqaW9NSzBQZUNraXVaNDVMM2M?oc=5"
       },
       {
-        "title": "シスメックス女子陸上競技部 第46回全日本実業団対抗女子駅伝競走大会（クイーンズ駅伝）に出場",
+        "title": "【アナリスト評価】シスメックス、レーティング中立を据置き、目標株価2,200円に引上げ（日系大手証券）(アイフィス株予報)",
+        "source": "Yahoo!ファイナンス",
+        "domain": "finance.yahoo.co.jp",
+        "date": "2026-12-01",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTVhUeERMb2tNNy1vLWNUY2FOaXZqZk9sSVRoMlg2ZC1sYm5LUUhELW1Ndl9ZWmU0SHlEU2hhTkR5M2dmd01TZ3NPWTN1WXJaVW01VTFieUdSWDQ3M3V5T3dhTW00eWl3WkVqT01oZm5nbWFsYTZIa0x3NHg3cDBUYmxhY3R5b0U?oc=5"
+      },
+      {
+        "title": "【アナリスト評価】シスメックス、レーティング中立を据置き、目標株価2,100円に引上げ（米系大手証券）(アイフィス株予報)",
+        "source": "Yahoo!ファイナンス",
+        "domain": "finance.yahoo.co.jp",
+        "date": "2026-12-01",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMlNVb2xmQk4wN0pjNC1RM0RJdnpwWkUzOElFVXVEUXotWllHU1E2aThtZ291SHVsdVZHd3pyNmI1RldYUzZodWpwVk1XVEs1Yk1WSjFuVHlFTVhtTndzUUZJZ3J1ZlB5bEUwZ25kSFpRN0tUX2pNS3plV0dGak5LNUdWVkp2ODA?oc=5"
+      },
+      {
+        "title": "性的マイノリティに関する取り組み指標「PRIDE指標」で最高位のゴールドを5年連続受賞",
         "source": "シスメックス - Sysmex",
         "domain": "sysmex.co.jp",
-        "date": "2026-11-24",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0QU5pLV9XOWUycFVRNlZ4YUkyNFA0bjN4ZDN4eHFZRHFaSTB4N2FnU3poYUljeVhBOU5HQnZrYWlpc2pGb1hsbVBieGl4Y1A0cDJPemVWSkJVRldITXBpaV91dGVDNlV4?oc=5"
-      },
-      {
-        "title": "【アナリスト評価】シスメックス、レーティング強気を継続、目標株価2,400円に引上げ（米系大手証券）(アイフィス株予報)",
-        "source": "Yahoo!ファイナンス",
-        "domain": "finance.yahoo.co.jp",
-        "date": "2026-11-24",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMVcwN2tyampqT3pXaF9Vb1pvVGdPTkVmdGlBbVY2Mm8zdDVKVGg3T0xqX0FPUkpMM0QxMlJlaExwS0RZa1FxZW9OYUp5TEhIWHZDbVd1NENQZTFCbF9IeE1saXVZUHYtOFFnZXlMYzU3MF9SbUlTdmtsX3BlQUhwNG9rQzF3RlE?oc=5"
-      },
-      {
-        "title": "【アナリスト予想】シスメックス、27年3月期経常予想。対前週1.8%上昇。(アイフィス株予報)",
-        "source": "Yahoo!ファイナンス",
-        "domain": "finance.yahoo.co.jp",
-        "date": "2026-11-20",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYmt6SGg2bkdqb1d4MjB4N0w4RGJoa3QyT2FJV3ozSTVjSnhMMjRuUEFUd1NlS3RoaXI3T094cmVTV3lxWGxoRGRtMlppNnc1X0EtSHNmUmhJbWx1S3o3NGtPUjd4S25tQ3RQRjlseGVyb1NCczdRM3F2Qlp4eEhlN2hiVTVmTHM?oc=5"
+        "date": "2026-11-26",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UTVBMdUUxR1otNUx2eWhfUVAwa1Z6Q09qUlhhS0hMblo2NXhkZGhyNFhUUUdDOVljcHY2UU9KYXlfdC14RWhzclFSRl85ajVGZE5sQS1qdXJjZnFrMDdnbFliWHBSb2lt?oc=5"
       }
     ]
   },
@@ -8724,48 +8753,55 @@
   },
   "4684": {
     "code": "4684",
-    "rank": 3,
-    "verdict": "recommend",
-    "entry_type": "breakout_chase",
-    "reason": "上場来高値・大和引上げ・過熱度低でブレイク追随可",
-    "news_note": "2026-12-02 大和が目標株価引上げ、AI活用で増益加速 / [Web合議] ④委員長: 安定した成長と還元姿勢を評価。需給も崩れておらず、堅実なスイング対象。",
-    "entry_strategy": "現値6564〜6576突破で買い増し",
-    "entry_price": 6564,
-    "support": 6237,
-    "resistance": 6576,
+    "rank": 7,
+    "verdict": "watch",
+    "entry_type": "pullback_wait",
+    "reason": "低過熱だが4連騰・RSI69.7で6727円抵抗目前。押し目待ち。",
+    "news_note": "2026-12-02 株探: 上場来高値更新。12-04 PR TIMES: イプロスAI展出展。 / [Web合議] ④委員長: 業績は盤石だが、株価は適温を超えた印象。押し目を待つべき。",
+    "entry_strategy": "6504円(5日線)まで待つ。",
+    "entry_price": 6504,
+    "support": 6423,
+    "resistance": 6727,
     "tp_price": 6900,
-    "sl_price": 6230,
-    "trailing_plan": "新高値更新継続でホールド、25日線割れ利確",
+    "sl_price": 6260,
+    "trailing_plan": "6727突破でSLを6550へ。6900で半分利確、残り5日線追随。",
     "sector": "情報・通信業",
     "sector_color": "green",
-    "sector_above_sma25_pct": 50.9,
+    "sector_above_sma25_pct": 57.6,
     "sector_n": 328,
-    "committee_verdict": "approve",
+    "committee_verdict": "hold_watch",
     "catalyst_quality": "moderate",
-    "priced_in_risk": "fair",
+    "priced_in_risk": "priced_in",
     "committee_notes": {
-      "bull": "①材料精査官: 10/26に上方修正と増配を発表。ERP需要が堅調で進捗率も52%と順調。",
-      "timing": "②需給判定官: 5日騰落プラスだが過熱度low。25日乖離5%程度で、トレンド継続を期待。",
-      "bear": "③リスク審査官: 重大な悪材料未確認。バリュエーションの高さが常に意識される点には注意。",
-      "chair": "④委員長: 安定した成長と還元姿勢を評価。需給も崩れておらず、堅実なスイング対象。"
+      "bull": "①材料精査官: 10/26上方修正&増配。クラウド好調で営業益16%増と高収益維持。",
+      "timing": "②需給判定官: 乖離6%超、RSI70目前。好材料は概ね織り込まれ、短期的な過熱感。",
+      "bear": "③リスク審査官: アメフト部不祥事によるスポンサー解除発表(11/27)も本業影響軽微。",
+      "chair": "④委員長: 業績は盤石だが、株価は適温を超えた印象。押し目を待つべき。"
     },
-    "date": "2026-12-03",
-    "updated_at": "2026-12-03T22:25:12",
+    "date": "2026-12-04",
+    "updated_at": "2026-12-04T20:22:56",
     "prompt_version": "2026-11-22-1",
     "news_headlines": [
       {
-        "title": "オービックビジネスコンサルタント、金融IT協会に入会",
-        "source": "Dellows News",
-        "domain": "news.dellows.jp",
-        "date": "2026-12-03",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1pdmloZkNFVXhmRzF2dzZITFM4NjVKS0NNanFHZWU0WncwTlNuclpNV0RES0lOTVJwdlhUVWxNQWN6bzdHd3hJ?oc=5"
+        "title": "オービックビジネスコンサルタント、DMG MORI Digital、発注ナビなどが出展。注目の出展企業を紹介 第12弾【イプロスAI-産業World 2026】",
+        "source": "PR TIMES",
+        "domain": "prtimes.jp",
+        "date": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XaC1OVjRWSTJIcTVNQThjd29ueS1kV2JJN1hwZnN3TzdUNnh2QXEyLUctd090WDFkYlpGS3NiZ1BJTWxNeXdPNzBya24yZXJNUURPQkt4MUJ1QWtDRTBkOXF1dnVVTnJDVFE?oc=5"
       },
       {
-        "title": "本日の【上場来高値更新】 オービック、ソーダニッカなど13銘柄(株探ニュース)",
+        "title": "本日の【上場来高値更新】 オービック、ソーダニッカなど13銘柄",
+        "source": "株探",
+        "domain": "s.kabutan.jp",
+        "date": "2026-12-02",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96SVhPaDN3a213Ung0TlNHZUtCS1RvOFRFejRFZWpzWUVPWlRNQldnVTJiQ1doTlZoLXFWdmlXQTM5NGFUN2p5VllXUVlsRzZaYXc?oc=5"
+      },
+      {
+        "title": "前場コメント No.8 資生堂、ライフコーポ、オービック、神戸物産、リログループ、大栄環境(トレーダーズ・ウェブ)",
         "source": "Yahoo!ファイナンス",
         "domain": "finance.yahoo.co.jp",
         "date": "2026-12-02",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQkFNVUM5VzI4d3hnal8tbjYtcFdRMG5qN1pMNTM3bXhMZ1g3clgzY0NadUppVXlpb1Z4OGxVLXdlNlV4YmhmSFJkRnBHbzYxREdNTmxZaHFTMUJMSi1GYlhiWTNrOWk0bXJNTWxIRUJ5MHhoUl85a1ItV0RuZDdZUzlraXRvUHc?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdlI4eVVCaXY4NEFDVC1lUDVlSjh0OFNqUUpxOGp0R2JXLW9Qa2JmZ2Vyc3ltMlZMcmlYY2ppcmRmdGtEeEZuTE0yaG8yeV84c1k3VlZTZU5vOFdKeXg0OEFraDFUT1dRaXVDbkJrLUtlS3ZpRG5YMUpjM21kcTZtYzdRNUR2dnM?oc=5"
       },
       {
         "title": "オービック－大和が目標株価引き上げ AI活用で増益加速、AI関連市場の調整にも耐性〔DZH 個別株情報〕(時事通信)",
@@ -8780,13 +8816,6 @@
         "domain": "finance.yahoo.co.jp",
         "date": "2026-12-01",
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTVFndGFMX0t2WHFsSjJidjdtb0pKRzdOVlotZUdYaEJlS0hKM05fWG53bHllU3d1ZkxRclZseHFuUHM4MXhsaExzdi02VzRxWjJLeEUtczRzNVhqSFBrSVhpaG5nLWxXTXZtSElwaVVLNnVOc3haZDZWRlQ5bjlCUUJtZW1zbkU?oc=5"
-      },
-      {
-        "title": "オービック シーガルズとのスポンサー契約終了を発表 アメフトＸリーグの強豪、今年１月のライスボウル出場（デイリースポーツ）",
-        "source": "Yahoo!ニュース",
-        "domain": "news.yahoo.co.jp",
-        "date": "2026-11-30",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YRjd2S3d2SmdlSmVXRnZ1emtnWEw1VGRpUGhLYTlMSnVIREpVOHJrRlJIQ1J2WWNnRm5XX0RmcWFUQ2U2SGpNRElWRWZ0Yjh0cXUzeWhEQlFEa1c2UEJTUUlSaGstLXQ2VnRFNVNFZnpoc0FzV0xGOFlRUUxHSUU?oc=5"
       }
     ]
   },
@@ -8851,85 +8880,106 @@
   },
   "4661": {
     "code": "4661",
-    "rank": 14,
+    "rank": 13,
     "verdict": "watch",
-    "entry_type": "wait",
-    "reason": "低過熱でトレンド、優待材料は株価に中立",
-    "news_note": "11/27株主用パスポート12/8発送",
-    "entry_strategy": "3645〜3869の押し目",
-    "entry_price": 3835,
-    "support": 3645,
+    "entry_type": "pullback_wait",
+    "reason": "低過熱で25日線上の底堅さ。3992円抵抗とPER40倍で押し目待ち。",
+    "news_note": "2026-12-03 PR TIMES: TDS25周年フィナーレメニュー・グッズ。",
+    "entry_strategy": "3759円(5日線)近辺まで待つ。",
+    "entry_price": 3759,
+    "support": 3524,
     "resistance": 3992,
-    "tp_price": 4100,
-    "sl_price": 3550,
-    "trailing_plan": "3992突破で追随、3869割れ撤退",
+    "tp_price": 3992,
+    "sl_price": 3520,
+    "trailing_plan": "3992突破でSLを3800へ。3992で半分利確、残り5日線追随。",
     "sector": "サービス業",
-    "sector_color": "red",
-    "sector_above_sma25_pct": 28.2,
-    "sector_n": 319,
-    "date": "2026-11-27",
-    "updated_at": "2026-11-28T05:01:00",
+    "sector_color": "yellow",
+    "sector_above_sma25_pct": 45.0,
+    "sector_n": 318,
+    "date": "2026-12-04",
+    "updated_at": "2026-12-04T20:22:56",
     "prompt_version": "2026-11-22-1",
     "news_headlines": [
       {
-        "title": "【アナリスト予想】ＯＬＣ、27年3月期経常予想。対前週0.4%上昇。(アイフィス株予報)",
-        "source": "Yahoo!ファイナンス",
-        "domain": "finance.yahoo.co.jp",
-        "date": "2026-11-27",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ1kyODBWWnI5M1ZMTTJMczRDZm5wQjZWR0J0RVZvZFY2VG9lRFZ6UTZUajVGN01XTi1keGJ5cXJYUTJDUGt1OHhmb0tQSWJoX1hDOVk4LWlzYUEydDVaOHA1OVRHU0czYzU0UTIwRnJEOEkxWnhaMTNXaG93MW1BanM1YWlQZ2M?oc=5"
+        "title": "オリエンタルランド系のリーフラス、部活動受託31年メド2700校目標",
+        "source": "日本経済新聞",
+        "domain": "nikkei.com",
+        "date": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5M0xKYUZPSG9UVWd3R2FmMEh2QjVZZi1TVmxJbWxxdF9YcU9xXzF5NDNaVld2OUV5RTl6d3M2ZmRzb1RsZXU0RGdtWG0wYXlBMFlBVk16OUJtOVY0Umc4OGZnRnl4QzQxVVB4Qg?oc=5"
       },
       {
-        "title": "リーフラス、オリエンタルランド・イノベーションズによる追加投資の完了を発表OLIの投資活動を通じ、初めてOLCの持分法適用関連会社に",
+        "title": "東京ディズニーシー(R)25周年“スパークリング・ジュビリー” 特別な1年を振り返り、フィナーレを彩るスペシャルメニューやグッズが新たに登場！",
         "source": "PR TIMES",
         "domain": "prtimes.jp",
-        "date": "2026-11-27",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYRVQ4ZFQyNHJqQ3FiVEt5NENNUWFNRW8xajFadkJtcC0zRjJZQi00OElSSy1wVGpabkxJcHVFRjQyU3gwcEtMbGFlXzYwQnRYMkw2dWpTVHo2bDBRTzNjMjJXQnRUVGRhNWc?oc=5"
+        "date": "2026-12-03",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MZnJkemQzZGxuMUpXUUQ2eVJ6Y3FRamhob3ozQXNuV0otZlo3c2VyM0xaTHZsNDd5bUtyYUhpU2M0bTlERTZNU09aMnJlcmt4Rk9rMkhFZW0waE1sUzc2RWQ4cUV4Tmp3aUE?oc=5"
       },
       {
-        "title": "オリエンタルランドが12月8日に株主用パスポートを発送、100株でも上場30周年の特別優待で1枚。3年以上持つ人は何枚？",
-        "source": "Yahoo!ニュース",
-        "domain": "news.yahoo.co.jp",
-        "date": "2026-11-27",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdzdyRmdRdUNWbWRHYi1CZVYxSk8zcVlicDVCUng5Y1EwYnU4UFB0Y2xoenlwa3k2ZWJJN2VJLUJhN0pOYjMtRWRQbVY2d3dveENiQTQ2YlpZMlhGWkstZHE2UDNORWw4RXQ3Z282MkJGZDc0cl9JTVNpTXAzQXFEVktNRzAxOEpB?oc=5"
+        "title": "ついに東京ディズニーシーにも専門店 「もはや日常の買い物」となったカプセルトイの魅力",
+        "source": "AdverTimes.（アドタイ） by 宣伝会議",
+        "domain": "advertimes.com",
+        "date": "2026-12-02",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9qSHJyb0lQZ2M4UV81ZlNmUEc0TERaOU84RlFFNXZQMWhhUkpnR094TXliTDctS01HMzBxb3lvS0NDTHdXY2o3UG1EVUt6cmVfRFJGdUtvTnJHVUJCRkQ4?oc=5"
       },
       {
-        "title": "オリエンタルランドの株主用パスポートは12月8日発送、9月末に100株なら上場30周年の特別優待で「1枚」。3年以上の保有ならもう1枚",
-        "source": "LIMO | くらしとお金の経済メディア",
-        "domain": "limo.media",
-        "date": "2026-11-27",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhLTVNWWpjcV9pYkFlcE5mNE05MW51b1lMSUVSLUpwRXU1cl9EVUpDSVRwb0o1M3RZT0wya0Z4NDQ3ZGZqUm5QOUZ6bnBpYjdydXc?oc=5"
+        "title": "ＯＬＣについて、京成は保有割合が減少したと報告 [変更報告書No.14]",
+        "source": "株探",
+        "domain": "s.kabutan.jp",
+        "date": "2026-12-01",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNVl85QW9HeFppWDU5cjBaT3RPS2w1OVJDNVh3TnNKY2trWVNhM0lMRDh3Mi1iS3RIR3drbGlMN09WcGoyaGlneXNRajNFUXNrZVE?oc=5"
       },
       {
-        "title": "オリエンタルランド アソーテッド・クッキー ミッキーマウスと仲間たち ディズニー・クリスマス の感想・クチコミ・商品情報",
-        "source": "もぐナビ",
-        "domain": "mognavi.jp",
-        "date": "2026-11-27",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1pVXM3WnZWYWZnLWxiLVlCcnYzQVB2R0VGalJXYThpUlBCeVAtZ0pDdXRZcmdVVnY1eWd0OUNvVW50dUlyWjZGNVF3?oc=5"
+        "title": "京成電鉄株式会社と京成不動産株式会社他3者が株式会社オリエンタルランド＜4661＞株式の変更報告書を提出（保有減少）",
+        "source": "Excite エキサイト",
+        "domain": "excite.co.jp",
+        "date": "2026-12-01",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVODRqaUdOLWVXZVdST0dxSEFPVlRHZFgyWXlGRFB6UldqaHJ4cWlHV0t1NDBWYk5tZ0Jsamk5RUlaal9ETUJIejRya2tQdnFNY0lMbHg1b0gzb1RuYUNoeDc4V3N0UE13WUE?oc=5"
       }
     ]
   },
   "4565": {
     "code": "4565",
-    "rank": 13,
+    "rank": 15,
     "verdict": "caution",
-    "entry_type": "pullback_wait",
-    "reason": "25日乖離+25%・RSI77で過熱、高値掴み厳禁",
-    "news_note": "2026-11-30 バイオ逆行高、需給主導で材料は要確認",
-    "entry_strategy": "5日線2102押し目限定、深追い禁物",
-    "entry_price": 2102,
-    "support": 1764,
+    "entry_type": "wait",
+    "reason": "RSI74.9・25日乖離21.6%で過熱moderate。成行追いかけ厳禁。",
+    "news_note": "2026-12-04 変更報告書: 野村証の保有割合増加。肥満治療薬期待。",
+    "entry_strategy": "2024〜2129円まで待つ。",
+    "entry_price": 2024,
+    "support": 1796,
     "resistance": 2252,
     "tp_price": 2252,
-    "sl_price": 1950,
-    "trailing_plan": "5日線2102割れで即撤退",
+    "sl_price": 1796,
+    "trailing_plan": "2252突破でSLを2100へ。2252で半分利確、残り5日線追随。",
     "sector": "医薬品",
     "sector_color": "green",
     "sector_above_sma25_pct": 76.3,
     "sector_n": 38,
-    "date": "2026-12-03",
-    "updated_at": "2026-12-03T22:25:12",
+    "date": "2026-12-04",
+    "updated_at": "2026-12-04T20:22:56",
     "prompt_version": "2026-11-22-1",
     "news_headlines": [
+      {
+        "title": "野村證券株式会社とノムラ　インターナショナル　ピーエルシー（NOMURA　INTERNATIONAL　PLC）他1者がネクセラファーマ株式会社＜4565＞株式の変更報告書を提出",
+        "source": "ｄメニューニュース",
+        "domain": "topics.smt.docomo.ne.jp",
+        "date": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNR1FORTUzS2hJSU16VXRobzdCY2N1ZThGRHRPRjVEazFxTUZyd1REcEV2Z3phVDVlLUsyTEZzTHZIMG5QZ1Ywbmw5dVVfRnlVaFR6aVoxT2FidEUwUnRsaHkyWnNkUnVub0MxR3FmMjF0a1FhVkpjd19ZNm8xV0VLNXF3bmnSAYoBQVVfeXFMTUhRbWxEd0NkblFrRmFEYVJXSGxuSzRKLVpDRTAzdUZ2QmNwRGN3T2hLSDV6UC1sZVlacmk1WG9jSDFFS0dyVEhQZWxTbGVraGdBSUtUbkdBbGlGcnA4QlRrNVRPSzVNWnZ2cXo4a3pXa1NhV1I1LWtaSFRRTEVzdzUxc295Z2tIbVJ3?oc=5"
+      },
+      {
+        "title": "ネクセラについて、野村証は保有割合が増加したと報告 [変更報告書No.1]",
+        "source": "株探",
+        "domain": "s.kabutan.jp",
+        "date": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1WbE93T1dFaWRtb2Vna2g0WTlMdDBYbU9BbG1XVmljd0tOMVQxenNGeWlENDY4ZlNYbnlsTHYwZGtpbmUyM2ZWSnVjZS1OYXBSQUE?oc=5"
+      },
+      {
+        "title": "ネクセラファーマ（4565）2027年に化けるか⁉️ 肥満治療薬と今後の治験スケジュール🚀｜Baron",
+        "source": "Howl.Link",
+        "domain": "t.co",
+        "date": "2026-12-03",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1tMkM4YzhZZVVPdEdqYW1vVVlSWVhCV0pfb3Rab1g3YkVnd252b0JQMk9IYVNHVktobVNN?oc=5"
+      },
       {
         "title": "【アナリスト予想】ネクセラファーマ、26年12月期経常予想。対前週5.3%上昇。(アイフィス株予報)",
         "source": "Yahoo!ファイナンス",
@@ -8938,100 +8988,70 @@
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMFJBQV92eVBfdXpFWGV0S1R1c05ockJVV2EtdGRJa3duREtYRzVPa1RGRXRYTExJZ01nUzNOY3dVOE5EYklacEJBekRTMjNaTFlXX2IwdHFQbElsZG83NDlfN3JMa084Y0dBVFRRbDVyRDVWWU5BSG1kQVZKaTZ4NGcxRTdra2s?oc=5"
       },
       {
-        "title": "＊ネクセラファーマ－シティが投資判断を「1」継続、目標株価2000円→2400円",
-        "source": "TradingView",
-        "domain": "fr.tradingview.com",
-        "date": "2026-12-01",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16TTFrUDRTU01zSUVrQ0FUZ0FPNU5UdXBSbmdJYXIzQXRjNXB6b3VLNHZRWVNNLWxNTUh1QjZ0OGRMUlFlRGppRlc3akgxY1h5YWVoREF1U3BVajkwSEpGeHAtRnJ0ODVfRzNQY2JDdw?oc=5"
-      },
-      {
         "title": "前月末比42.4%高のネクセラファーマなどバイオ株が逆行高。今週はAI株の反転上昇が続けば年末高に期待も",
         "source": "トウシル",
         "domain": "media.rakuten-sec.net",
         "date": "2026-11-30",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xUm9UOEVYek5CQjdDbDE1UkE5UlYwNFcyazBvbnpxV09uZy1qdU4wUG1OYUZXaF9zcWZJTVZucWNDcmlXWXB5TVNyWUtOMXVXSDJlTEgtWlFTUQ?oc=5"
-      },
-      {
-        "title": "前日に動いた銘柄 part1 Zenmu、岡県運送、ネクセラファーマなど(フィスコ)",
-        "source": "Yahoo!ファイナンス",
-        "domain": "finance.yahoo.co.jp",
-        "date": "2026-11-26",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNampxLWpzdUdhc2E2ZVc1ODFiRXN3Nm9lTXJLZzJlNVNrdzVFaUhxVzhRRmgwQ2ZtakFCTjR0SXpBc0F4dEZCSzRjN3dzTm1GZmcyVUNEVDByQXJhWDBGNk1kSUlhWW9KLUZIN1UyZTJlai1VXzd5TzhwREY4UC1CeDI2YmNjS2c?oc=5"
-      },
-      {
-        "title": "前日に動いた銘柄 part1 Zenmu、岡県運送、ネクセラファーマなど",
-        "source": "株探",
-        "domain": "kabutan.jp",
-        "date": "2026-11-26",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5WcTFFeUZBTDJMOHo2VXl5OFQxNTJ5N3BRUmpXQ3JMR1VlaEpoTV9TYWVhVHVyQW91N1N3QzJmMXV6bmhLaHF4c1JWU0Z2Z1hWWEdMTDZvMGpvdHBnSTI3Mg?oc=5"
       }
     ]
   },
   "7550": {
     "code": "7550",
-    "rank": 9,
+    "rank": 12,
     "verdict": "watch",
-    "entry_type": "wait",
-    "reason": "5日-6%調整も低過熱、戻り確認まで静観",
-    "news_note": "2026-12-03 各ブランド新商品、業績材料は薄い / [Web合議] ④委員長: 業績は好調ながら需給悪化で売られた状態。リバウンド狙いの好機。",
-    "entry_strategy": "5日線13431回復確認まで待機",
-    "entry_price": 13431,
-    "support": 12125,
+    "entry_type": "pullback_wait",
+    "reason": "低過熱でカップ型。ただしPER41.5倍で13120円(25日線)押し目待ち。",
+    "news_note": "2026-12-04 PR TIMES: ココス冬ランチ開始。社債型種類株式情報。",
+    "entry_strategy": "13120円まで待つ。",
+    "entry_price": 13120,
+    "support": 12570,
     "resistance": 14100,
     "tp_price": 14100,
-    "sl_price": 12100,
-    "trailing_plan": "戻り確認後に再評価",
+    "sl_price": 12500,
+    "trailing_plan": "14100突破でSLを13400へ。14100で半分利確、残り5日線追随。",
     "sector": "小売業",
     "sector_color": "yellow",
-    "sector_above_sma25_pct": 41.1,
+    "sector_above_sma25_pct": 44.9,
     "sector_n": 263,
-    "committee_verdict": "approve",
-    "catalyst_quality": "moderate",
-    "priced_in_risk": "early",
-    "committee_notes": {
-      "bull": "①材料精査官: 11/12に上方修正。既存店売上高が好調で、コスト増を吸収し最高益更新へ。",
-      "timing": "②需給判定官: 5日騰落-5.9%と急落。25日乖離もマイナス圏で、自律反発が期待できる。",
-      "bear": "③リスク審査官: 原材料費・人件費の高騰が継続的な懸念。短期的には売り圧力が強い。",
-      "chair": "④委員長: 業績は好調ながら需給悪化で売られた状態。リバウンド狙いの好機。"
-    },
-    "date": "2026-12-03",
-    "updated_at": "2026-12-03T22:25:12",
+    "date": "2026-12-04",
+    "updated_at": "2026-12-04T20:22:56",
     "prompt_version": "2026-11-22-1",
     "news_headlines": [
+      {
+        "title": "ゼンショーホールディングス[7550]：発行登録追補書類（株券､社債券等） (有価証券報告書) ：日経会社情報DIGITAL",
+        "source": "日本経済新聞",
+        "domain": "nikkei.com",
+        "date": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLYWNRNTdZWi16Uml6NmR6NmFEOUVPVTZKNVNQVG5uSWltS2pTbVRlelJoUzJsLVBBOU16eExmV2RLc0xrRnEyODVXQ0tMOHc5eFFhQmFobEdrTHB5dUxvYmdMVjdISkxXc3RjcA?oc=5"
+      },
       {
         "title": "（株）ゼンショーホールディングス第1回社債型種類株式【75505】：株価・株式情報",
         "source": "Yahoo!ファイナンス",
         "domain": "finance.yahoo.co.jp",
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJUWNaalZ2ZGdwTG5Xc2pqYjltaFZacHJrSlVOZk43S3NhN3ZMYm9VbG5kejg0Q0JwWTBMYWdvbVpjSy1vMVluNGs2SGtCbUppNE9N?oc=5"
       },
       {
-        "title": "「始まるってマジですか」ココスが初の“キャラメルフェア”……冬パフェにのるのは塩キャラメル＆ナッツアイス「たぶんココスで一番美味しいスイーツ」（LIMO）",
-        "source": "Yahoo!ニュース",
-        "domain": "news.yahoo.co.jp",
-        "date": "2026-12-03",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vRHF0Nm84SHVoeVpFaVNMTlcxaE12aDF0bFlkUnF1QjhkME4yNkcyNGp5Mm43OVpDeXFPRjNkTlNkOU5uMVVKVlFxUzJHc1E3RzZ0WTJlandSazlNQjZCX2k4STl6UjJmQ1A5ZEhyT1R6OThBTHVBY0dobTNGS1k?oc=5"
-      },
-      {
-        "title": "【ゼッテリア】トマトとひき肉の旨みが詰まったミートソースをサクサクのパイに！ゼッテリア「ミートパイ」が期間限定で新登場",
+        "title": "【ココス】ココスの「2026冬のランチメニュー」がスタート！柚子が爽やかに香るクリームパスタや1/2日分※1の野菜を使用したプレートが登場！",
         "source": "PR TIMES",
         "domain": "prtimes.jp",
-        "date": "2026-12-03",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1tVHVvZnhBaEpDWVlxUlNnWVh4Q00wUmtXVUtaamgxUDVWS1dMMHgtWEgwMkRqQWVDSWQtd3BhVG5XNjBWWkIxMnpTSTZSVEttRVRrSDl1U1hNY2czQ3ROUmFDWjFlc0JKYWc?oc=5"
+        "date": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SbWdiX0ZpNXZubHplYVJNcC16Y3JXLVFXVGE3aFN3b3FLV0c1RHNIdHJJM2s4NS1MMFZFWHNzenpPOVpEYkd4a3NnYjU2SUlhR1RnSjNuXzZjNkx2QWNfdGNaa2tlOUp1OEE?oc=5"
       },
       {
-        "title": "【すき家】ぷるんとしたコーヒーゼリーがアクセント！深みのある味わいのクリームラテ「コーヒーゼリークリームラテ」発売！",
-        "source": "時事ドットコム",
-        "domain": "jiji.com",
-        "date": "2026-12-03",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92bENteGFoSXhXTUcyNzRWZGFWUUlmZ1A0eW1NVGFTYVd4TTZOaERTZ3l4ZlU5ZlpsMlFZZC1abGdMdWQyWmxVei1pcHo1QkhUdEJ6VEdXanVGbmhsRWtXM1Zyb1drTlNVRlRz?oc=5"
+        "title": "ゼンショーHDの世界外食M&A史国内牛丼・回転寿司統合から欧米持ち帰り寿司買収へ",
+        "source": "RAXUS INC.",
+        "domain": "ma.raxus.inc",
+        "date": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9UNHhFUzhDVFNQckdGdUJuSVd3LUNWY29ZVE15c25ucEx2N1hQeWo0bHMwNmVCVE9vX255cDBmdjByN05wSWZDMW5SbEsxaEtIVEduUWYwLV9PUGN0RUx0a3k2cl9ncW4yYnRiRGhEVmd0SDVhWWpYTUctQ05hZw?oc=5"
       },
       {
-        "title": "【ビッグボーイ】大ぶりの海老をバジルとガーリックの2つの味わいで楽しむ！ビッグボーイが、クリスマスや年末年始のプチ贅沢にぴったりな「殻付き大海老の香味グリルフェア」を開催 | 株式会社ゼンショーホールディングスのプレスリリース",
-        "source": "PR TIMES",
-        "domain": "prtimes.jp",
+        "title": "ゼンショーHDが5年債を準備",
+        "source": "https://c-eye.co.jp/",
+        "domain": "c-eye.co.jp",
         "date": "2026-12-03",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9KRWxYbnpkcHhOMXZEMnE0TVJFZWprWktnYXlxYnFXa3pVQnBMRVpSaTBnWVBoRGJyRlBUbkdBVXhuTnJzR3ZWWTUxUVVHMmNLR0RoRzZWZjNNd0FfZkxlcjBiQUREYzg2RHc?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE80NWFVSzJWMlBObFlBNWZOdUxRQkFTQWs3bTZTczNPWER0VWp5ZTdCc3lqN1VqNFp2aTJUZnJHcVAwYk9ia09WUG1CdEk?oc=5"
       }
     ]
   },
@@ -9304,69 +9324,69 @@
   },
   "9766": {
     "code": "9766",
-    "rank": 2,
+    "rank": 1,
     "verdict": "recommend",
     "entry_type": "breakout_chase",
-    "reason": "過熱度低・目標37000引上げ・高流動性で押し目好機",
-    "news_note": "2026-12-03 日系大手証券が目標株価37000円へ引上げ / [Web合議] ④委員長: 業績の伸びが著しく、需給も落ち着いている。強い買い推奨とする。",
-    "entry_strategy": "30470〜5日線30688の浅い押し目で買い",
-    "entry_price": 30470,
-    "support": 28775,
+    "reason": "低過熱で最高値圏、証券目標引き上げと好業績。流動性十分で押し目浅く拾える。",
+    "news_note": "2026-12-04 gamebiz: みずほ証が目標株価を3万7000円へ引き上げ。ゲーム株反発。 / [Web合議] ④委員長: 業績の勢いが極めて強く、スイングでの上値追いを推奨。",
+    "entry_strategy": "現値30900〜31000で成行、5日線30774近辺の浅い押し目も可。",
+    "entry_price": 30900,
+    "support": 29111,
     "resistance": 31640,
-    "tp_price": 31600,
-    "sl_price": 28700,
-    "trailing_plan": "31640超えでトレール、25日線割れ撤退",
+    "tp_price": 33000,
+    "sl_price": 29500,
+    "trailing_plan": "31000超定着で建値SL、31640突破後は5日線追随。33000で半分利確。",
     "sector": "情報・通信業",
     "sector_color": "green",
-    "sector_above_sma25_pct": 50.9,
+    "sector_above_sma25_pct": 57.6,
     "sector_n": 328,
     "committee_verdict": "approve_strong",
     "catalyst_quality": "strong",
     "priced_in_risk": "fair",
     "committee_notes": {
-      "bull": "①材料精査官: 10/28に通期利益を33%上方修正。デジタルエンタメ事業が極めて好調。",
-      "timing": "②需給判定官: 過熱度low。5日騰落-2.3%と短期的な過熱感が剥落し、エントリーしやすい。",
-      "bear": "③リスク審査官: 重大な悪材料未確認。決算まで2ヶ月あり、イベントリスクも低い。",
-      "chair": "④委員長: 業績の伸びが著しく、需給も落ち着いている。強い買い推奨とする。"
+      "bull": "①材料精査官: 10/29決算で過去最高益更新&上方修正。eFootball等主力好調で構造的成長。",
+      "timing": "②需給判定官: 25日乖離6%超だが過熱度low。好業績を背景に一段高の期待。",
+      "bear": "③リスク審査官: 重大な悪材料未確認。高値圏での利益確定売りに注意。",
+      "chair": "④委員長: 業績の勢いが極めて強く、スイングでの上値追いを推奨。"
     },
-    "date": "2026-12-03",
-    "updated_at": "2026-12-03T22:25:12",
+    "date": "2026-12-04",
+    "updated_at": "2026-12-04T20:22:56",
     "prompt_version": "2026-11-22-1",
     "news_headlines": [
       {
-        "title": "【アナリスト評価】コナミＧ、レーティング強気を継続、目標株価37,000円に引上げ（日系大手証券）(アイフィス株予報)",
+        "title": "【ゲームエンタメ株概況(12/4】AIテストソリューション発表のSHIFTが年初来高値を更新 国内証券が目標株価引き上げのコナミグループとカプコンが反発(gamebiz)",
         "source": "Yahoo!ファイナンス",
         "domain": "finance.yahoo.co.jp",
-        "date": "2026-12-03",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNczg0ZktOcXQtOGt1ajZHZ3NpWTJGZXp5T095X2dNWElzZE9GeV9jVnVUTHNQM29TNy1LdGIxWGkyUkszTmFaSi1MV0g1eExfZ1EyV1gtNEdhSDhpczZxRFcxRk5wekFQTElDUXkyZDJVbXhyNW8tQjRXdmU2NV9zT1RFQUZjZU0?oc=5"
+        "date": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSVZTZ3VwVWxzeEE1STVkQUI0XzR0YlNra2VUQllYR3BWNFhrU1IwNmlHTzlWeFZmcmNNNWYzbWtFT20wWFRXZ3FpelJLT0JTMDFIaVI3TnVNZWkxXzB2SWpJYWl1eXpjeDRQVTBmQkNaa0lZTnVJNV9mWk40NF9ZQ2U3MG16dTg?oc=5"
       },
       {
-        "title": "自分だけのカードが作れる『カードコネクト』にかわいいポーズや表情を楽しめる「サンリオキャラクターズ」デザインが登場！ | 株式会社コナミアーケードゲームス",
+        "title": "【株式】コナミグループが軟地合い下で小反発 みずほ証券は目標株価を2万8500円から3万7000円に引き上げ(gamebiz)",
+        "source": "Yahoo!ファイナンス",
+        "domain": "finance.yahoo.co.jp",
+        "date": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU0VTb1dKN0Z5cG5yTW45RE05LXQ4UnlTWEwxQXdyTVM2S3N0SnlQS0ZlU2xzbW45TWUtdTZyTXFsNExHSGUzeHNuejBsb2UxdTRnN0F6aXZWdTd4eTZ4U1JhanVfdG1weTVZdzZEYUdCa1BFSXpkQklrelhKQzVVeEdxdm1rekU?oc=5"
+      },
+      {
+        "title": "「AMUSEMENT EXPO 2026」に出展 | コナミグループ株式会社",
         "source": "KONAMI GROUP CORPORATION",
         "domain": "konami.com",
-        "date": "2026-12-03",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hVjB2cEJWVXV4UkNRdWtQNlNqbENWbzJjQ1hQOUxKYjdHaDZUMzVneC1ONGVZNGptejFxaTFXM216U2FQMkVzbXltMXFFNFduRmFpY0tNc0ZtaXhLME1GUC1BUmtiTEFhcGlLbFMyRThUV1U?oc=5"
-      },
-      {
-        "title": "女子ゴルフ界に舞い込んだ最新ニュース「ロゴかわいい」 賞金1.5億円増額で反響「とにかくデカく…」（THE ANSWER）",
-        "source": "Yahoo!ニュース",
-        "domain": "news.yahoo.co.jp",
-        "date": "2026-12-03",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yMzVFZjF2Wlozd0JiSVN4R3lDMDFCaXYwMFotV2hmbEdZTFUzSGw1SjIyc19OR2xSUW5ndmpUaW9Mcjd2QU5tYmQ0eXlWek1IbzlCWU52Skh4NFVzWDBqT19lM04xOWlBUFprTUd0SUhJd3RpaTNWLThwV3YtRkE?oc=5"
+        "date": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5HX19BamdVaW5ONVppeVltYkNUWE5aU1BmcjM1eENLWlloS0JReUd1NmlHa25icndfYUZpZmJqc1JQblRsdnZWR2VLMzltUDZhdjRpcm5lV2I1NnRzT1YtNERITzFGM2VPS1ZzLXdqNnNHN212MzJwNGI1ai0?oc=5"
       },
       {
         "title": "［将棋］［第52期・棋王戦 コナミグループ杯］ 本戦2回戦 第12局",
         "source": "沖縄タイムス社",
         "domain": "okinawatimes.co.jp",
-        "date": "2026-12-03",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCcjhKUVFBTzNiUzdQZS11X2EtU0YzMDFJVTVnQlJmVUJVOEdqeEUzY0ZUdzB0Qjg3aFppSmRRTkE4eFpPVUFqVDNfOVE3bzJVRWNrUUlFMFpxekRXa2c?oc=5"
+        "date": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41SG1ncVJMWGVBWFpxN05PQmJqUjZ3YVQ3dy1VWHVMM3psRWh5OWpzdjZqa095elZYQ2NOdlFnYXZwMkNsMjhpR1NxWEd0VGtfdXZGSFpwZms4WTVQa1E?oc=5"
       },
       {
-        "title": "【アナリスト予想】コナミＧ、27年3月期経常予想。対前週0.8%上昇。(アイフィス株予報)",
+        "title": "【アナリスト予想】コナミＧ、27年3月期経常予想。対前週2%上昇。(アイフィス株予報)",
         "source": "Yahoo!ファイナンス",
         "domain": "finance.yahoo.co.jp",
-        "date": "2026-12-02",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVHZWanFPRkpwVkN6czRkS290OThXLS01Mlc3WkpUMExWeXVOVHNKcWpXMHRFN09ZeHREaGpVTWJvVHptaUdndHFfWDlwbUI1Y1V0TnBhUU9SeXk4N3ZZOXZmOTZRanhtOGF1alhpR25ET1VUYUVkVFU0YkdxWXAtR2NwZ1VmbXc?oc=5"
+        "date": "2026-12-03",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ3E1V1RVYnFCZklMUzZ6S0QxVy1LanNCTU5oU2QxZlctSEVYQVc4TTc3VU8zVGc0Zld3enpZcThxVmRheGQ1ZzdBdnVGbGY3OElCR0FneFpOcDV3UnBrSnd3S3hxV25zV3hQX2xpcF9jb0FPYm10cEFvd1ZUOWt1b1M0b3AyWVE?oc=5"
       }
     ]
   },
@@ -9863,32 +9883,137 @@
   },
   "4612": {
     "code": "4612",
-    "rank": 11,
-    "verdict": "watch",
-    "entry_type": "pullback_wait",
-    "reason": "割安度ほぼ中立・目標1840、押し目で拾いたい",
-    "news_note": "2026-11-25 米系証券が目標株価1840円へ引上げ",
-    "entry_strategy": "5日線1469までの押し目で打診",
+    "rank": 4,
+    "verdict": "recommend",
+    "entry_type": "breakout_chase",
+    "reason": "PBR1.34倍・PER18倍で割安。低過熱、5日線沿いの押し目形成。",
+    "news_note": "2026-11-25 アイフィス: 米系証券が目標株価1840円へ引き上げ、強気継続。 / [Web合議] ④委員長: 堅実なファンダメンタルズ。需給バランスも良く、保有継続。",
+    "entry_strategy": "1469〜1474円で成行、1406円(25日線)までの押し目は拾う。",
     "entry_price": 1469,
-    "support": 1392,
-    "resistance": 1501,
-    "tp_price": 1501,
-    "sl_price": 1380,
-    "trailing_plan": "1501突破でトレール移行",
+    "support": 1406,
+    "resistance": 1501.5,
+    "tp_price": 1550,
+    "sl_price": 1406,
+    "trailing_plan": "1501突破でSLを1470へ。1550で半分利確、残り5日線追随。",
     "sector": "化学",
     "sector_color": "green",
-    "sector_above_sma25_pct": 69.6,
+    "sector_above_sma25_pct": 60.7,
     "sector_n": 191,
-    "date": "2026-12-03",
-    "updated_at": "2026-12-03T22:25:12",
+    "committee_verdict": "approve",
+    "catalyst_quality": "moderate",
+    "priced_in_risk": "fair",
+    "committee_notes": {
+      "bull": "①材料精査官: 11/11決算で3Q累計17%経常増益。海外事業の収益性が向上。",
+      "timing": "②需給判定官: 乖離4%台で安定。過熱感なく、じり高のトレンドを継続中。",
+      "bear": "③リスク審査官: 重大な悪材料未確認。中国市場の景気動向が中長期的な懸念。",
+      "chair": "④委員長: 堅実なファンダメンタルズ。需給バランスも良く、保有継続。"
+    },
+    "date": "2026-12-04",
+    "updated_at": "2026-12-04T20:22:56",
     "prompt_version": "2026-11-22-1",
     "news_headlines": [
+      {
+        "title": "日本ペイントホールディングス(株)【4612】：企業情報（決算時期・代表者名・大株主情報・IR動画など）",
+        "source": "Yahoo!ファイナンス",
+        "domain": "finance.yahoo.co.jp",
+        "date": "2026-11-27",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CT1J1MFR5NU5FN2lBUjRJRElzck9pYlNDR1E1OVQ1aTJNeXpCY2dwUnl6c1JFTHJTa3R4QXFpS1JhUHZ5MERRTllNMWlpVE1udzVydEFSMGl0U0dESEdVN0stT0ZtRGhXa2pBemFDdHQ2Q3ZlWWc?oc=5"
+      },
       {
         "title": "日本ペイントグループ主催 学生国際建築デザインコンペティション「AYDA Awards（アイダアワーズ） 2026」日本地区募集開始",
         "source": "PR TIMES",
         "domain": "prtimes.jp",
         "date": "2026-11-27",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZdmZMajdmOHJqTFV3T3ZSS3pQeUd5cDRvMkJXMHdUbWhWNXZ6RzNzT1ZRZXFxMmlJLTlFV0I4d0t4OVU4TllsSUpGSWxNMVZwU0RxSXFEdmFPdmtOeXZKYjQtdHhhMnNvUlE?oc=5"
+      },
+      {
+        "title": "【アナリスト評価】日本ペイントＨ、レーティング強気を継続、目標株価1,840円に引上げ（米系大手証券）(アイフィス株予報)",
+        "source": "Yahoo!ファイナンス",
+        "domain": "finance.yahoo.co.jp",
+        "date": "2026-11-25",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLXJYS3pZM0NNZklvb19UVWFybG5NZzZGZDRRTTJXNFg0YzIybEhCV200aE43V1pOeEw4eGVCTkdtS2I3VkluSVJ3YUw5dnJRVF9PdEtUeld2WmpNN1VKRzhlZ0J3Y2lVSWg4dHh1aFNmd28zd2w5UGZ6MVBmZW4xWkwyMkhIaEE?oc=5"
+      },
+      {
+        "title": "「マグロ肌」塗料で船を高速化 日本ペイント、摩擦軽減で燃費改善",
+        "source": "時事ドットコム",
+        "domain": "jiji.com",
+        "date": "2026-11-25",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1YTjNxdl83b3hTRkp0dkZOMmFrNEIwUG83cnVBRVpQdlI3dHd1QjUzdVJ6aFNIbXQ4N0MtS1lvTVFZczIwMjdsUHZzbVBSYlFXRl8teE93X1VoNFFZOXEtWU1INA?oc=5"
+      },
+      {
+        "title": "アスエネ、日本ペイントグループにサステナビリティAIプラットフォーム「ASUENE」を導入",
+        "source": "Excite エキサイト",
+        "domain": "excite.co.jp",
+        "date": "2026-11-23",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE91ckNsa0JxUXZYS0NqOE11aFduR003dGJPQ0ZsUFJ2dDVpYkdLZVZnZVduTkczVUEwZmFIWWZlRFlwekZybnJjZjU2MjRoSE0tWE1ZVG55eFBvUmpHSDM2UVRBWXlzQ0ptYl8yWC1BQWMwZ1Rs?oc=5"
+      }
+    ]
+  },
+  "3774": {
+    "code": "3774",
+    "rank": 10,
+    "verdict": "watch",
+    "entry_type": "pullback_wait",
+    "reason": "DC(5,25)直後だが5日+11.45%と急伸。3900円台の押し目待ち。",
+    "news_note": "2026-12-04 クラウドWatch: 生成AIリテラシー診断機能を追加。 / [Web合議] ④委員長: 直近の急騰で利食い売りが出やすい水準。飛び乗りは危険。",
+    "entry_strategy": "3903〜3932円まで待つ。",
+    "entry_price": 3932,
+    "support": 3845,
+    "resistance": 4210,
+    "tp_price": 4300,
+    "sl_price": 3800,
+    "trailing_plan": "4210突破でSLを4050へ。4300で半分利確、残り5日線追随。",
+    "sector": "情報・通信業",
+    "sector_color": "green",
+    "sector_above_sma25_pct": 57.6,
+    "sector_n": 328,
+    "committee_verdict": "hold_watch",
+    "catalyst_quality": "weak",
+    "priced_in_risk": "priced_in",
+    "committee_notes": {
+      "bull": "①材料精査官: 12/4にAI診断機能拡張を発表。DX・AI分野での展開を強化。",
+      "timing": "②需給判定官: 5日騰落11%超、乖離8%超と急騰。短期的には過熱しすぎ。",
+      "bear": "③リスク審査官: 11/4にメールサービス不正アクセスによる情報漏えい公表済み。",
+      "chair": "④委員長: 直近の急騰で利食い売りが出やすい水準。飛び乗りは危険。"
+    },
+    "date": "2026-12-04",
+    "updated_at": "2026-12-04T20:22:56",
+    "prompt_version": "2026-11-22-1",
+    "news_headlines": [
+      {
+        "title": "IIJ、「DX・AI活用アセスメント」に生成AIの個人リテラシーと組織成熟度を診断する新機能を追加（クラウド Watch）",
+        "source": "Yahoo!ニュース",
+        "domain": "news.yahoo.co.jp",
+        "date": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXMU5YUEdjd0ZkWjFXU3M3SlVBdmctVTVEd2RRZ2x1aWlsSWFkejNTTDVDbVdhZFh4NGI3TnpwbjBqdEcxLVg2NnI3aWZwdE02ZS11cHcxbkpwNHV4MUQweDBUS3lDUUZpak1tLXpFZ1loVUlrMzIxbzV1RXBOZDA?oc=5"
+      },
+      {
+        "title": "トップに聞く インターネットイニシアティブ 谷脇 康彦社長",
+        "source": "日本経済新聞",
+        "domain": "nikkei.com",
+        "date": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByUVZGRW1hMzctU3RHXzg5NXVxOGhKX0VXZ1NQLXNvNWVsYmlpWVh4NE1idHhtNmFiWDRMS1lVNEpjOEllbk1lTmk1V0pscHc4djNBeTl6TlZnVUFQU3VVVHpyVGE3TzhkV3FPT0RsNVFPQ3JGc25Sbk5PekVFZw?oc=5"
+      },
+      {
+        "title": "IIJ、「DX・AI活用アセスメント」に生成AIの個人リテラシーと組織成熟度を診断する新機能を追加",
+        "source": "クラウド Watch",
+        "domain": "cloud.watch.impress.co.jp",
+        "date": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qUGpsV0RYc1lWSXBPbHpjSHBUdV9WSl9Nb29DbHVSSUllZ0loS3NrMTVwMXRiYlZpcktKXy12d3VjYXJuZUs3bXFCTklKaUFFcjdBVjJrR0EwV3U1QWtKSjYxQmZDS3M?oc=5"
+      },
+      {
+        "title": "国内初の本格商用ISP インターネット時代の到来を先導、インターネットイニシアティブ(IIJ) 創業35年目に突入",
+        "source": "日経CNBC online",
+        "domain": "online.nikkei-cnbc.co.jp",
+        "date": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JTWhfeWwzWThNUlJGaURHN3M5UTNCZm5mQm4xc201ZFJSR25PS2FXSFgwZ2xjQ2loTTkxMmt5SkM4R3o1ODZkYWtoNW5pVE1BN1ZHQg?oc=5"
+      },
+      {
+        "title": "IIJ、AI活用の課題と優先施策を示す組織診断機能を提供開始",
+        "source": "ｄメニューニュース",
+        "domain": "topics.smt.docomo.ne.jp",
+        "date": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1tZXYzYy05OGtiRjM2QVZDOXJqMGZoR1dxbXNOT0lpaDlJMHR4bGlVNW5LbERXRWdjeERFQmlPbE9IZ1JySl96X0xXVGljcHZVYmJjbWFDOXZHdUUwNFdqVXdzQXRuRTlfLWU2c2l5SHphdngyQXBF0gF8QVVfeXFMTmZwOHd6VXpPTU00b0RDcEQxSGVvYWZSUkJaNTlwNFd6and6YktiU3l2YXBSeEtmUXo0V0dlcFFMdFVpLTFxS3ZaeWN6TzRFejA5WXc0cTdoNkVzVnV5RXoxTlBvR1NWaGlBbjVVejQxZUQwblNvbU9qWkFLUA?oc=5"
       }
     ]
   }
