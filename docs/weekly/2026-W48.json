@@ -2,7 +2,7 @@
   "week": "2026-W48",
   "start": "2026-11-23",
   "end": "2026-11-27",
-  "generated_at": "2026-11-28T08:31:52",
+  "generated_at": "2026-12-05T00:01:15",
   "review_rule": {
     "entry": "entry_plan通り（翌営業日寄成 or 押し目指値。未到達は見送り）",
     "exit": "OCO（利確=指値／損切=逆指値）。同日両到達は損切優先。未到達は最大保有日数の引け",
@@ -13,22 +13,22 @@
   },
   "summary": {
     "picks_total": 2,
-    "n_filled": 0,
+    "n_filled": 2,
     "n_not_filled": 0,
     "n_pending": 0,
-    "n_no_data": 2,
-    "n_entered": 0,
-    "fill_rate": null,
-    "avg_return_pct": null,
-    "median_return_pct": null,
-    "win_rate": null,
-    "avg_benchmark_pct": null,
-    "avg_excess_pct": null,
-    "beat_benchmark_rate": null,
-    "rule_avg_return_pct": null,
-    "rule_win_rate": null,
-    "avg_weekly_return_pct": null,
-    "weekly_win_rate": null,
+    "n_no_data": 0,
+    "n_entered": 2,
+    "fill_rate": 1.0,
+    "avg_return_pct": -5.639,
+    "median_return_pct": -5.639,
+    "win_rate": 0.0,
+    "avg_benchmark_pct": 0.655,
+    "avg_excess_pct": -6.294,
+    "beat_benchmark_rate": 0.0,
+    "rule_avg_return_pct": -5.639,
+    "rule_win_rate": 0.0,
+    "avg_weekly_return_pct": -4.795,
+    "weekly_win_rate": 0.0,
     "n_missed_evaluated": 0,
     "missed_avg_pct": null,
     "missed_up_count": 0,
@@ -41,8 +41,16 @@
     "experiment_ids": [
       "research_upside_v3_2026-10"
     ],
-    "best": null,
-    "worst": null
+    "best": {
+      "code": "9766",
+      "name": "コナミグループ",
+      "return_net_pct": -4.1096
+    },
+    "worst": {
+      "code": "7832",
+      "name": "バンダイナムコホールディングス",
+      "return_net_pct": -7.169
+    }
   },
   "trades": [
     {
@@ -74,18 +82,33 @@
         "entry_zone_high": 7236.0,
         "wait_days": 10
       },
-      "fill_date": null,
-      "fill_price": null,
-      "status": "no_data",
-      "exit_oco": null,
-      "exit_weekly": null,
-      "exit_rule": null,
-      "return_gross_pct": null,
-      "return_net_pct": null,
-      "return_rule_pct": null,
-      "return_weekly_pct": null,
-      "benchmark_pct": null,
-      "excess_pct": null,
+      "fill_date": "2026-11-30",
+      "fill_price": 7431.0,
+      "status": "filled",
+      "exit_oco": {
+        "date": "2026-12-04",
+        "price": 6919.0,
+        "reason": "損切り",
+        "return_net_pct": -7.169
+      },
+      "exit_weekly": {
+        "date": "2026-12-04",
+        "price": 6948.0,
+        "return_net_pct": -6.7799,
+        "source": "intraday_1130"
+      },
+      "exit_rule": {
+        "date": "2026-12-04",
+        "price": 6919.0,
+        "reason": "損切り",
+        "return_net_pct": -7.169
+      },
+      "return_gross_pct": -6.8901,
+      "return_net_pct": -7.169,
+      "return_rule_pct": -7.169,
+      "return_weekly_pct": -6.7799,
+      "benchmark_pct": 0.6551,
+      "excess_pct": -7.8241,
       "exit_price_source": null,
       "missed_return_pct": null,
       "missed_entry_date": null,
@@ -120,18 +143,33 @@
         "entry_zone_high": 30518.0,
         "wait_days": 10
       },
-      "fill_date": null,
-      "fill_price": null,
-      "status": "no_data",
-      "exit_oco": null,
-      "exit_weekly": null,
-      "exit_rule": null,
-      "return_gross_pct": null,
-      "return_net_pct": null,
-      "return_rule_pct": null,
-      "return_weekly_pct": null,
-      "benchmark_pct": null,
-      "excess_pct": null,
+      "fill_date": "2026-11-30",
+      "fill_price": 30590.0,
+      "status": "filled",
+      "exit_oco": {
+        "date": "2026-12-04",
+        "price": 29421.0,
+        "reason": "損切り",
+        "return_net_pct": -4.1096
+      },
+      "exit_weekly": {
+        "date": "2026-12-04",
+        "price": 29820.0,
+        "return_net_pct": -2.8092,
+        "source": "intraday_1130"
+      },
+      "exit_rule": {
+        "date": "2026-12-04",
+        "price": 29421.0,
+        "reason": "損切り",
+        "return_net_pct": -4.1096
+      },
+      "return_gross_pct": -3.8215,
+      "return_net_pct": -4.1096,
+      "return_rule_pct": -4.1096,
+      "return_weekly_pct": -2.8092,
+      "benchmark_pct": 0.6551,
+      "excess_pct": -4.7647,
       "exit_price_source": null,
       "missed_return_pct": null,
       "missed_entry_date": null,
@@ -140,11 +178,11 @@
   ],
   "ranking": {
     "k": null,
-    "n": 120,
-    "spearman": -0.119,
-    "top_avg_pct": 0.426,
-    "bottom_avg_pct": 1.038,
-    "spread_pct": -0.612,
+    "n": 160,
+    "spearman": -0.14,
+    "top_avg_pct": -0.485,
+    "bottom_avg_pct": 0.686,
+    "spread_pct": -1.171,
     "rows": [
       {
         "signal_date": "2026-11-24",
@@ -1825,31 +1863,597 @@
         "return_net_pct": 0.4164,
         "benchmark_pct": 0.6548,
         "excess_pct": -0.2383
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "6532",
+        "name": "ベイカレント",
+        "sector": "サービス業",
+        "score": 87.9,
+        "entry_date": "2026-11-30",
+        "entry_price": 13650.0,
+        "exit_date": "2026-12-04",
+        "exit_price": 14560.0,
+        "return_net_pct": 6.3471,
+        "benchmark_pct": 2.0259,
+        "excess_pct": 4.3213
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "4565",
+        "name": "ネクセラファーマ",
+        "sector": "医薬品",
+        "score": 86.1,
+        "entry_date": "2026-11-30",
+        "entry_price": 2060.0,
+        "exit_date": "2026-12-04",
+        "exit_price": 2194.0,
+        "return_net_pct": 6.1858,
+        "benchmark_pct": 2.0259,
+        "excess_pct": 4.1599
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "2612",
+        "name": "かどや製油",
+        "sector": "食料品",
+        "score": 86.0,
+        "entry_date": "2026-11-30",
+        "entry_price": 3255.0,
+        "exit_date": "2026-12-04",
+        "exit_price": 3235.0,
+        "return_net_pct": -0.9121,
+        "benchmark_pct": 2.0259,
+        "excess_pct": -2.938
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "7867",
+        "name": "タカラトミー",
+        "sector": "その他製品",
+        "score": 85.9,
+        "entry_date": "2026-11-30",
+        "entry_price": 5194.0,
+        "exit_date": "2026-12-04",
+        "exit_price": 5220.0,
+        "return_net_pct": 0.1995,
+        "benchmark_pct": 2.0259,
+        "excess_pct": -1.8264
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "7552",
+        "name": "ハピネット",
+        "sector": "卸売業",
+        "score": 85.2,
+        "entry_date": "2026-11-30",
+        "entry_price": 6830.0,
+        "exit_date": "2026-12-04",
+        "exit_price": 6180.0,
+        "return_net_pct": -9.7879,
+        "benchmark_pct": 2.0259,
+        "excess_pct": -11.8138
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "7832",
+        "name": "バンダイナムコホールディングス",
+        "sector": "その他製品",
+        "score": 85.0,
+        "entry_date": "2026-11-30",
+        "entry_price": 7431.0,
+        "exit_date": "2026-12-04",
+        "exit_price": 6948.0,
+        "return_net_pct": -6.7799,
+        "benchmark_pct": 2.0259,
+        "excess_pct": -8.8058
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "4911",
+        "name": "資生堂",
+        "sector": "化学",
+        "score": 84.6,
+        "entry_date": "2026-11-30",
+        "entry_price": 4294.0,
+        "exit_date": "2026-12-04",
+        "exit_price": 4288.0,
+        "return_net_pct": -0.4389,
+        "benchmark_pct": 2.0259,
+        "excess_pct": -2.4648
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "4933",
+        "name": "Ｉ－ｎｅ",
+        "sector": "化学",
+        "score": 83.3,
+        "entry_date": "2026-11-30",
+        "entry_price": 2241.0,
+        "exit_date": "2026-12-04",
+        "exit_price": 2241.0,
+        "return_net_pct": -0.2996,
+        "benchmark_pct": 2.0259,
+        "excess_pct": -2.3254
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "6191",
+        "name": "エアトリ",
+        "sector": "サービス業",
+        "score": 83.0,
+        "entry_date": "2026-11-30",
+        "entry_price": 1610.0,
+        "exit_date": "2026-12-04",
+        "exit_price": 1598.0,
+        "return_net_pct": -1.0427,
+        "benchmark_pct": 2.0259,
+        "excess_pct": -3.0686
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "7550",
+        "name": "ゼンショーホールディングス",
+        "sector": "小売業",
+        "score": 82.3,
+        "entry_date": "2026-11-30",
+        "entry_price": 13590.0,
+        "exit_date": "2026-12-04",
+        "exit_price": 13070.0,
+        "return_net_pct": -4.1144,
+        "benchmark_pct": 2.0259,
+        "excess_pct": -6.1403
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "7453",
+        "name": "良品計画",
+        "sector": "小売業",
+        "score": 82.0,
+        "entry_date": "2026-11-30",
+        "entry_price": 5025.0,
+        "exit_date": "2026-12-04",
+        "exit_price": 4679.0,
+        "return_net_pct": -7.1645,
+        "benchmark_pct": 2.0259,
+        "excess_pct": -9.1904
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "3399",
+        "name": "丸千代山岡家",
+        "sector": "小売業",
+        "score": 80.4,
+        "entry_date": "2026-11-30",
+        "entry_price": 5400.0,
+        "exit_date": "2026-12-04",
+        "exit_price": 5280.0,
+        "return_net_pct": -2.5151,
+        "benchmark_pct": 2.0259,
+        "excess_pct": -4.541
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "6058",
+        "name": "ベクトル",
+        "sector": "サービス業",
+        "score": 80.0,
+        "entry_date": "2026-11-30",
+        "entry_price": 2220.0,
+        "exit_date": "2026-12-04",
+        "exit_price": 2027.0,
+        "return_net_pct": -8.9672,
+        "benchmark_pct": 2.0259,
+        "excess_pct": -10.9931
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "2492",
+        "name": "インフォマート",
+        "sector": "サービス業",
+        "score": 79.9,
+        "entry_date": "2026-11-30",
+        "entry_price": 812.0,
+        "exit_date": "2026-12-04",
+        "exit_price": 752.0,
+        "return_net_pct": -7.6666,
+        "benchmark_pct": 2.0259,
+        "excess_pct": -9.6925
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "9861",
+        "name": "吉野家ホールディングス",
+        "sector": "小売業",
+        "score": 79.4,
+        "entry_date": "2026-11-30",
+        "entry_price": 4953.0,
+        "exit_date": "2026-12-04",
+        "exit_price": 5026.0,
+        "return_net_pct": 1.1699,
+        "benchmark_pct": 2.0259,
+        "excess_pct": -0.856
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "3994",
+        "name": "マネーフォワード",
+        "sector": "情報・通信業",
+        "score": 79.2,
+        "entry_date": "2026-11-30",
+        "entry_price": 7100.0,
+        "exit_date": "2026-12-04",
+        "exit_price": 6210.0,
+        "return_net_pct": -12.7972,
+        "benchmark_pct": 2.0259,
+        "excess_pct": -14.8231
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "4684",
+        "name": "オービック",
+        "sector": "情報・通信業",
+        "score": 79.2,
+        "entry_date": "2026-11-30",
+        "entry_price": 6416.0,
+        "exit_date": "2026-12-04",
+        "exit_price": 6555.0,
+        "return_net_pct": 1.8604,
+        "benchmark_pct": 2.0259,
+        "excess_pct": -0.1655
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "4661",
+        "name": "オリエンタルランド",
+        "sector": "サービス業",
+        "score": 79.0,
+        "entry_date": "2026-11-30",
+        "entry_price": 3821.0,
+        "exit_date": "2026-12-04",
+        "exit_price": 3667.0,
+        "return_net_pct": -4.3178,
+        "benchmark_pct": 2.0259,
+        "excess_pct": -6.3437
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "4502",
+        "name": "武田薬品工業",
+        "sector": "医薬品",
+        "score": 78.9,
+        "entry_date": "2026-11-30",
+        "entry_price": 7337.0,
+        "exit_date": "2026-12-04",
+        "exit_price": 7350.0,
+        "return_net_pct": -0.1229,
+        "benchmark_pct": 2.0259,
+        "excess_pct": -2.1488
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "9766",
+        "name": "コナミグループ",
+        "sector": "情報・通信業",
+        "score": 78.9,
+        "entry_date": "2026-11-30",
+        "entry_price": 30590.0,
+        "exit_date": "2026-12-04",
+        "exit_price": 29820.0,
+        "return_net_pct": -2.8092,
+        "benchmark_pct": 2.0259,
+        "excess_pct": -4.8351
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "7581",
+        "name": "サイゼリヤ",
+        "sector": "小売業",
+        "score": 78.5,
+        "entry_date": "2026-11-30",
+        "entry_price": 8470.0,
+        "exit_date": "2026-12-04",
+        "exit_price": 8480.0,
+        "return_net_pct": -0.1818,
+        "benchmark_pct": 2.0259,
+        "excess_pct": -2.2077
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "2810",
+        "name": "ハウス食品グループ本社",
+        "sector": "食料品",
+        "score": 78.3,
+        "entry_date": "2026-11-30",
+        "entry_price": 5045.0,
+        "exit_date": "2026-12-04",
+        "exit_price": 4879.0,
+        "return_net_pct": -3.5801,
+        "benchmark_pct": 2.0259,
+        "excess_pct": -5.606
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "7504",
+        "name": "高速",
+        "sector": "卸売業",
+        "score": 77.8,
+        "entry_date": "2026-11-30",
+        "entry_price": 5840.0,
+        "exit_date": "2026-12-04",
+        "exit_price": 5890.0,
+        "return_net_pct": 0.554,
+        "benchmark_pct": 2.0259,
+        "excess_pct": -1.4718
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "9843",
+        "name": "ニトリホールディングス",
+        "sector": "小売業",
+        "score": 77.7,
+        "entry_date": "2026-11-30",
+        "entry_price": 3709.0,
+        "exit_date": "2026-12-04",
+        "exit_price": 3638.0,
+        "return_net_pct": -2.2081,
+        "benchmark_pct": 2.0259,
+        "excess_pct": -4.234
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "4972",
+        "name": "綜研化学",
+        "sector": "化学",
+        "score": 77.5,
+        "entry_date": "2026-11-30",
+        "entry_price": 5920.0,
+        "exit_date": "2026-12-04",
+        "exit_price": 5850.0,
+        "return_net_pct": -1.4784,
+        "benchmark_pct": 2.0259,
+        "excess_pct": -3.5043
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "8766",
+        "name": "東京海上ホールディングス",
+        "sector": "保険業",
+        "score": 76.8,
+        "entry_date": "2026-11-30",
+        "entry_price": 603.1,
+        "exit_date": "2026-12-04",
+        "exit_price": 600.6,
+        "return_net_pct": -0.7128,
+        "benchmark_pct": 2.0259,
+        "excess_pct": -2.7387
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "6869",
+        "name": "シスメックス",
+        "sector": "電気機器",
+        "score": 76.6,
+        "entry_date": "2026-11-30",
+        "entry_price": 2197.5,
+        "exit_date": "2026-12-04",
+        "exit_price": 2178.0,
+        "return_net_pct": -1.1843,
+        "benchmark_pct": 2.0259,
+        "excess_pct": -3.2102
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "4616",
+        "name": "川上塗料",
+        "sector": "化学",
+        "score": 76.4,
+        "entry_date": "2026-11-30",
+        "entry_price": 1114.0,
+        "exit_date": "2026-12-04",
+        "exit_price": 991.0,
+        "return_net_pct": -11.3078,
+        "benchmark_pct": 2.0259,
+        "excess_pct": -13.3337
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "6391",
+        "name": "加地テック",
+        "sector": "機械",
+        "score": 75.8,
+        "entry_date": "2026-11-30",
+        "entry_price": 7930.0,
+        "exit_date": "2026-12-04",
+        "exit_price": 7940.0,
+        "return_net_pct": -0.1738,
+        "benchmark_pct": 2.0259,
+        "excess_pct": -2.1997
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "2702",
+        "name": "日本マクドナルドホールディングス",
+        "sector": "小売業",
+        "score": 75.7,
+        "entry_date": "2026-11-30",
+        "entry_price": 10200.0,
+        "exit_date": "2026-12-04",
+        "exit_price": 10125.0,
+        "return_net_pct": -1.0326,
+        "benchmark_pct": 2.0259,
+        "excess_pct": -3.0585
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "8848",
+        "name": "レオパレス２１",
+        "sector": "不動産業",
+        "score": 75.6,
+        "entry_date": "2026-11-30",
+        "entry_price": 989.0,
+        "exit_date": "2026-12-04",
+        "exit_price": 988.0,
+        "return_net_pct": -0.4004,
+        "benchmark_pct": 2.0259,
+        "excess_pct": -2.4263
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "9110",
+        "name": "ＮＳユナイテッド海運",
+        "sector": "海運業",
+        "score": 75.3,
+        "entry_date": "2026-11-30",
+        "entry_price": 10560.0,
+        "exit_date": "2026-12-04",
+        "exit_price": 10590.0,
+        "return_net_pct": -0.0163,
+        "benchmark_pct": 2.0259,
+        "excess_pct": -2.0422
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "9706",
+        "name": "日本空港ビルデング",
+        "sector": "不動産業",
+        "score": 75.1,
+        "entry_date": "2026-11-30",
+        "entry_price": 6800.0,
+        "exit_date": "2026-12-04",
+        "exit_price": 6995.0,
+        "return_net_pct": 2.5595,
+        "benchmark_pct": 2.0259,
+        "excess_pct": 0.5336
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "6533",
+        "name": "Ｏｒｃｈｅｓｔｒａ　Ｈｏｌｄｉｎｇｓ",
+        "sector": "サービス業",
+        "score": 74.9,
+        "entry_date": "2026-11-30",
+        "entry_price": 2126.0,
+        "exit_date": "2026-12-04",
+        "exit_price": 2111.0,
+        "return_net_pct": -1.003,
+        "benchmark_pct": 2.0259,
+        "excess_pct": -3.0289
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "8173",
+        "name": "Ｊｏｓｈｉｎ",
+        "sector": "小売業",
+        "score": 74.9,
+        "entry_date": "2026-11-30",
+        "entry_price": 4615.0,
+        "exit_date": "2026-12-04",
+        "exit_price": 4455.0,
+        "return_net_pct": -3.7561,
+        "benchmark_pct": 2.0259,
+        "excess_pct": -5.782
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "4612",
+        "name": "日本ペイントホールディングス",
+        "sector": "化学",
+        "score": 74.8,
+        "entry_date": "2026-11-30",
+        "entry_price": 1464.5,
+        "exit_date": "2026-12-04",
+        "exit_price": 1456.5,
+        "return_net_pct": -0.8442,
+        "benchmark_pct": 2.0259,
+        "excess_pct": -2.8701
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "6794",
+        "name": "フォスター電機",
+        "sector": "電気機器",
+        "score": 74.7,
+        "entry_date": "2026-11-30",
+        "entry_price": 4845.0,
+        "exit_date": "2026-12-04",
+        "exit_price": 4500.0,
+        "return_net_pct": -7.399,
+        "benchmark_pct": 2.0259,
+        "excess_pct": -9.4249
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "9616",
+        "name": "共立メンテナンス",
+        "sector": "サービス業",
+        "score": 74.7,
+        "entry_date": "2026-11-30",
+        "entry_price": 3954.0,
+        "exit_date": "2026-12-04",
+        "exit_price": 4085.0,
+        "return_net_pct": 3.0036,
+        "benchmark_pct": 2.0259,
+        "excess_pct": 0.9777
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "9831",
+        "name": "ヤマダホールディングス",
+        "sector": "小売業",
+        "score": 74.7,
+        "entry_date": "2026-11-30",
+        "entry_price": 814.0,
+        "exit_date": "2026-12-04",
+        "exit_price": 853.8,
+        "return_net_pct": 4.5752,
+        "benchmark_pct": 2.0259,
+        "excess_pct": 2.5493
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "9888",
+        "name": "ＵＥＸ",
+        "sector": "卸売業",
+        "score": 74.6,
+        "entry_date": "2026-11-30",
+        "entry_price": 1469.0,
+        "exit_date": "2026-12-04",
+        "exit_price": 1573.0,
+        "return_net_pct": 6.7589,
+        "benchmark_pct": 2.0259,
+        "excess_pct": 4.733
       }
     ]
   },
   "ai_calibration": {
     "by_verdict": {
       "watch": {
-        "n": 34,
-        "avg": 0.209,
+        "n": 46,
+        "avg": -0.088,
         "median": -0.457,
-        "win_rate": 0.382
+        "win_rate": 0.37
       },
       "caution": {
-        "n": 8,
-        "avg": 1.032,
-        "median": 0.255,
-        "win_rate": 0.75
+        "n": 9,
+        "avg": 1.605,
+        "median": 0.312,
+        "win_rate": 0.778
       },
       "avoid": {
         "n": 1,
         "avg": -0.344,
         "median": -0.344,
         "win_rate": 0.0
+      },
+      "recommend": {
+        "n": 2,
+        "avg": -4.795,
+        "median": -4.795,
+        "win_rate": 0.0
       }
     },
-    "recommend_minus_watch_pct": null,
+    "recommend_minus_watch_pct": -4.707,
     "rows": [
       {
         "signal_date": "2026-11-24",
@@ -2151,6 +2755,111 @@
         "verdict": "avoid",
         "rank": 15,
         "return_net_pct": -0.344
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "6532",
+        "verdict": "watch",
+        "rank": 1,
+        "return_net_pct": 6.3471
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "7832",
+        "verdict": "recommend",
+        "rank": 2,
+        "return_net_pct": -6.7799
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "9766",
+        "verdict": "recommend",
+        "rank": 3,
+        "return_net_pct": -2.8092
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "7552",
+        "verdict": "watch",
+        "rank": 4,
+        "return_net_pct": -9.7879
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "4502",
+        "verdict": "watch",
+        "rank": 5,
+        "return_net_pct": -0.1229
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "7867",
+        "verdict": "watch",
+        "rank": 6,
+        "return_net_pct": 0.1995
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "4684",
+        "verdict": "watch",
+        "rank": 7,
+        "return_net_pct": 1.8604
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "6869",
+        "verdict": "watch",
+        "rank": 8,
+        "return_net_pct": -1.1843
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "9616",
+        "verdict": "watch",
+        "rank": 9,
+        "return_net_pct": 3.0036
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "9843",
+        "verdict": "watch",
+        "rank": 10,
+        "return_net_pct": -2.2081
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "2612",
+        "verdict": "watch",
+        "rank": 11,
+        "return_net_pct": -0.9121
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "4565",
+        "verdict": "caution",
+        "rank": 12,
+        "return_net_pct": 6.1858
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "2810",
+        "verdict": "watch",
+        "rank": 13,
+        "return_net_pct": -3.5801
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "4661",
+        "verdict": "watch",
+        "rank": 14,
+        "return_net_pct": -4.3178
+      },
+      {
+        "signal_date": "2026-11-27",
+        "code": "4911",
+        "verdict": "watch",
+        "rank": 15,
+        "return_net_pct": -0.4389
       }
     ]
   },
@@ -2158,246 +2867,130 @@
     "1": {
       "n_per_day": 1,
       "picks": 1,
-      "n_filled": 0,
+      "n_filled": 1,
       "n_pending": 0,
-      "fill_rate": null,
-      "avg_return_pct": null,
-      "median_return_pct": null,
-      "win_rate": null,
-      "avg_excess_pct": null,
-      "best": null,
-      "worst": null
+      "fill_rate": 1.0,
+      "avg_return_pct": -7.169,
+      "median_return_pct": -7.169,
+      "win_rate": 0.0,
+      "avg_excess_pct": -7.824,
+      "best": {
+        "code": "7832",
+        "name": "バンダイナムコホールディングス",
+        "return_net_pct": -7.169
+      },
+      "worst": {
+        "code": "7832",
+        "name": "バンダイナムコホールディングス",
+        "return_net_pct": -7.169
+      }
     },
     "3": {
       "n_per_day": 3,
       "picks": 2,
-      "n_filled": 0,
+      "n_filled": 2,
       "n_pending": 0,
-      "fill_rate": null,
-      "avg_return_pct": null,
-      "median_return_pct": null,
-      "win_rate": null,
-      "avg_excess_pct": null,
-      "best": null,
-      "worst": null
+      "fill_rate": 1.0,
+      "avg_return_pct": -5.639,
+      "median_return_pct": -5.639,
+      "win_rate": 0.0,
+      "avg_excess_pct": -6.294,
+      "best": {
+        "code": "9766",
+        "name": "コナミグループ",
+        "return_net_pct": -4.1096
+      },
+      "worst": {
+        "code": "7832",
+        "name": "バンダイナムコホールディングス",
+        "return_net_pct": -7.169
+      }
     },
     "5": {
       "n_per_day": 5,
       "picks": 2,
-      "n_filled": 0,
+      "n_filled": 2,
       "n_pending": 0,
-      "fill_rate": null,
-      "avg_return_pct": null,
-      "median_return_pct": null,
-      "win_rate": null,
-      "avg_excess_pct": null,
-      "best": null,
-      "worst": null
+      "fill_rate": 1.0,
+      "avg_return_pct": -5.639,
+      "median_return_pct": -5.639,
+      "win_rate": 0.0,
+      "avg_excess_pct": -6.294,
+      "best": {
+        "code": "9766",
+        "name": "コナミグループ",
+        "return_net_pct": -4.1096
+      },
+      "worst": {
+        "code": "7832",
+        "name": "バンダイナムコホールディングス",
+        "return_net_pct": -7.169
+      }
     }
   },
   "breakdown": {
-    "by_entry_type": {},
-    "by_overheat": {},
-    "by_sector": {},
-    "by_verdict": {}
+    "by_entry_type": {
+      "追いかけ": {
+        "n": 2,
+        "avg": -5.639,
+        "median": -5.639,
+        "win_rate": 0.0
+      }
+    },
+    "by_overheat": {
+      "低": {
+        "n": 2,
+        "avg": -5.639,
+        "median": -5.639,
+        "win_rate": 0.0
+      }
+    },
+    "by_sector": {
+      "その他製品": {
+        "n": 1,
+        "avg": -7.169,
+        "median": -7.169,
+        "win_rate": 0.0
+      },
+      "情報・通信業": {
+        "n": 1,
+        "avg": -4.11,
+        "median": -4.11,
+        "win_rate": 0.0
+      }
+    },
+    "by_verdict": {
+      "推奨": {
+        "n": 2,
+        "avg": -5.639,
+        "median": -5.639,
+        "win_rate": 0.0
+      }
+    }
   },
   "notes": [
-    "今週は約定まで至った推奨がありませんでした（押し目・ブレイク未到達、または相場急変）。"
+    "約定して決済まで確定した2件の1件あたり平均損益は-5.64%でした。同じ期間の市場平均（TOPIX）は+0.66%なので、市場を6.29%ポイント下回りました。件数が少ない週は偶然も混じるため、1週の結果だけで良い・悪いを断定しません。",
+    "技術スコアの順位と、その後の上がり具合はほぼ関係ありませんでした（順位相関 -0.14）。スコアが高い＝上がる、とは言えない週でした。",
+    "AIが『推奨』とした銘柄は、『様子見』より1件あたり平均4.71%ポイント悪い結果でした。AIの強気判定が裏目に出た週なので、次回は慎重に見ます。"
   ],
   "actions": [
-    "過熱度『低』（40件・平均-3.834%）は 減点 +0.00。"
+    "過熱度『低』（25件・平均-2.627%）は 減点 +0.00。"
   ],
   "feedback": {
     "enabled": true,
     "window_weeks": 6,
-    "n_filled": 40,
-    "baseline_avg_pct": -3.834,
+    "n_filled": 25,
+    "baseline_avg_pct": -2.627,
     "overheat_delta": {
       "low": 0.0
     },
     "overheat_stats": {
       "low": {
-        "n": 40,
-        "avg": -3.834
+        "n": 25,
+        "avg": -2.627
       }
     },
     "note": "実績に基づき過熱度別のスコア補正を適用（縮小推定・上限±3.0）"
   },
-  "next_week_plan": {
-    "generated_at": "2026-11-28T08:32:32",
-    "week": "2026-W49",
-    "based_on_date": "2026-11-27",
-    "score_version": "v3-research_upside-2026-10-18",
-    "prompt_version": "2026-11-22-1",
-    "provider": "deepseek",
-    "model": "deepseek-flash",
-    "candidates": [
-      {
-        "code": "7832",
-        "name": "バンダイナムコホールディングス",
-        "score": 85.0,
-        "verdict": "recommend",
-        "in_range": false
-      },
-      {
-        "code": "9766",
-        "name": "コナミグループ",
-        "score": 78.9,
-        "verdict": "recommend",
-        "in_range": false
-      },
-      {
-        "code": "9831",
-        "name": "ヤマダホールディングス",
-        "score": 74.7,
-        "verdict": "recommend",
-        "in_range": true
-      },
-      {
-        "code": "6532",
-        "name": "ベイカレント",
-        "score": 88.6,
-        "verdict": null,
-        "in_range": false
-      },
-      {
-        "code": "7867",
-        "name": "タカラトミー",
-        "score": 86.5,
-        "verdict": null,
-        "in_range": false
-      },
-      {
-        "code": "2612",
-        "name": "かどや製油",
-        "score": 86.1,
-        "verdict": null,
-        "in_range": false
-      },
-      {
-        "code": "4565",
-        "name": "ネクセラファーマ",
-        "score": 85.6,
-        "verdict": null,
-        "in_range": true
-      },
-      {
-        "code": "7552",
-        "name": "ハピネット",
-        "score": 85.0,
-        "verdict": null,
-        "in_range": false
-      },
-      {
-        "code": "4911",
-        "name": "資生堂",
-        "score": 84.1,
-        "verdict": null,
-        "in_range": false
-      },
-      {
-        "code": "4933",
-        "name": "Ｉ－ｎｅ",
-        "score": 83.4,
-        "verdict": null,
-        "in_range": true
-      },
-      {
-        "code": "6191",
-        "name": "エアトリ",
-        "score": 82.3,
-        "verdict": null,
-        "in_range": true
-      },
-      {
-        "code": "7550",
-        "name": "ゼンショーホールディングス",
-        "score": 82.3,
-        "verdict": null,
-        "in_range": false
-      },
-      {
-        "code": "3399",
-        "name": "丸千代山岡家",
-        "score": 81.0,
-        "verdict": null,
-        "in_range": false
-      },
-      {
-        "code": "7453",
-        "name": "良品計画",
-        "score": 81.0,
-        "verdict": null,
-        "in_range": false
-      },
-      {
-        "code": "4502",
-        "name": "武田薬品工業",
-        "score": 79.9,
-        "verdict": null,
-        "in_range": false
-      }
-    ],
-    "plan": {
-      "market_view": "直近の答え合わせは建玉0・OCO確定0・見送り0で実弾なし。候補はゲーム・玩具・内需に材料が集中し、指数は高値圏だが過熱は軽度〜中。来週は高値追いを避け、押し目指値と打診で最大3銘柄に分散する構え。",
-      "top_pick": {
-        "code": "7867",
-        "name": "タカラトミー",
-        "reason": "approve_strongで増配・業績好調、RSI57.8と過熱限定的。5,294円で100株実行可、押し目が買い時。",
-        "entry_strategy": "寄成または5,250〜5,290円の押し目指値。5,350円超は追わない",
-        "entry_price": 5290,
-        "tp_price": 5750,
-        "sl_price": 5000,
-        "scenario": "玩具・IP好調と増配を背景に高値更新を試す。5,300円台定着なら5,750円、失速時は5,000円で撤退。",
-        "confidence": "高"
-      },
-      "backups": [
-        {
-          "code": "9831",
-          "name": "ヤマダホールディングス",
-          "reason": "3,000円以下でapprove、PBR0.75の低位とカップ形成。ただしRSI76のため押し目限定。",
-          "entry_strategy": "798〜812円の押し目指値、追いかけない",
-          "entry_price": 810
-        },
-        {
-          "code": "4911",
-          "name": "資生堂",
-          "reason": "上方修正と構造改革で最悪期脱出。RSI59で過熱限定的、4,224円で100株実行可。",
-          "entry_strategy": "4,150〜4,220円の押し目指値、寄成は4,220円以下",
-          "entry_price": 4200
-        }
-      ],
-      "avoid": [
-        {
-          "code": "7832",
-          "reason": "approve_strongだが7,405円で100株74万円、60万円口座では執行不可。52週高値・乖離+11%の追いかけも避ける。"
-        },
-        {
-          "code": "9766",
-          "reason": "hold_watch/priced_in、31,190円で100株311万円と執行不可。過熱・出尽くし警戒。"
-        },
-        {
-          "code": "6532",
-          "reason": "hold_watch/priced_in、13,725円で100株137万円と執行不可。高値掴みリスク。"
-        },
-        {
-          "code": "4565",
-          "reason": "hold_watch/priced_in、25日乖離+25%と過熱。バイオ株の高値掴み回避。"
-        },
-        {
-          "code": "4933",
-          "reason": "reject（MBO・上場廃止予定・ディスカウントTOB）"
-        },
-        {
-          "code": "2612",
-          "reason": "hold_watch/priced_in、TOBイベントでスイング妙味薄く上場廃止リスク。"
-        },
-        {
-          "code": "4502",
-          "reason": "hold_watch/priced_in、RSI72.5・配当性向100%超で追いかけ回避。"
-        }
-      ],
-      "risk_notes": "高値圏のため寄り付き急騰時は見送り、出来高細化や北米出荷遅延の再燃に注意。60万円口座では7867を1銘柄買うと余力約7万円、追加は3,000円以下銘柄を少量に限定。"
-    }
-  }
+  "next_week_plan": null
 }

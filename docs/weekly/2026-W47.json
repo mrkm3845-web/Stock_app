@@ -2,7 +2,7 @@
   "week": "2026-W47",
   "start": "2026-11-16",
   "end": "2026-11-20",
-  "generated_at": "2026-11-28T08:31:51",
+  "generated_at": "2026-12-05T00:01:14",
   "review_rule": {
     "entry": "entry_plan通り（翌営業日寄成 or 押し目指値。未到達は見送り）",
     "exit": "OCO（利確=指値／損切=逆指値）。同日両到達は損切優先。未到達は最大保有日数の引け",
@@ -13,20 +13,20 @@
   },
   "summary": {
     "picks_total": 12,
-    "n_filled": 0,
+    "n_filled": 2,
     "n_not_filled": 1,
-    "n_pending": 11,
+    "n_pending": 9,
     "n_no_data": 0,
     "n_entered": 11,
-    "fill_rate": 0.0,
-    "avg_return_pct": null,
-    "median_return_pct": null,
-    "win_rate": null,
-    "avg_benchmark_pct": null,
-    "avg_excess_pct": null,
-    "beat_benchmark_rate": null,
-    "rule_avg_return_pct": null,
-    "rule_win_rate": null,
+    "fill_rate": 0.667,
+    "avg_return_pct": 3.813,
+    "median_return_pct": 3.813,
+    "win_rate": 0.5,
+    "avg_benchmark_pct": 4.42,
+    "avg_excess_pct": -0.607,
+    "beat_benchmark_rate": 0.5,
+    "rule_avg_return_pct": 3.813,
+    "rule_win_rate": 0.5,
     "avg_weekly_return_pct": 0.812,
     "weekly_win_rate": 0.545,
     "n_missed_evaluated": 1,
@@ -41,8 +41,16 @@
     "experiment_ids": [
       "research_upside_v3_2026-10"
     ],
-    "best": null,
-    "worst": null
+    "best": {
+      "code": "6532",
+      "name": "ベイカレント",
+      "return_net_pct": 13.3995
+    },
+    "worst": {
+      "code": "7581",
+      "name": "サイゼリヤ",
+      "return_net_pct": -5.7729
+    }
   },
   "trades": [
     {
@@ -224,21 +232,31 @@
       },
       "fill_date": "2026-11-19",
       "fill_price": 12780.0,
-      "status": "pending",
-      "exit_oco": null,
+      "status": "filled",
+      "exit_oco": {
+        "date": "2026-12-03",
+        "price": 14536.0,
+        "reason": "利確",
+        "return_net_pct": 13.3995
+      },
       "exit_weekly": {
         "date": "2026-11-20",
         "price": 12705.0,
         "return_net_pct": -0.8846,
         "source": "intraday_1130"
       },
-      "exit_rule": null,
-      "return_gross_pct": null,
-      "return_net_pct": null,
-      "return_rule_pct": null,
+      "exit_rule": {
+        "date": "2026-12-03",
+        "price": 14536.0,
+        "reason": "利確",
+        "return_net_pct": 13.3995
+      },
+      "return_gross_pct": 13.7402,
+      "return_net_pct": 13.3995,
+      "return_rule_pct": 13.3995,
       "return_weekly_pct": -0.8846,
-      "benchmark_pct": null,
-      "excess_pct": null,
+      "benchmark_pct": 4.3081,
+      "excess_pct": 9.0914,
       "exit_price_source": null,
       "missed_return_pct": null,
       "missed_entry_date": null,
@@ -581,21 +599,31 @@
       },
       "fill_date": "2026-11-24",
       "fill_price": 8780.0,
-      "status": "pending",
-      "exit_oco": null,
+      "status": "filled",
+      "exit_oco": {
+        "date": "2026-12-01",
+        "price": 8298.0,
+        "reason": "損切り",
+        "return_net_pct": -5.7729
+      },
       "exit_weekly": {
         "date": "2026-11-27",
         "price": 8670.0,
         "return_net_pct": -1.5486,
         "source": "intraday_1130"
       },
-      "exit_rule": null,
-      "return_gross_pct": null,
-      "return_net_pct": null,
-      "return_rule_pct": null,
+      "exit_rule": {
+        "date": "2026-12-01",
+        "price": 8298.0,
+        "reason": "損切り",
+        "return_net_pct": -5.7729
+      },
+      "return_gross_pct": -5.4897,
+      "return_net_pct": -5.7729,
+      "return_rule_pct": -5.7729,
       "return_weekly_pct": -1.5486,
-      "benchmark_pct": null,
-      "excess_pct": null,
+      "benchmark_pct": 4.5329,
+      "excess_pct": -10.3058,
       "exit_price_source": null,
       "missed_return_pct": null,
       "missed_entry_date": null,
@@ -3982,69 +4010,129 @@
     "1": {
       "n_per_day": 1,
       "picks": 5,
-      "n_filled": 0,
-      "n_pending": 5,
-      "fill_rate": null,
-      "avg_return_pct": null,
-      "median_return_pct": null,
-      "win_rate": null,
-      "avg_excess_pct": null,
-      "best": null,
-      "worst": null
+      "n_filled": 2,
+      "n_pending": 3,
+      "fill_rate": 1.0,
+      "avg_return_pct": 3.813,
+      "median_return_pct": 3.813,
+      "win_rate": 0.5,
+      "avg_excess_pct": -0.607,
+      "best": {
+        "code": "6532",
+        "name": "ベイカレント",
+        "return_net_pct": 13.3995
+      },
+      "worst": {
+        "code": "7581",
+        "name": "サイゼリヤ",
+        "return_net_pct": -5.7729
+      }
     },
     "3": {
       "n_per_day": 3,
       "picks": 11,
-      "n_filled": 0,
-      "n_pending": 10,
-      "fill_rate": 0.0,
-      "avg_return_pct": null,
-      "median_return_pct": null,
-      "win_rate": null,
-      "avg_excess_pct": null,
-      "best": null,
-      "worst": null
+      "n_filled": 2,
+      "n_pending": 8,
+      "fill_rate": 0.667,
+      "avg_return_pct": 3.813,
+      "median_return_pct": 3.813,
+      "win_rate": 0.5,
+      "avg_excess_pct": -0.607,
+      "best": {
+        "code": "6532",
+        "name": "ベイカレント",
+        "return_net_pct": 13.3995
+      },
+      "worst": {
+        "code": "7581",
+        "name": "サイゼリヤ",
+        "return_net_pct": -5.7729
+      }
     },
     "5": {
       "n_per_day": 5,
       "picks": 12,
-      "n_filled": 0,
-      "n_pending": 11,
-      "fill_rate": 0.0,
-      "avg_return_pct": null,
-      "median_return_pct": null,
-      "win_rate": null,
-      "avg_excess_pct": null,
-      "best": null,
-      "worst": null
+      "n_filled": 2,
+      "n_pending": 9,
+      "fill_rate": 0.667,
+      "avg_return_pct": 3.813,
+      "median_return_pct": 3.813,
+      "win_rate": 0.5,
+      "avg_excess_pct": -0.607,
+      "best": {
+        "code": "6532",
+        "name": "ベイカレント",
+        "return_net_pct": 13.3995
+      },
+      "worst": {
+        "code": "7581",
+        "name": "サイゼリヤ",
+        "return_net_pct": -5.7729
+      }
     }
   },
   "breakdown": {
-    "by_entry_type": {},
-    "by_overheat": {},
-    "by_sector": {},
-    "by_verdict": {}
+    "by_entry_type": {
+      "追いかけ": {
+        "n": 2,
+        "avg": 3.813,
+        "median": 3.813,
+        "win_rate": 0.5
+      }
+    },
+    "by_overheat": {
+      "低": {
+        "n": 2,
+        "avg": 3.813,
+        "median": 3.813,
+        "win_rate": 0.5
+      }
+    },
+    "by_sector": {
+      "サービス業": {
+        "n": 1,
+        "avg": 13.399,
+        "median": 13.399,
+        "win_rate": 1.0
+      },
+      "小売業": {
+        "n": 1,
+        "avg": -5.773,
+        "median": -5.773,
+        "win_rate": 0.0
+      }
+    },
+    "by_verdict": {
+      "推奨": {
+        "n": 2,
+        "avg": 3.813,
+        "median": 3.813,
+        "win_rate": 0.5
+      }
+    }
   },
   "notes": [
-    "まだ決済が確定していない建玉（未確定）が11件あります。決めた利確・損切（OCO）に届くか、最大保有日数を過ぎると確定するため、翌週以降に結果が出ます。",
+    "まだ決済が確定していない建玉（未確定）が9件あります。決めた利確・損切（OCO）に届くか、最大保有日数を過ぎると確定するため、翌週以降に結果が出ます。",
     "買わずに見送った1件は、翌日に成行で買っていれば平均-2.02%でした（上昇0件/下落1件）。待ったことで、下がる銘柄を避けられた（回避できた）ことを意味します。",
-    "今週は利確・損切りまで確定した取引がまだありません。翌週以降に順次確定します。"
+    "約定して決済まで確定した2件の1件あたり平均損益は+3.81%でした。同じ期間の市場平均（TOPIX）は+4.42%なので、市場を0.61%ポイント下回りました。件数が少ない週は偶然も混じるため、1週の結果だけで良い・悪いを断定しません。",
+    "技術スコアの順位と、その後の上がり具合はほぼ関係ありませんでした（順位相関 -0.16）。スコアが高い＝上がる、とは言えない週でした。",
+    "AIが『推奨』とした銘柄は、『様子見』より1件あたり平均0.46%ポイント悪い結果でした。AIの強気判定が裏目に出た週なので、次回は慎重に見ます。"
   ],
   "actions": [
-    "過熱度『低』（40件・平均-3.834%）は 減点 +0.00。"
+    "過熱度『低』（25件・平均-2.627%）は 減点 +0.00。"
   ],
   "feedback": {
     "enabled": true,
     "window_weeks": 6,
-    "n_filled": 40,
-    "baseline_avg_pct": -3.834,
+    "n_filled": 25,
+    "baseline_avg_pct": -2.627,
     "overheat_delta": {
       "low": 0.0
     },
     "overheat_stats": {
       "low": {
-        "n": 40,
-        "avg": -3.834
+        "n": 25,
+        "avg": -2.627
       }
     },
     "note": "実績に基づき過熱度別のスコア補正を適用（縮小推定・上限±3.0）"
