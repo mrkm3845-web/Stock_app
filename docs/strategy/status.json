@@ -1,8 +1,8 @@
 {
-  "plan_id": "2026-12-02-1612",
-  "checked_at": "2026-12-07T20:22:05.236183+09:00",
+  "plan_id": "2026-12-09-0627",
+  "checked_at": "2026-12-09T06:27:42.473207+09:00",
   "source": "eod",
-  "data_asof": "2026-12-07",
+  "data_asof": "2026-12-08",
   "market": {
     "regime": {
       "ticker": "1306.T",
@@ -12,11 +12,11 @@
       "risk_on": true
     },
     "breadth": {
-      "n": 2895,
+      "n": 2902,
       "low_sample": false,
       "above_sma25_pct": 49.7,
       "above_sma200_pct": 41.7,
-      "avg_ret5_pct": 0.81
+      "avg_ret5_pct": 0.82
     },
     "bank_sector": {
       "n": 77,
@@ -33,7 +33,7 @@
       "kind": "position",
       "sector": "情報・通信業",
       "sector_color": "green",
-      "sector_above_sma25_pct": 55.4,
+      "sector_above_sma25_pct": 55.2,
       "status": "hold",
       "current_price": 514.0,
       "high": 514.0,
@@ -44,9 +44,9 @@
       "distance_pct": 3.11284046692607,
       "action": "保有継続",
       "source": "history-close",
-      "asof": "2026-12-07",
+      "asof": "2026-12-08",
       "last_notified_status": "hold",
-      "last_notified_at": "2026-12-04T21:41:12.431175+09:00",
+      "last_notified_at": "2026-12-09T06:27:42.473207+09:00",
       "last_near_date": null
     }
   ],
