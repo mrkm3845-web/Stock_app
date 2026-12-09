@@ -1,29 +1,29 @@
 {
   "plan_id": "2026-12-09-0627",
-  "checked_at": "2026-12-09T06:27:42.473207+09:00",
+  "checked_at": "2026-12-09T09:50:16.890960+09:00",
   "source": "eod",
   "data_asof": "2026-12-08",
   "market": {
     "regime": {
       "ticker": "1306.T",
-      "close": 409.2,
-      "sma": 404.9,
+      "close": 409.6,
+      "sma": 405.0,
       "sma_days": 200,
       "risk_on": true
     },
     "breadth": {
       "n": 2902,
       "low_sample": false,
-      "above_sma25_pct": 49.7,
-      "above_sma200_pct": 41.7,
-      "avg_ret5_pct": 0.82
+      "above_sma25_pct": 51.0,
+      "above_sma200_pct": 41.3,
+      "avg_ret5_pct": 0.57
     },
     "bank_sector": {
       "n": 77,
       "low_sample": false,
-      "above_sma25_pct": 1.3,
-      "above_sma200_pct": 16.9,
-      "avg_ret5_pct": -2.01
+      "above_sma25_pct": 5.2,
+      "above_sma200_pct": 19.5,
+      "avg_ret5_pct": -1.46
     }
   },
   "items": [
@@ -33,24 +33,47 @@
       "kind": "position",
       "sector": "情報・通信業",
       "sector_color": "green",
-      "sector_above_sma25_pct": 55.2,
+      "sector_above_sma25_pct": 53.7,
       "status": "hold",
-      "current_price": 514.0,
-      "high": 514.0,
-      "low": 514.0,
+      "current_price": 506.0,
+      "high": 506.0,
+      "low": 506.0,
       "entry_price": 515.8,
       "stop": 498,
       "take_profit": 560,
-      "distance_pct": 3.11284046692607,
+      "distance_pct": 1.5810276679841897,
       "action": "保有継続",
       "source": "history-close",
       "asof": "2026-12-08",
       "last_notified_status": "hold",
-      "last_notified_at": "2026-12-09T06:27:42.473207+09:00",
+      "last_notified_at": "2026-12-09T09:50:16.890960+09:00",
+      "last_near_date": null
+    },
+    {
+      "code": "2492",
+      "name": "インフォマート",
+      "kind": "position",
+      "sector": "サービス業",
+      "sector_color": "yellow",
+      "sector_above_sma25_pct": 42.9,
+      "status": "hold",
+      "current_price": 779.0,
+      "high": 779.0,
+      "low": 779.0,
+      "entry_price": 766,
+      "stop": 748,
+      "take_profit": 845,
+      "distance_pct": 3.979460847240052,
+      "action": "保有継続",
+      "source": "history-close",
+      "asof": "2026-12-08",
+      "last_notified_status": "hold",
+      "last_notified_at": "2026-12-09T09:50:16.890960+09:00",
       "last_near_date": null
     }
   ],
   "today_actions": [
-    "4689 ＬＩＮＥヤフー：保有継続"
+    "4689 ＬＩＮＥヤフー：保有継続",
+    "2492 インフォマート：保有継続"
   ]
 }
