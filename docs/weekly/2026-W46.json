@@ -2,7 +2,7 @@
   "week": "2026-W46",
   "start": "2026-11-09",
   "end": "2026-11-13",
-  "generated_at": "2026-12-05T00:01:13",
+  "generated_at": "2026-12-12T00:01:26",
   "review_rule": {
     "entry": "entry_plan通り（翌営業日寄成 or 押し目指値。未到達は見送り）",
     "exit": "OCO（利確=指値／損切=逆指値）。同日両到達は損切優先。未到達は最大保有日数の引け",
@@ -13,20 +13,20 @@
   },
   "summary": {
     "picks_total": 10,
-    "n_filled": 3,
+    "n_filled": 4,
     "n_not_filled": 4,
-    "n_pending": 3,
+    "n_pending": 2,
     "n_no_data": 0,
     "n_entered": 6,
-    "fill_rate": 0.429,
-    "avg_return_pct": 0.176,
-    "median_return_pct": -2.939,
-    "win_rate": 0.333,
-    "avg_benchmark_pct": -2.411,
-    "avg_excess_pct": 2.587,
-    "beat_benchmark_rate": 0.333,
-    "rule_avg_return_pct": 0.176,
-    "rule_win_rate": 0.333,
+    "fill_rate": 0.5,
+    "avg_return_pct": -1.174,
+    "median_return_pct": -4.081,
+    "win_rate": 0.25,
+    "avg_benchmark_pct": -3.136,
+    "avg_excess_pct": 1.962,
+    "beat_benchmark_rate": 0.5,
+    "rule_avg_return_pct": -1.174,
+    "rule_win_rate": 0.25,
     "avg_weekly_return_pct": -0.885,
     "weekly_win_rate": 0.667,
     "n_missed_evaluated": 4,
@@ -349,21 +349,31 @@
       },
       "fill_date": "2026-11-13",
       "fill_price": 12694.0,
-      "status": "pending",
-      "exit_oco": null,
+      "status": "filled",
+      "exit_oco": {
+        "date": "2026-12-11",
+        "price": 12067.0,
+        "reason": "損切り",
+        "return_net_pct": -5.2241
+      },
       "exit_weekly": {
         "date": "2026-11-13",
         "price": 12985.0,
         "return_net_pct": 1.986,
         "source": "intraday_1130"
       },
-      "exit_rule": null,
-      "return_gross_pct": null,
-      "return_net_pct": null,
-      "return_rule_pct": null,
+      "exit_rule": {
+        "date": "2026-12-11",
+        "price": 12067.0,
+        "reason": "損切り",
+        "return_net_pct": -5.2241
+      },
+      "return_gross_pct": -4.9393,
+      "return_net_pct": -5.2241,
+      "return_rule_pct": -5.2241,
       "return_weekly_pct": 1.986,
-      "benchmark_pct": null,
-      "excess_pct": null,
+      "benchmark_pct": -5.3096,
+      "excess_pct": 0.0855,
       "exit_price_source": null,
       "missed_return_pct": null,
       "missed_entry_date": null,
@@ -3959,13 +3969,13 @@
     "3": {
       "n_per_day": 3,
       "picks": 9,
-      "n_filled": 3,
-      "n_pending": 3,
-      "fill_rate": 0.5,
-      "avg_return_pct": 0.176,
-      "median_return_pct": -2.939,
-      "win_rate": 0.333,
-      "avg_excess_pct": 2.587,
+      "n_filled": 4,
+      "n_pending": 2,
+      "fill_rate": 0.571,
+      "avg_return_pct": -1.174,
+      "median_return_pct": -4.081,
+      "win_rate": 0.25,
+      "avg_excess_pct": 1.962,
       "best": {
         "code": "4911",
         "name": "資生堂",
@@ -3980,13 +3990,13 @@
     "5": {
       "n_per_day": 5,
       "picks": 10,
-      "n_filled": 3,
-      "n_pending": 3,
-      "fill_rate": 0.429,
-      "avg_return_pct": 0.176,
-      "median_return_pct": -2.939,
-      "win_rate": 0.333,
-      "avg_excess_pct": 2.587,
+      "n_filled": 4,
+      "n_pending": 2,
+      "fill_rate": 0.5,
+      "avg_return_pct": -1.174,
+      "median_return_pct": -4.081,
+      "win_rate": 0.25,
+      "avg_excess_pct": 1.962,
       "best": {
         "code": "4911",
         "name": "資生堂",
@@ -4002,9 +4012,9 @@
   "breakdown": {
     "by_entry_type": {
       "押し目待ち": {
-        "n": 2,
-        "avg": -5.143,
-        "median": -5.143,
+        "n": 3,
+        "avg": -5.17,
+        "median": -5.224,
         "win_rate": 0.0
       },
       "追いかけ": {
@@ -4016,10 +4026,10 @@
     },
     "by_overheat": {
       "低": {
-        "n": 3,
-        "avg": 0.176,
-        "median": -2.939,
-        "win_rate": 0.333
+        "n": 4,
+        "avg": -1.174,
+        "median": -4.081,
+        "win_rate": 0.25
       }
     },
     "by_sector": {
@@ -4034,39 +4044,45 @@
         "avg": 10.814,
         "median": 10.814,
         "win_rate": 1.0
+      },
+      "小売業": {
+        "n": 1,
+        "avg": -5.224,
+        "median": -5.224,
+        "win_rate": 0.0
       }
     },
     "by_verdict": {
       "推奨": {
-        "n": 3,
-        "avg": 0.176,
-        "median": -2.939,
-        "win_rate": 0.333
+        "n": 4,
+        "avg": -1.174,
+        "median": -4.081,
+        "win_rate": 0.25
       }
     }
   },
   "notes": [
-    "まだ決済が確定していない建玉（未確定）が3件あります。決めた利確・損切（OCO）に届くか、最大保有日数を過ぎると確定するため、翌週以降に結果が出ます。",
+    "まだ決済が確定していない建玉（未確定）が2件あります。決めた利確・損切（OCO）に届くか、最大保有日数を過ぎると確定するため、翌週以降に結果が出ます。",
     "買わずに見送った4件は、翌日に成行で買っていれば平均+3.69%でした（上昇4件/下落0件）。押し目を待つあまり、上がった銘柄に乗れなかった（機会損失）ことを意味します。",
-    "約定して決済まで確定した3件の1件あたり平均損益は+0.18%でした。同じ期間の市場平均（TOPIX）は-2.41%なので、市場を2.59%ポイント上回りました。件数が少ない週は偶然も混じるため、1週の結果だけで良い・悪いを断定しません。",
+    "約定して決済まで確定した4件の1件あたり平均損益は-1.17%でした。同じ期間の市場平均（TOPIX）は-3.14%なので、市場を1.96%ポイント上回りました。件数が少ない週は偶然も混じるため、1週の結果だけで良い・悪いを断定しません。",
     "技術スコアの順位と、その後の上がり具合はほぼ関係ありませんでした（順位相関 +0.11）。スコアが高い＝上がる、とは言えない週でした。",
     "AIが『推奨』とした銘柄は、『様子見』より1件あたり平均+0.20%ポイント良い結果でした。AIの強気判定がある程度機能したことを示します。"
   ],
   "actions": [
-    "過熱度『低』（25件・平均-2.627%）は 減点 +0.00。"
+    "過熱度『低』（24件・平均-3.243%）は 減点 +0.00。"
   ],
   "feedback": {
     "enabled": true,
     "window_weeks": 6,
-    "n_filled": 25,
-    "baseline_avg_pct": -2.627,
+    "n_filled": 24,
+    "baseline_avg_pct": -3.243,
     "overheat_delta": {
       "low": 0.0
     },
     "overheat_stats": {
       "low": {
-        "n": 25,
-        "avg": -2.627
+        "n": 24,
+        "avg": -3.243
       }
     },
     "note": "実績に基づき過熱度別のスコア補正を適用（縮小推定・上限±3.0）"
