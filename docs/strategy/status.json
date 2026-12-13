@@ -1,6 +1,6 @@
 {
-  "plan_id": "2026-12-09-0627",
-  "checked_at": "2026-12-11T20:22:00.989746+09:00",
+  "plan_id": "2026-12-14-0622",
+  "checked_at": "2026-12-14T06:23:25.403328+09:00",
   "source": "eod",
   "data_asof": "2026-12-11",
   "market": {
@@ -9,14 +9,15 @@
       "close": 396.9,
       "sma": 405.1,
       "sma_days": 200,
-      "risk_on": false
+      "risk_on": false,
+      "stale_fallback": true
     },
     "breadth": {
-      "n": 2905,
+      "n": 2895,
       "low_sample": false,
-      "above_sma25_pct": 46.6,
-      "above_sma200_pct": 40.2,
-      "avg_ret5_pct": 102419.12
+      "above_sma25_pct": 46.7,
+      "above_sma200_pct": 40.3,
+      "avg_ret5_pct": 102772.89
     },
     "bank_sector": {
       "n": 77,
@@ -28,34 +29,12 @@
   },
   "items": [
     {
-      "code": "2492",
-      "name": "インフォマート",
-      "kind": "position",
-      "sector": "サービス業",
-      "sector_color": "yellow",
-      "sector_above_sma25_pct": 49.5,
-      "status": "stop_hit",
-      "current_price": 695.0,
-      "high": 695.0,
-      "low": 695.0,
-      "entry_price": 766,
-      "stop": 748,
-      "take_profit": 845,
-      "distance_pct": 7.625899280575539,
-      "action": "損切り748に到達。OCO約定を確認",
-      "source": "history-close",
-      "asof": "2026-12-11",
-      "last_notified_status": "stop_hit",
-      "last_notified_at": "2026-12-11T12:15:44.076919+09:00",
-      "last_near_date": null
-    },
-    {
       "code": "4689",
       "name": "ＬＩＮＥヤフー",
       "kind": "position",
       "sector": "情報・通信業",
       "sector_color": "green",
-      "sector_above_sma25_pct": 52.1,
+      "sector_above_sma25_pct": 52.3,
       "status": "hold",
       "current_price": 513.0,
       "high": 513.0,
@@ -68,12 +47,11 @@
       "source": "history-close",
       "asof": "2026-12-11",
       "last_notified_status": "hold",
-      "last_notified_at": "2026-12-09T09:50:16.890960+09:00",
+      "last_notified_at": "2026-12-14T06:23:25.403328+09:00",
       "last_near_date": null
     }
   ],
   "today_actions": [
-    "2492 インフォマート：損切り748に到達。OCO約定を確認",
     "4689 ＬＩＮＥヤフー：保有継続"
   ]
 }
