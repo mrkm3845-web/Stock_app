@@ -1,69 +1,37 @@
 # プロジェクト現状ステータス（最新）
 
-> このファイルが「いま何が実装済みで、何が残っているか」の最新情報源です。
-> 新しいセッションは **このファイル＋[`back_tester/README.md`](back_tester/README.md)** を読めば全体像を把握できます。
-> 設計の背景は [`IMPROVEMENT_PLAN.md`](IMPROVEMENT_PLAN.md) を参照（※実装が進み一部古い）。
-> コミュニケーションは **日本語のみ**（[`AGENTS.md`](AGENTS.md)）。
+> このファイルが「いま何が実装済みか（現行仕様・パラメータ・制約）」の正です。
+> 新しいセッションではまず **[`AGENTS.md`](AGENTS.md) と [`docs/PLAN.md`](docs/PLAN.md)** を読み、仕様詳細が必要なときだけ本ファイルと [`back_tester/README.md`](back_tester/README.md) を参照してください。
+> 運用手順（同期・Actions起動・作戦ノート／台帳更新）は [`docs/OPS_COMMANDS.md`](docs/OPS_COMMANDS.md)、過去フェーズの記録は [`docs/PLAN_ARCHIVE.md`](docs/PLAN_ARCHIVE.md)、旧設計背景は [`IMPROVEMENT_PLAN.md`](IMPROVEMENT_PLAN.md) へ分離しています。
 
 ---
 
-## 2026-11-15 現状サマリ（次セッションはここから）
+## 現状サマリ（2026-12 時点）
 
 **ドキュメントの役割**
-- **このファイル（PROJECT_STATUS.md）**: 現行仕様・実験状態・残タスクの**正**。最初に読む。
+- [`AGENTS.md`](AGENTS.md): 全セッション共通の不変ルール（薄く保つ）。
+- [`docs/PLAN.md`](docs/PLAN.md): 現在地と**今回やる1フェーズ**（最初に読む）。
+- **このファイル（PROJECT_STATUS.md）**: 現行仕様・パラメータ・既知の制約の**正**。
+- [`docs/OPS_COMMANDS.md`](docs/OPS_COMMANDS.md): データ同期・ワークフロー起動・作戦ノート／台帳の運用手順。
 - [`back_tester/README.md`](back_tester/README.md): バックテスト／研究スクリプトの仕様と実行方法。
-- [`IMPROVEMENT_PLAN.md`](IMPROVEMENT_PLAN.md): 設計の**背景・経緯**（古い記述あり。現行仕様はこのファイルを見る）。
-- [`AGENTS.md`](AGENTS.md): 運用ルール（日本語・同期・ワークフロー実行手順）。
+- [`docs/PLAN_ARCHIVE.md`](docs/PLAN_ARCHIVE.md) / [`IMPROVEMENT_PLAN.md`](IMPROVEMENT_PLAN.md): 完了済みログ・旧設計背景（通常は読まない）。
 
 **現行スコア = v3（トレンド＋流動性）**
 - 重み: `sma200_slope 30 / pos_52w 25 / liquidity 20 / dist_sma200 15 / ret_120d 10`
 - 非線形: `dist_sma200` は +20%で満点・**+40%超は減衰**、`ret_120d` は +60%で満点・**+120%超は減衰**
 - 式は [`common/features.py`](common/features.py) の `score_series_from_feat` に一本化（スクリーナー/BT共有）
-- 根拠: 右裾研究 [`research_upside.py`](back_tester/research_upside.py)＋[`validate_score.py`](back_tester/validate_score.py)
-  - 5日 上位5期待値 **+0.27% → +0.66%**、大負け率 **13.9% → 8.5%**
-  - 20日 **1.27% → 3.23%**、大負け **13.2% → 5.2%**
-  - 学習期(〜2024)/検証期(2025〜)の両方で改善
-- **2026-11-14 ウォークフォワード検証（v3・15フォールド）**:
-  - スコア分位分析（H=5日）: 上位−下位スプレッド **+0.391%** / Spearman **+0.919** / プラス期間率 **73.3%（11/15）**
-  - 株価帯別 OOS: **低位（500〜1,000円）PF 2.25・期待値 +4.26%**、**中低位（1,000〜2,000円）PF 2.22・期待値 +5.44%** がガード通過し `max_hold_days=40` が `strategy_params.json` に自動反映済み（2,000円以上帯は OOS 年率マイナスのため不通過）
-  - 過熱度別エントリー比較: **過熱度 low は成行が押し目指値に優位（PF 1.43 vs 1.36）**、**moderate（PF 1.53 vs 1.02）・high（PF 2.50 vs 0.90）は押し目指値が優位**
+- 根拠: 右裾研究 [`research_upside.py`](back_tester/research_upside.py)＋[`validate_score.py`](back_tester/validate_score.py)（5日上位5期待値 +0.27%→+0.66%、大負け率 13.9%→8.5%）、および 2026-11-14 ウォークフォワード検証（15フォールド・上位−下位スプレッド +0.391% / Spearman +0.919 / 低位・中低位 `max_hold_days=40` 自動反映済み）
 
 **実験タグ（重要）**
 - `score_version = v3-research_upside-2026-10-18` / `experiment_id = research_upside_v3_2026-10`（[`common/version.py`](common/version.py)）
-- 保存: `docs/picks/{date}.json`・`docs/history/meta.json`・`docs/recommendations*.json`・`docs/weekly/plan.json`
-- 週次: 各取引 `trades[]` と `summary.score_versions/experiment_ids`、`weekly.html` の気づき欄、`results/weekly_review_{week}.md` 冒頭
-- 目的: 「どの週がv3（research_upside由来）の検証か」を後から追跡する
+- 保存: `docs/picks/{date}.json`・`docs/history/meta.json`・`docs/recommendations*.json`・`docs/weekly/plan.json`・週次レポート
 
-**AIプロンプト・Web裏取り（2026-11-22 更新）**
-- `PROMPT_VERSION = 2026-11-22-1`
-- 候補に**型サマリ**（直近3日以内の GC(20,60)/DC(5,25)/DC(20,60)/ダブルボトム/レンジ/カップ/フラッグ）を付与し、`型:` 行を注入
-- システムプロンプトに**過去検証メモ**＋**過熱度 low では反射的に深い `pullback_wait` にせず `breakout_chase`/浅い押し目を許容（取り逃がし防止）、moderate/strong/extreme は押し目・打診・見送りを徹底**する指針を反映
-- **Gemini Google Search Grounding（Stage 2.5・4人合議制・2026-11-22 拡張）**: 一次選別（DeepSeek）の後、上位最大10銘柄に対して Gemini API（`google_search` ツール・二段構成）で**4人の株専門家（①材料精査官 ②需給・織り込み判定官 ③悪魔の代弁者・拒否権 ④投資委員長）による合議**を実行。決算7暦日以内・拒否権発動・出尽くし警戒（`priced_in`）は機械的に `recommend` → `watch` へ格下げし、記事が少ないだけの `weak/none` は注記付きで残す（バランス型）。結果を `docs/ai_analysis/{date}_grounding.json` にキャッシュし、`recommendations.json` と Discord 通知へも攻め/反証を反映
-- 週次プラン（`weekly_review.py`）と自律ブリーフィング（`tools/daily_briefing.py`）にも同じ4人合議・反証プロセスを統一導入
+**AIプロンプト・Web裏取り・ブリーフィング（現行仕様）**
+- `PROMPT_VERSION = 2026-11-22-1`（型サマリ行＋過去検証メモ＋過熱度別エントリー指針を注入）
+- **Gemini Google Search Grounding（Stage 2.5・4人合議制）**: 一次選別（DeepSeek）後の上位最大10銘柄に対し、Gemini API（`google_search`・二段構成）で4人の専門家（材料精査・需給織り込み・悪魔の代弁者・投資委員長）が合議。決算7暦日以内・拒否権発動・出尽くし警戒（`priced_in`）は機械的に `recommend` → `watch` へ格下げし、`docs/ai_analysis/{date}_grounding.json` へキャッシュ。週次プラン（`weekly_review.py`）と自律ブリーフィング（`tools/daily_briefing.py`）にも同プロセスを統一導入。
+- **自律ブリーフィング＆GAS定刻起動**: [`tools/daily_briefing.py`](tools/daily_briefing.py)（`morning`/`midday`/`preclose`/`evening` の4枠を Discord Embed で配信）と [`tools/gas/trigger_workflows.gs`](tools/gas/trigger_workflows.gs)（祝日対応の定刻 `workflow_dispatch` 起動）が稼働中。
 
-**2026-11-15 修正・整理済みの項目**
-- `main8.py`:
-  - `_diff_counts()` が gzip 化後の `.json.gz` を読めず毎回「全件新規」になっていた不具合を修正（`.json.gz` 優先＋`.json` フォールバック）
-  - `build_recommendations()` の推奨株数（`suggested_qty`）計算に `portfolio.max_risk_per_trade_jpy`（5,000円上限）を適用し、`portfolio_guide` にも出力
-- `back_tester/weekly_review.py` & `weekly_review.yml`:
-  - `build_next_week_plan()` のキャッシュ判定に `score_version` / `prompt_version` を追加し、`--force-plan` フラグ（Actions 入力含む）を新設
-  - `notify_weekly_result()` が `plan.json` の実キー（`market_view` / `top_pick`）を参照して Discord に来週の本命と総括を送るよう修正
-  - `weekly_review.yml` の Actions キャッシュキーを `hashFiles('docs/history/dates.json')` ベースに修正
-- `plan_check_intraday.yml`（11月中旬の効果測定タスク完了）:
-  - 10/25以降の日中トリガー発火0件・Actions 遅延中央値約100分を踏まえ、**平日60分間隔の自動スケジュールを停止（案C採用）**。日中は証券会社OCO＋必要時の手動実行（`workflow_dispatch`）とし、自動監視は引け後EOD（17:17 / 20:17 JST）に集約
-
-- 作戦ノート・作戦台帳（2026-11-16 更新）:
-  - `docs/weekend/2026-11-15-2348.json` と `docs/strategy/active.json`（`plan_id = 2026-11-15-2348`）を `2026-11-13` 確定終値・保有株ゼロで更新済み（東京海上ホールディングス（8766）は11/19中間決算のため見送りへ移動し、10/29好決算通過済みの豊田合成（7282）1,035円押し目を唯一の優先度Aとして設定、同時保有上限1銘柄）
-
-**自律ブリーフィング＆GAS定刻起動（2026-11-17 追加 / 2026-11-22 Embed・UI改善）**
-- [`tools/daily_briefing.py`](tools/daily_briefing.py) & `.github/workflows/daily_briefing.yml`: 朝（`morning`）・昼（`midday`）・引け前（`preclose`）・夜（`evening`）に東証営業日判定、リアルタイム指数・5分足（落ちるナイフ vs 下げ止まり判定）・セクター比較、取引履歴CSVの更新催促判定、Gemini Google Search Grounding による判断生成（750文字以内の簡潔要約）を行い **Discord Embed カード**で通知（`daily_main8_ai.yml` 完了後にも `evening` を自動連続実行）。Gemini のトークン消費（`usageMetadata` / 検索クエリ数）も標準出力に記録
-- [`tools/check_strategy_plan.py`](tools/check_strategy_plan.py): `yfinance` 1.7.0 で単一銘柄取得時に MultiIndex カラムとなり `KeyError: ['Close']` が発生していた不具合を修正
-- [`tools/gas/trigger_workflows.gs`](tools/gas/trigger_workflows.gs): GitHub Actions の cron 遅延・スキップ対策として、GAS（日本の祝日・年末年始対応）から `workflow_dispatch` で 06:15 / 12:15 / 14:50 / 16:00 / 20:15 / 土曜09:00 にピンポイント起動するスクリプトを追加（手順書: [`tools/gas/README.md`](tools/gas/README.md)）
-
-**次にやること**
-1. 4〜8週間の週次答え合わせで v3（`v3-research_upside-2026-10-18`）と `PROMPT_VERSION = 2026-11-15-1` の実運用を継続観測（12月中旬までスコア重み・セクター色閾値は固定）
-2. `2026-12-19` 以降にセクター色（`sector_color`）の閾値と赤業種除外の効果を検証
-3. パターンオーバーレイ（DC/GC/DB/フラッグの小さな並び順補正）をウォークフォワード検証してから反映
+> 次に進める1フェーズと完了条件は [`docs/PLAN.md`](docs/PLAN.md)、過去の完了ログ（2026-11以前の改修詳細）は [`docs/PLAN_ARCHIVE.md`](docs/PLAN_ARCHIVE.md) を参照。
 
 ---
 
@@ -216,7 +184,7 @@ flowchart LR
 
 **入力（Stage1候補 → プロンプト）**
 - 候補 = スコア上位 `max_calls_per_run`（40）。プロンプトには技術（乖離/RSI/ATR/需給/エントリー判定/過熱）＋ファンダ＋決算＋**ニュース**を注入。
-- **型コンテキスト（2026-10-18〜 / 2026-11-15更新）**: 候補レコードに `pattern_summary`（直近3日以内の GC(20,60)/DC(5,25)/DC(20,60)/ダブルボトム/レンジ/カップ/フラッグ）を付与し、プロンプトに `型:` 行を注入。システムプロンプトには**過去検証メモ**と**過熱度別エントリー指針（過熱度 low では反射的に深い押し目待ちにせず成行/浅い押し目を優先、moderate/strong/extreme では押し目・打診・見送りを徹底）**を記載。`PROMPT_VERSION=2026-11-15-1`。週次プランのシステムプロンプトにも同じ検証知見と3,000円以下レンジ推奨の組込みルールを反映。
+- **型コンテキスト（2026-10-18〜 / 2026-11-22更新）**: 候補レコードに `pattern_summary`（直近3日以内の GC(20,60)/DC(5,25)/DC(20,60)/ダブルボトム/レンジ/カップ/フラッグ）を付与し、プロンプトに `型:` 行を注入。システムプロンプトには**過去検証メモ**と**過熱度別エントリー指針（過熱度 low では反射的に深い押し目待ちにせず成行/浅い押し目を優先、moderate/strong/extreme では押し目・打診・見送りを徹底）**を記載。`PROMPT_VERSION=2026-11-22-1`。週次プランのシステムプロンプトにも同じ検証知見と3,000円以下レンジ推奨の組込みルールを反映。
 - **ニュース**: `ai.news_source`（`gnews`=Google News RSS（既定）/ `yfinance` / `hybrid`）、`ai.news_days`（14）、`ai.news_max`（5）。企業名検索→直近N日→重複除去。※日本株の yfinance `.news` はほぼ空（PoC: 5銘柄すべて0件）。プロンプトの「ニュース」欄には先頭3件を注入。
 - 画像は渡さない（テキストのみ）。
 
@@ -349,31 +317,24 @@ uv run --no-project --python 3.11 --with pandas --with numpy --with requests --w
 
 ---
 
-## 11. 残タスク・既知の制約
+## 11. 今後のバックログ・既知の制約
 
-**残タスク**
-- **v3の実運用観測（進行中）**: 10-16のv3ピックは10/19以降に約定→順次確定。**4〜8週間**の週次答え合わせで判断（`score_version` タグで追跡）。1週間の結果で良し悪しを決めない。
-- **週次プランのキャッシュキー（完了・2026-11-15）**: `based_on_date` に加え `score_version` / `prompt_version` をキャッシュ条件に追加し、`--force-plan` フラグも実装済み。
+> 実際に今回進める1フェーズは [`docs/PLAN.md`](docs/PLAN.md) で管理します。以下は中長期の候補一覧と既知の制約です。
+
+**中長期バックログ（未着手・継続観測）**
+- **v3の実運用観測（継続中）**: `score_version = v3-research_upside-2026-10-18` を4〜8週間の週次答え合わせで観測中。1週間の結果で良し悪しを決めない。
+- **セクター色の閾値見直し（2026-12-19 以降）**: `strategy_params.json` の `sector_color`（緑50%／黄30%）を `docs/sector_colors.json` と `docs/picks` の実績で検証する。**それまでは閾値を変えない**（過ぎると main8 実行時と週次Discordで警告）。
+- **最小限の自動テスト整備**: `common/features.py` や `tools/check_strategy_plan.py` 等の主要計算ロジックに対する自動テスト（`tests/`）の追加。
 - **パターンオーバーレイ（未実装）**: DC/GC/DB/フラッグの小さな並び順補正を、ウォークフォワードでOOS検証してから `strategy_params` へ。
-- **v3の月次ウォークフォワード（初回確認済み・2026-11-14）**: 15フォールドで上位−下位スプレッド +0.391% / Spearman 0.919、`low`・`mid_low` の保有期間40日化がガード通過して自動反映済み。`apply_optimal_params` は `score_weights` を上書きしないため、v3重みは引き続き固定観測。
-- **週次答え合わせの還元（校正）**: Phase B（実績に基づく**過熱度別スコア補正**を `weekly_feedback` に反映し `main8` の並び順へ）を実装済み。また長期台帳 `docs/weekly/ledger.json` とAIプレイブック `docs/ai_playbook.json`（Phase 1＝観測のみ）も稼働中。
-- **週次スナップショットの蓄積**: `docs/picks/{date}.json` が蓄積中（W43以降は実スナップショット100%）。
-- **過熱指標・押し目エントリーのバックテスト定期検証**: 実装済み・反映済み（`entry_guard`: moderate=0.5ATR/10日、high=1.5ATR/3日）。以降は月次 `run_walkforward.yml` で再検証し、ガード通過時に `entry_guard` を更新。
 - **AI有界オーバーレイ（総合=S+Δ）**: 設計は確定（Δ∈{−10..+10}、根拠必須、`docs/ai_overlay/{date}.json` ログ＋校正）。**未実装**。
-- **Gemini grounding PoC（b）**: クォータ回復 or 課金、および **Search Suggestions 表示のUI対応**が前提。JSON併用は未記載のため二段構成で検証。
-- **作戦トリガー監視の効果測定（完了・2026-11-15）**: `docs/strategy/events.json` を確認し、10/25以降に intraday 実行由来のイベントが0件だったため、案Cに従い `plan_check_intraday.yml` の定期スケジュールを停止（引け後チェック＋証券会社OCO＋必要時の手動実行に集約）。
-- **セクター色の閾値見直し（2026-12-19）**: `strategy_params.json` の `sector_color`（緑50%／黄30%）を1〜2か月動かして、`docs/sector_colors.json` と `docs/picks` の色・実績で効果を確認する。赤除外で取引回数が減りすぎていないか、反転初動の取りこぼしが大きくないかを見て調整する。**それまでは閾値を変えない**（過ぎると main8 実行時と週次Discordで警告）。
-- エグジット係数（ATR損切・トレーリング・部分利確）の区分別最適化の拡張。
-- 同時保有数の頑健性検証（単一経路依存の解消）。
-- スコアのランダム対比での優位性向上（現状はリターンで勝ち・PFは同等）。
-- 業種・相場レジームのセグメント検証、決算日除外の検証。
-- ジャーナルのサーバー側永続化＋エントリー時特徴量スナップショット（現状 localStorage）。
+- **エグジット係数・同時保有数・セグメント検証の拡張**: ATR損切／トレーリング／部分利確の区分別最適化、同時保有数の頑健性検証、業種・相場レジーム・決算日除外の検証、スコアのランダム対比優位性向上。
+- **ジャーナルのサーバー側永続化＋エントリー時特徴量スナップショット**（現状 localStorage）。
 
 **既知の制約**
 - **画像入力なし**: AIはチャート画像を見ない（OHLC由来の数値で近似）。
 - **決算日データ**: yfinance 由来で一部古い。**未来の決算日が取れた場合のみ**警告。
 - **ライブニュース**: 既定は **Google News RSS**（企業名クエリ・直近N日）。yfinance `.news` は日本株でほぼ空のためフォールバック扱い。RSSは見出しのみで**リンクはGoogleリダイレクト**、古い記事混在に注意（期間フィルタ済み）。Google News RSS は非公式・SLA無し。
-- **Grounding（検討中）**: Gemini の Google Search grounding は仕様確認済み（`tools:[{googleSearch:{}}]`、引用=`groundingMetadata`、Gemini 3系は月5,000クエリ無料）。採用時は**Search Suggestions表示義務**と**JSON構造化との併用未記載（二段構成推奨）**に留意。
+- **Gemini Google Search Grounding の制約**: Stage 2.5・週次プラン・自律ブリーフィングで稼働中。無料枠上限・クォータ（429）およびフロント表示時の Search Suggestions 表示要件に留意（現在はJSONキャッシュ＋Discord通知で二段構成運用）。
 - **サバイバーシップバイアス / 多重検定**: バックテスト結果はやや楽に出る／偶然の好成績に注意。ガードで緩和。
 - **プリセットは未検証**: index.html の「3大実証厳選」等の PF 値は削除済みの旧バックテスト由来（UI上「⚠未検証」表示）。
 - **ポートフォリオ指標は実現損益ベース**（保有时価評価なし）。
@@ -381,34 +342,4 @@ uv run --no-project --python 3.11 --with pandas --with numpy --with requests --w
 
 ---
 
-## 12. 主要な変更履歴（概要）
-
-> **日付付きの詳細（commit・検証・影響・ロールバック）は [`CHANGELOG.md`](CHANGELOG.md) を参照。**
-> ここは 2026-10 以前の経緯の要約です。
-
-- 単一リポジトリ統合（back_tester を Stock_app へ）。旧リポジトリはアーカイブ。
-- Gemini モデル名修正（`gemini-3.6-flash`）＋リトライ／クォータ対応。応答コード正規化。
-- 一覧の AI 順位・判定バッジ、日付整合、AI推奨順ソート。
-- スコア再設計（Phase 0→1→2、トレンド合成）。
-- 資金配分ガイド・推奨株数、決算接近の警告、ルール基本エグジット、地合い表示。
-- バックテストに選定エッジ検証・地合い比較・同時保有数比較を追加し、自動反映を単一リポジトリで実現。
-- **高値掴み防止**: 過熱指標（25日線乖離/RSI/5日リターン/寄付ギャップ/上ヒゲ）と `entry_type`（追いかけ/押し目待ち/打診/見送り）、`entry_guard`（過熱度別の押し目深さ・待機日数）を導入。バックテストに「成行 vs 押し目指値」比較と、`entry_guard` のガード付き自動反映を追加。
-- **一覧・モーダル再設計**: 一覧に「AI判定」「エントリー」「決算」列、**ヘッダークリックソート**、**列見出しクリック/プルダウンの同期**、レスポンシブ（二次列の自動非表示、銘柄列固定）。モーダルを優先度順に再編（検証済み→AI参考）し、決算日・需給水準・過熱警戒・「注意/回避の理由」を追加。既定ソートはスコア順、AI順位は同スコアのタイブレーク。
-- **旧PFバッジ廃止**: 旧バックテスト由来の固定PF（最高期待値/低位初動/中位ブレイク/過熱警戒PF）を撤去し、警告は `strategy_params.warnings` に一本化。
-- **AI**: `provider`（gemini/deepseek）抽象化、**ニュース源を Google News RSS 既定**（yfinanceフォールバック、`news_source/news_days/news_max`）、**AI出力件数制限** `max_output_stocks`（JSON切れ対策）、JSON解析失敗時の再試行・候補絞り再試行。
-- **初心者向け見方ガイド** `docs/guide.html` を新設（一覧/バッジ/並び替え/モーダル/用語集/注意）。
-- **AIプロバイダをDeepSeekへ切替（既定）**: `provider=deepseek` / `model=deepseek-flash`、JSON出力指定、`daily_main8_ai.yml` に `DEEPSEEK_API_KEY` を追加（Secret登録済み）。初回実行成功（15件出力・推奨5件）。Geminiは503/429のため保留。
-- **週次答え合わせを新設**: main8 が日次ピックを `docs/picks/{date}.json` に保存。`weekly_review.py` が毎週土曜09:00に、その週の推奨・技術上位を **entry_plan約定→金曜11:30手仕舞い**で採点し、`docs/weekly/` と **`docs/weekly.html`**（サマリ・銘柄別結果・順位効き・AI校正・内訳・気づき）を生成。既存の月次バックテストとは並行運用。
-- **非営業日スキップ**: `main8.py` が JPX 取引所カレンダーで土日祝・取引所休場を判定してスキップ（`pandas_market_calendars`。未導入時は営業日扱いにフォールバック）。`weekly_review.py` もベンチマークの実営業日で非営業日のシグナルを除外。祝日に生成された重複データ（例: 2026-09-21〜23）を集計から排除。
-- **週次答え合わせの出口をOCO（実行ルール）へ**: 主指標を「約定後にOCO（利確=指値／損切=逆指値）→未到達は最大保有日数の引け」に変更。金曜11:30手仕舞いは**参考**へ。上位N件（1/3/5）・内訳・`weekly_feedback` もOCOベースに。OCOは保有が最大20営業日に及ぶため、**未確定（pending）**を導入し `carryover_weeks=5` で翌週以降に確定。
-- **来週の作戦（AI深掘り）**: 金曜時点の最新候補を深掘りし `docs/weekly/plan.json` と `weekly.html` 最下段に表示。ペルソナ（`common/persona.py`）を日次AIと共通化。`weekly_review.yml` に AIキーを追加。
-- **容量対策**: `history_keep_days`(90) による古い日別JSONの削除、`data/stocks.db` のコミット停止（`.gitignore`＋Actionsキャッシュ）、日次ワークフローの `git add docs/` のみ化。
-- **運用ツール**: `tools/cleanup_git_history.md` / `.ps1` を追加（`.git` の年次掃除＝git履歴の書き換え手順。削除では `.git` は減らないため）。**`journal.html` に「預かり金（買付余力）」の手入力欄**を追加（`localStorage` のみ・非公開、モーダルに「買付目安」を表示）。
-- **履歴のgzip化**: 日別履歴を `.json.gz` で保存（実測 約2.97MB→約0.45MB、約85%削減）。フロント（`index.html`/`journal.html`）は `DecompressionStream` で解凍＋`.json`フォールバック、`weekly_review` は `.json.gz`/`.json` 二重読み、`main8` は書き込み時に解凍検証（失敗時は平文）。Pagesは `.gz` を `Content-Encoding` なしで配信することを実機確認済み。
-- **単純な株価フィルター** → **価格レンジの第2推奨（母集団を分ける）**: `strategy_params.json` の `price_filter`（`enabled`/`min_price`/`max_price`）と CLI `--min-price`/`--max-price` を追加。**全体推奨（無制限）はそのまま**とし、**価格レンジ内だけを母集団**とするAI順位付けを別途行い、`recommendations.json` の `picks_in_range` に「その中での確実性順の推奨」を併記（値がさ回避）。`index.html` に「全体 / ◯円未満」トグルを追加し、Discordにもレンジ推奨を追記。判定は `common/features.is_price_excluded` に集約。AIは母集団ごとに1回呼ぶ。
-- **レンジ表示の本実装**: レンジ選択時に「レンジ内を価格で絞るだけ」から、**レンジAIの「推奨＋様子見」をレンジ順位順で表示し、AI判定列もレンジAIへ差し替える**方式に変更。`main8` は `range.stocks`（レンジAIの全候補・順位順）を出力、`index.html` は表示中母集団に応じて `currentAI`/`aiRankOf`/`aiVerdictPriority` を切替（`ai_strategy_latest.json` は全体ビュー専用）。
-- **スコアv3（2026-10-18）**: `sma200_slope`/流動性を厚く、`dist_sma200`/`ret_120d` の行き過ぎを非線形に減点。式を `common/features.score_series_from_feat` に一本化（スクリーナー/BT共有）。OOS 5日 上位5期待値 +0.27→+0.66%、大負け13.9→8.5%。
-- **研究基盤（2026-10-18）**: `common/patterns.py`（型検出）、`research_patterns.py`（型）、`research_upside.py`（右裾＋上位K、オフライン/進捗/キャッシュ）、`validate_score.py`（v2 vs v3）。
-- **実験タグ（2026-10-18）**: `score_version`/`experiment_id` を picks/history/recommendations/週次JSON・MD・weekly.html に刻印。週次で「どの週がv3か」を追跡可能に。
-- **AIプロンプト（2026-10-18）**: 型サマリ行＋過去検証メモを日次/週次プランに追加。`PROMPT_VERSION=2026-10-18-1`。
-- **手動検証（2026-10-18）**: `main8.py --offline` / `--date`、AIワークフローに `date` 入力（既定OFF/空欄）を追加。10-16をv3で手動AI実行し、W42答え合わせを再生成してタグを確認。
+> 過去の完了フェーズおよび 2026-10 以前の主要な変更履歴（旧 §12）は [`docs/PLAN_ARCHIVE.md`](docs/PLAN_ARCHIVE.md) へ退避しました。日付付き詳細は [`CHANGELOG.md`](CHANGELOG.md) を参照してください。

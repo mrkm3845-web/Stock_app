@@ -3,8 +3,8 @@
 日本株（プライム／スタンダード 約3,100銘柄）を毎日スキャンし、**技術スコアで候補を絞り、AI（Gemini / DeepSeek 切替可）が順位付け**します。AI入力には **Google News RSS の材料**を注入。AIが `recommend` と判定した銘柄のみを**推奨**として提示し、無理に件数は埋めません（該当が無い日は「本日は推奨なし」）。バックテストによる検証と、`docs/strategy_params.json` への**ガード付き自動反映**までを単一リポジトリで行います。
 
 - ビューア: `https://mrkm3845-web.github.io/Stock_app/`
-- **まず読む**: [`PROJECT_STATUS.md`](PROJECT_STATUS.md)（いま何が実装済みか）＋ [`back_tester/README.md`](back_tester/README.md)（検証の仕組み）
-- コミュニケーションは**日本語のみ**（[`AGENTS.md`](AGENTS.md)）。
+- **まず読む**: [`AGENTS.md`](AGENTS.md)（不変ルール）＋ [`docs/PLAN.md`](docs/PLAN.md)（現在地と次の1手）
+- **仕様・手順**: [`PROJECT_STATUS.md`](PROJECT_STATUS.md)（現行仕様）＋ [`docs/OPS_COMMANDS.md`](docs/OPS_COMMANDS.md)（運用・Actions手順）＋ [`back_tester/README.md`](back_tester/README.md)（検証の仕組み）
 
 ---
 
@@ -21,14 +21,15 @@
 
 ---
 
-## スコア（Phase 2: トレンド合成）
+## スコア（v3: トレンド＋流動性）
 
 | 成分 | 重み |
 | :--- | ---: |
-| 52週高値からの位置 | 30 |
-| 200日線からの乖離 | 25 |
-| 200日線の傾き（20営業日） | 25 |
-| 120日リターン | 20 |
+| 200日線の傾き（20営業日） | 30 |
+| 52週高値からの位置 | 25 |
+| 流動性（5日平均売買代金） | 20 |
+| 200日線からの乖離（+40%超は減衰） | 15 |
+| 120日リターン（+120%超は減衰） | 10 |
 
 旧成分（日足GC・出来高増加率・週足トレンド）は研究で逆効果のため廃止しています。詳細は [`PROJECT_STATUS.md`](PROJECT_STATUS.md) §3。
 

@@ -4,7 +4,31 @@
 > **挙動・仕様・パラメータ**の変更を、**日付（JST）ごと**に記録します。新しいものが上です。
 > botの自動データ更新（`[skip ci]`）や誤字修正は含めません。
 > 記録項目: **commit / 種別 / 変更 / 根拠・検証 / 影響・ロールバック / 関連**。
-> 2026-10以前の概要は [`PROJECT_STATUS.md`](PROJECT_STATUS.md) の「12. 主要な変更履歴（概要）」を参照。
+> 2026-10以前の概要および完了済みフェーズの過去ログは [`docs/PLAN_ARCHIVE.md`](docs/PLAN_ARCHIVE.md) を参照。
+
+---
+
+## 2026-12-13
+
+### ドキュメント3ファイル分離（AGENTS / PLAN / PLAN_ARCHIVE）と現行仕様書の整合整理
+- **commit**: この変更（ドキュメント分離・スリム化）
+- **種別**: ドキュメント / 運用整備
+- **変更**:
+  1. **[`AGENTS.md`](AGENTS.md) を不変ルール中心（31行）へスリム化**:
+     - 「依頼範囲外の勝手なリファクタ禁止」「既存JSONスキーマ互換性維持」「変更後の最小構文チェック・テスト必須」「`PLAN.md`／`PLAN_ARCHIVE.md` 運用」を開発ガードレールとして明記（Antigravity 以外のAIツールでも有効化）。
+     - データ同期・GitHub Actions 起動・作戦ノート／台帳更新などの詳細運用手順を **[`docs/OPS_COMMANDS.md`](docs/OPS_COMMANDS.md)** へ欠落なく分離。
+  2. **[`docs/PLAN.md`](docs/PLAN.md) と [`docs/PLAN_ARCHIVE.md`](docs/PLAN_ARCHIVE.md) を新設**:
+     - `docs/PLAN.md` に現在地（基準コミット・実験タグ・テスト基準）と次に進める1フェーズ（完了条件・触る範囲／触らない範囲）を1画面に集約。
+     - `docs/PLAN_ARCHIVE.md` に「通常セッションでは読み込まないこと」を明記し、旧 `PROJECT_STATUS.md` の2026-11完了フェーズと §12（2026-10以前の変更履歴概要）を退避。
+  3. **[`PROJECT_STATUS.md`](PROJECT_STATUS.md) と [`README.md`](README.md) の整合修正**:
+     - `PROJECT_STATUS.md` 内の `PROMPT_VERSION` 表記を `2026-11-22-1` に統一し、Gemini Google Search Grounding が「検討中／PoC」と残っていた古い記述を現行稼働状態に合わせて整理。
+     - `README.md` の旧 Phase 2 スコア表を現行 v3（5成分）へ更新し、`docs/PLAN.md`・`docs/OPS_COMMANDS.md` への導線を追加。
+- **根拠・検証**:
+  - 長期運用で `AGENTS.md`（165行）と `PROJECT_STATUS.md`（414行）が肥大化し、同一ファイル内に完了済み項目や新旧の仕様矛盾が生じていたため、不変ルール・次の1手・過去ログ倉庫・運用手順書へ役割を分離。
+  - 既存コード・設定JSONは未変更。全更新ファイルの行数と相対Markdownリンクの実在を確認済み。
+- **影響・ロールバック**:
+  - コード・ワークフロー・出力JSONへの影響なし。戻す場合は該当コミットを `git revert`。
+- **関連**: `AGENTS.md`, `docs/PLAN.md`, `docs/PLAN_ARCHIVE.md`, `docs/OPS_COMMANDS.md`, `PROJECT_STATUS.md`, `README.md`, `CHANGELOG.md`
 
 ---
 
