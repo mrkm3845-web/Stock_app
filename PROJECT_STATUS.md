@@ -299,6 +299,9 @@ uv run --no-project --python 3.11 --with pandas --with numpy --with requests --w
 # 週次答え合わせ（対象週指定 / 全週遡及）
 uv run --no-project --python 3.11 --with pandas --with numpy --with requests --with yfinance --with pandas_market_calendars python back_tester/weekly_review.py --week 2026-W39
 uv run --no-project --python 3.11 --with pandas --with numpy --with requests --with yfinance --with pandas_market_calendars python back_tester/weekly_review.py --all
+
+# 中核ロジックの最小自動テスト（6件・オフライン可）
+uv run --no-project --python 3.11 --with numpy --with pandas python -m unittest discover -s tests -v
 ```
 
 - ワークフロー実行時は、**どのワークフローを実行するか宣言してから**実行する（`AGENTS.md`）。
@@ -324,7 +327,6 @@ uv run --no-project --python 3.11 --with pandas --with numpy --with requests --w
 **中長期バックログ（未着手・継続観測）**
 - **v3の実運用観測（継続中）**: `score_version = v3-research_upside-2026-10-18` を4〜8週間の週次答え合わせで観測中。1週間の結果で良し悪しを決めない。
 - **セクター色の閾値見直し（2026-12-19 以降）**: `strategy_params.json` の `sector_color`（緑50%／黄30%）を `docs/sector_colors.json` と `docs/picks` の実績で検証する。**それまでは閾値を変えない**（過ぎると main8 実行時と週次Discordで警告）。
-- **最小限の自動テスト整備**: `common/features.py` や `tools/check_strategy_plan.py` 等の主要計算ロジックに対する自動テスト（`tests/`）の追加。
 - **パターンオーバーレイ（未実装）**: DC/GC/DB/フラッグの小さな並び順補正を、ウォークフォワードでOOS検証してから `strategy_params` へ。
 - **AI有界オーバーレイ（総合=S+Δ）**: 設計は確定（Δ∈{−10..+10}、根拠必須、`docs/ai_overlay/{date}.json` ログ＋校正）。**未実装**。
 - **エグジット係数・同時保有数・セグメント検証の拡張**: ATR損切／トレーリング／部分利確の区分別最適化、同時保有数の頑健性検証、業種・相場レジーム・決算日除外の検証、スコアのランダム対比優位性向上。

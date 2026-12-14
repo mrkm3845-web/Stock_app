@@ -7,6 +7,14 @@
 
 ---
 
+## 2026-12-15 完了：中核ロジックの最小自動テスト整備（6件 PASS）
+- [`tests/test_core_logic.py`](../tests/test_core_logic.py) を新設し、オフライン・API課金なしで数秒以内に完了する6件の自動テストを整備（`Ran 6 tests in 0.002s / OK`）。
+  - `common/features.py`: v3スコア非線形減点、価格帯フィルター（1,200円境界＋CLI上書き）、過熱度別エントリー判定（low/moderate/strong/extreme）。
+  - `tools/check_strategy_plan.py`: 保有OCO判定（損切・利確・同日損切優先・最大保有日）、押し目到達＆寄り付き前誤到達防止（`allow_trigger=False`）・条件NGブロック、セクター10銘柄未満NGガード。
+- 既存コード・`docs/strategy_params.json`・出力JSONスキーマは一切未変更。
+
+---
+
 ## 2026-12-13 完了：ドキュメント3ファイル分離（AGENTS / PLAN / PLAN_ARCHIVE）
 - [`AGENTS.md`](../AGENTS.md) を不変ルール中心（31行）へスリム化し、詳細手順を [`docs/OPS_COMMANDS.md`](OPS_COMMANDS.md) へ分離。
 - [`docs/PLAN.md`](PLAN.md) と本ファイル（`docs/PLAN_ARCHIVE.md`）を新設。

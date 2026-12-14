@@ -8,6 +8,27 @@
 
 ---
 
+## 2026-12-15
+
+### 中核ロジックの最小自動テスト（`tests/test_core_logic.py`・6件）を追加
+- **commit**: この変更（最小自動テスト整備）
+- **種別**: テスト / 品質基盤
+- **変更**:
+  1. **[`tests/test_core_logic.py`](tests/test_core_logic.py) を新設（標準 `unittest`・オフライン完結・6件）**:
+     - `common/features.py`: v3スコア非線形減点（満点帯・+40%/+120%超減衰）、価格帯フィルター（1,200円境界・CLI引数上書き）、過熱度別エントリー判定（`low`/`moderate`/`strong`/`extreme`・25日線下限ガード）。
+     - `tools/check_strategy_plan.py`: 保有OCO判定（損切・利確・同日両到達時の損切優先・最大保有日）、押し目到達判定・寄り付き前誤到達防止（`allow_trigger=False`）・同日損切・条件NGブロック、セクター10銘柄未満NGガード。
+  2. **[`docs/PLAN.md`](docs/PLAN.md) / [`docs/PLAN_ARCHIVE.md`](docs/PLAN_ARCHIVE.md) / [`PROJECT_STATUS.md`](PROJECT_STATUS.md) を更新**:
+     - テスト基準を「中核自動テスト 6件 PASS」へ更新し、完了フェーズを `PLAN_ARCHIVE.md` へ退避。次の1手を `2026-12-19` 以降のセクター色閾値検証へ切り替え。
+- **根拠・検証**:
+  - AI改修時の「別ロジック破壊・既知バグ再発」を数秒で検知するガードレールとして整備。
+  - `uv run --offline --no-project --python 3.11 --with numpy --with pandas python -m unittest discover -s tests -v` を実行し、`Ran 6 tests in 0.002s / OK` を確認。
+  - 既存の `main8.py`・`common/`・`tools/`・`docs/strategy_params.json` は未変更。
+- **影響・ロールバック**:
+  - 本番動作・出力JSONへの影響なし。戻す場合は該当コミットを `git revert`。
+- **関連**: `tests/test_core_logic.py`, `docs/PLAN.md`, `docs/PLAN_ARCHIVE.md`, `PROJECT_STATUS.md`, `CHANGELOG.md`
+
+---
+
 ## 2026-12-13
 
 ### ドキュメント3ファイル分離（AGENTS / PLAN / PLAN_ARCHIVE）と現行仕様書の整合整理
