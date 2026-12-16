@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-15",
-  "generated_at": "2026-12-16T14:04:03",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T16:06:15",
   "config": {
     "green_min_pct": 50,
     "yellow_min_pct": 30,
@@ -10,7 +10,7 @@
   "colors": {
     "水産・農林業": {
       "n": 11,
-      "above_sma25_pct": 90.9,
+      "above_sma25_pct": 63.6,
       "color": "green",
       "low_sample": false
     },
@@ -22,13 +22,13 @@
     },
     "不動産業": {
       "n": 106,
-      "above_sma25_pct": 33.0,
-      "color": "yellow",
+      "above_sma25_pct": 28.3,
+      "color": "red",
       "low_sample": false
     },
     "非鉄金属": {
-      "n": 30,
-      "above_sma25_pct": 30.0,
+      "n": 29,
+      "above_sma25_pct": 31.0,
       "color": "yellow",
       "low_sample": false
     },
@@ -40,19 +40,19 @@
     },
     "その他製品": {
       "n": 82,
-      "above_sma25_pct": 53.7,
+      "above_sma25_pct": 52.4,
       "color": "green",
       "low_sample": false
     },
     "サービス業": {
-      "n": 317,
-      "above_sma25_pct": 51.1,
-      "color": "green",
+      "n": 318,
+      "above_sma25_pct": 49.1,
+      "color": "yellow",
       "low_sample": false
     },
     "卸売業": {
       "n": 258,
-      "above_sma25_pct": 60.9,
+      "above_sma25_pct": 59.3,
       "color": "green",
       "low_sample": false
     },
@@ -64,13 +64,13 @@
     },
     "食料品": {
       "n": 115,
-      "above_sma25_pct": 57.4,
+      "above_sma25_pct": 56.5,
       "color": "green",
       "low_sample": false
     },
     "情報・通信業": {
-      "n": 330,
-      "above_sma25_pct": 55.2,
+      "n": 328,
+      "above_sma25_pct": 54.6,
       "color": "green",
       "low_sample": false
     },
@@ -82,55 +82,55 @@
     },
     "精密機器": {
       "n": 41,
-      "above_sma25_pct": 56.1,
+      "above_sma25_pct": 53.7,
       "color": "green",
       "low_sample": false
     },
     "小売業": {
       "n": 263,
-      "above_sma25_pct": 33.8,
+      "above_sma25_pct": 30.8,
       "color": "yellow",
       "low_sample": false
     },
     "電気機器": {
       "n": 202,
-      "above_sma25_pct": 66.8,
+      "above_sma25_pct": 65.3,
       "color": "green",
       "low_sample": false
     },
     "化学": {
-      "n": 192,
-      "above_sma25_pct": 56.2,
+      "n": 191,
+      "above_sma25_pct": 57.6,
       "color": "green",
       "low_sample": false
     },
     "金属製品": {
       "n": 78,
-      "above_sma25_pct": 50.0,
-      "color": "green",
+      "above_sma25_pct": 47.4,
+      "color": "yellow",
       "low_sample": false
     },
     "繊維製品": {
       "n": 37,
-      "above_sma25_pct": 40.5,
+      "above_sma25_pct": 37.8,
       "color": "yellow",
       "low_sample": false
     },
     "ガラス・土石製品": {
       "n": 46,
-      "above_sma25_pct": 60.9,
+      "above_sma25_pct": 58.7,
       "color": "green",
       "low_sample": false
     },
     "輸送用機器": {
       "n": 72,
-      "above_sma25_pct": 51.4,
-      "color": "green",
+      "above_sma25_pct": 48.6,
+      "color": "yellow",
       "low_sample": false
     },
     "電気・ガス業": {
       "n": 26,
-      "above_sma25_pct": 30.8,
+      "above_sma25_pct": 34.6,
       "color": "yellow",
       "low_sample": false
     },
@@ -154,25 +154,25 @@
     },
     "石油・石炭製品": {
       "n": 8,
-      "above_sma25_pct": 62.5,
-      "color": "green",
+      "above_sma25_pct": 37.5,
+      "color": "yellow",
       "low_sample": true
     },
     "ゴム製品": {
       "n": 16,
-      "above_sma25_pct": 43.8,
-      "color": "yellow",
+      "above_sma25_pct": 50.0,
+      "color": "green",
       "low_sample": false
     },
     "鉄鋼": {
       "n": 34,
-      "above_sma25_pct": 26.5,
-      "color": "red",
+      "above_sma25_pct": 32.4,
+      "color": "yellow",
       "low_sample": false
     },
     "機械": {
       "n": 195,
-      "above_sma25_pct": 63.1,
+      "above_sma25_pct": 63.6,
       "color": "green",
       "low_sample": false
     },
@@ -190,14 +190,14 @@
     },
     "海運業": {
       "n": 11,
-      "above_sma25_pct": 18.2,
+      "above_sma25_pct": 27.3,
       "color": "red",
       "low_sample": false
     },
     "倉庫・運輸関連業": {
       "n": 29,
-      "above_sma25_pct": 55.2,
-      "color": "green",
+      "above_sma25_pct": 48.3,
+      "color": "yellow",
       "low_sample": false
     },
     "空運業": {
