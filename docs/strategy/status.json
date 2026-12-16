@@ -1,29 +1,29 @@
 {
   "plan_id": "2026-12-14-0622",
-  "checked_at": "2026-12-15T20:21:48.209775+09:00",
+  "checked_at": "2026-12-16T17:59:38.623261+09:00",
   "source": "eod",
-  "data_asof": "2026-12-15",
+  "data_asof": "2026-12-16T00:00:00",
   "market": {
     "regime": {
       "ticker": "1306.T",
-      "close": 398.4,
+      "close": 393.9,
       "sma": 405.2,
       "sma_days": 200,
       "risk_on": false
     },
     "breadth": {
-      "n": 2902,
+      "n": 2904,
       "low_sample": false,
-      "above_sma25_pct": 56.2,
-      "above_sma200_pct": 43.4,
-      "avg_ret5_pct": 102526.12
+      "above_sma25_pct": 48.9,
+      "above_sma200_pct": 41.3,
+      "avg_ret5_pct": 102455.02
     },
     "bank_sector": {
       "n": 77,
       "low_sample": false,
       "above_sma25_pct": 1.3,
-      "above_sma200_pct": 5.2,
-      "avg_ret5_pct": -6.47
+      "above_sma200_pct": 3.9,
+      "avg_ret5_pct": -5.37
     }
   },
   "items": [
@@ -33,18 +33,18 @@
       "kind": "position",
       "sector": "情報・通信業",
       "sector_color": "green",
-      "sector_above_sma25_pct": 65.2,
+      "sector_above_sma25_pct": 54.4,
       "status": "hold",
-      "current_price": 518.0,
-      "high": 518.0,
-      "low": 518.0,
+      "current_price": 507.8,
+      "high": 513.2,
+      "low": 502.8,
       "entry_price": 515.8,
       "stop": 498,
       "take_profit": 560,
-      "distance_pct": 3.861003861003861,
+      "distance_pct": 1.9298913014082681,
       "action": "保有継続",
-      "source": "history-close",
-      "asof": "2026-12-15",
+      "source": "yfinance-1d",
+      "asof": "2026-12-16T00:00:00",
       "last_notified_status": "hold",
       "last_notified_at": "2026-12-14T06:23:25.403328+09:00",
       "last_near_date": null
