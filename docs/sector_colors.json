@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-16",
-  "generated_at": "2026-12-17T09:59:42",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T16:06:26",
   "config": {
     "green_min_pct": 50,
     "yellow_min_pct": 30,
@@ -10,109 +10,109 @@
   "colors": {
     "水産・農林業": {
       "n": 11,
-      "above_sma25_pct": 63.6,
-      "color": "green",
+      "above_sma25_pct": 45.5,
+      "color": "yellow",
       "low_sample": false
     },
     "建設業": {
       "n": 130,
-      "above_sma25_pct": 73.1,
+      "above_sma25_pct": 74.6,
       "color": "green",
       "low_sample": false
     },
     "不動産業": {
       "n": 106,
-      "above_sma25_pct": 32.1,
-      "color": "yellow",
+      "above_sma25_pct": 27.4,
+      "color": "red",
       "low_sample": false
     },
     "非鉄金属": {
       "n": 29,
-      "above_sma25_pct": 37.9,
+      "above_sma25_pct": 41.4,
       "color": "yellow",
       "low_sample": false
     },
     "鉱業": {
       "n": 5,
-      "above_sma25_pct": 20.0,
-      "color": "red",
+      "above_sma25_pct": 40.0,
+      "color": "yellow",
       "low_sample": true
     },
     "その他製品": {
       "n": 82,
-      "above_sma25_pct": 51.2,
+      "above_sma25_pct": 50.0,
       "color": "green",
       "low_sample": false
     },
     "サービス業": {
-      "n": 316,
-      "above_sma25_pct": 52.2,
-      "color": "green",
+      "n": 318,
+      "above_sma25_pct": 47.5,
+      "color": "yellow",
       "low_sample": false
     },
     "卸売業": {
-      "n": 254,
-      "above_sma25_pct": 59.4,
+      "n": 258,
+      "above_sma25_pct": 60.1,
       "color": "green",
       "low_sample": false
     },
     "医薬品": {
       "n": 38,
-      "above_sma25_pct": 28.9,
+      "above_sma25_pct": 26.3,
       "color": "red",
       "low_sample": false
     },
     "食料品": {
       "n": 115,
-      "above_sma25_pct": 56.5,
-      "color": "green",
+      "above_sma25_pct": 45.2,
+      "color": "yellow",
       "low_sample": false
     },
     "情報・通信業": {
-      "n": 327,
-      "above_sma25_pct": 57.8,
+      "n": 330,
+      "above_sma25_pct": 61.5,
       "color": "green",
       "low_sample": false
     },
     "陸運業": {
       "n": 56,
-      "above_sma25_pct": 35.7,
+      "above_sma25_pct": 30.4,
       "color": "yellow",
       "low_sample": false
     },
     "精密機器": {
       "n": 41,
-      "above_sma25_pct": 68.3,
+      "above_sma25_pct": 80.5,
       "color": "green",
       "low_sample": false
     },
     "小売業": {
       "n": 263,
-      "above_sma25_pct": 31.2,
-      "color": "yellow",
+      "above_sma25_pct": 28.1,
+      "color": "red",
       "low_sample": false
     },
     "電気機器": {
       "n": 202,
-      "above_sma25_pct": 73.8,
+      "above_sma25_pct": 80.2,
       "color": "green",
       "low_sample": false
     },
     "化学": {
-      "n": 191,
-      "above_sma25_pct": 61.8,
+      "n": 192,
+      "above_sma25_pct": 66.1,
       "color": "green",
       "low_sample": false
     },
     "金属製品": {
       "n": 78,
-      "above_sma25_pct": 52.6,
+      "above_sma25_pct": 50.0,
       "color": "green",
       "low_sample": false
     },
     "繊維製品": {
-      "n": 36,
-      "above_sma25_pct": 41.7,
+      "n": 37,
+      "above_sma25_pct": 35.1,
       "color": "yellow",
       "low_sample": false
     },
@@ -124,31 +124,31 @@
     },
     "輸送用機器": {
       "n": 72,
-      "above_sma25_pct": 45.8,
-      "color": "yellow",
+      "above_sma25_pct": 54.2,
+      "color": "green",
       "low_sample": false
     },
     "電気・ガス業": {
       "n": 26,
-      "above_sma25_pct": 34.6,
+      "above_sma25_pct": 30.8,
       "color": "yellow",
       "low_sample": false
     },
     "パルプ・紙": {
       "n": 24,
-      "above_sma25_pct": 58.3,
+      "above_sma25_pct": 50.0,
       "color": "green",
       "low_sample": false
     },
     "その他金融業": {
       "n": 33,
-      "above_sma25_pct": 15.2,
+      "above_sma25_pct": 18.2,
       "color": "red",
       "low_sample": false
     },
     "証券、商品先物取引業": {
       "n": 30,
-      "above_sma25_pct": 16.7,
+      "above_sma25_pct": 20.0,
       "color": "red",
       "low_sample": false
     },
@@ -160,7 +160,7 @@
     },
     "ゴム製品": {
       "n": 16,
-      "above_sma25_pct": 50.0,
+      "above_sma25_pct": 56.2,
       "color": "green",
       "low_sample": false
     },
@@ -172,7 +172,7 @@
     },
     "機械": {
       "n": 195,
-      "above_sma25_pct": 65.1,
+      "above_sma25_pct": 71.3,
       "color": "green",
       "low_sample": false
     },
