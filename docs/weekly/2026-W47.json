@@ -2,7 +2,7 @@
   "week": "2026-W47",
   "start": "2026-11-16",
   "end": "2026-11-20",
-  "generated_at": "2026-12-12T00:01:28",
+  "generated_at": "2026-12-19T00:01:00",
   "review_rule": {
     "entry": "entry_plan通り（翌営業日寄成 or 押し目指値。未到達は見送り）",
     "exit": "OCO（利確=指値／損切=逆指値）。同日両到達は損切優先。未到達は最大保有日数の引け",
@@ -13,22 +13,22 @@
   },
   "summary": {
     "picks_total": 12,
-    "n_filled": 4,
+    "n_filled": 9,
     "n_not_filled": 1,
-    "n_pending": 7,
-    "n_no_data": 0,
-    "n_entered": 11,
-    "fill_rate": 0.8,
-    "avg_return_pct": -1.559,
-    "median_return_pct": -6.274,
-    "win_rate": 0.25,
-    "avg_benchmark_pct": 3.237,
-    "avg_excess_pct": -4.795,
-    "beat_benchmark_rate": 0.25,
-    "rule_avg_return_pct": -1.559,
-    "rule_win_rate": 0.25,
-    "avg_weekly_return_pct": 0.812,
-    "weekly_win_rate": 0.545,
+    "n_pending": 1,
+    "n_no_data": 1,
+    "n_entered": 10,
+    "fill_rate": 0.9,
+    "avg_return_pct": -1.632,
+    "median_return_pct": -5.773,
+    "win_rate": 0.333,
+    "avg_benchmark_pct": 0.243,
+    "avg_excess_pct": -1.875,
+    "beat_benchmark_rate": 0.444,
+    "rule_avg_return_pct": -1.632,
+    "rule_win_rate": 0.333,
+    "avg_weekly_return_pct": 0.762,
+    "weekly_win_rate": 0.5,
     "n_missed_evaluated": 1,
     "missed_avg_pct": -2.016,
     "missed_up_count": 0,
@@ -47,9 +47,9 @@
       "return_net_pct": 13.3995
     },
     "worst": {
-      "code": "7550",
-      "name": "ゼンショーホールディングス",
-      "return_net_pct": -7.0856
+      "code": "9843",
+      "name": "ニトリホールディングス",
+      "return_net_pct": -8.1955
     }
   },
   "trades": [
@@ -84,21 +84,31 @@
       },
       "fill_date": "2026-11-17",
       "fill_price": 3095.0,
-      "status": "pending",
-      "exit_oco": null,
+      "status": "filled",
+      "exit_oco": {
+        "date": "2026-12-15",
+        "price": 3230.0,
+        "reason": "保有期限",
+        "return_net_pct": 4.0493
+      },
       "exit_weekly": {
         "date": "2026-11-20",
         "price": 3095.0,
         "return_net_pct": -0.2996,
         "source": "intraday_1130"
       },
-      "exit_rule": null,
-      "return_gross_pct": null,
-      "return_net_pct": null,
-      "return_rule_pct": null,
+      "exit_rule": {
+        "date": "2026-12-15",
+        "price": 3230.0,
+        "reason": "保有期限",
+        "return_net_pct": 4.0493
+      },
+      "return_gross_pct": 4.3619,
+      "return_net_pct": 4.0493,
+      "return_rule_pct": 4.0493,
       "return_weekly_pct": -0.2996,
-      "benchmark_pct": null,
-      "excess_pct": null,
+      "benchmark_pct": -2.6454,
+      "excess_pct": 6.6947,
       "exit_price_source": null,
       "missed_return_pct": null,
       "missed_entry_date": null,
@@ -133,21 +143,16 @@
         "entry_zone_high": 1477.0,
         "wait_days": 10
       },
-      "fill_date": "2026-11-20",
-      "fill_price": 1490.0,
-      "status": "pending",
+      "fill_date": null,
+      "fill_price": null,
+      "status": "no_data",
       "exit_oco": null,
-      "exit_weekly": {
-        "date": "2026-11-20",
-        "price": 1514.0,
-        "return_net_pct": 1.3064,
-        "source": "intraday_1130"
-      },
+      "exit_weekly": null,
       "exit_rule": null,
       "return_gross_pct": null,
       "return_net_pct": null,
       "return_rule_pct": null,
-      "return_weekly_pct": 1.3064,
+      "return_weekly_pct": null,
       "benchmark_pct": null,
       "excess_pct": null,
       "exit_price_source": null,
@@ -293,21 +298,31 @@
       },
       "fill_date": "2026-11-18",
       "fill_price": 5398.0,
-      "status": "pending",
-      "exit_oco": null,
+      "status": "filled",
+      "exit_oco": {
+        "date": "2026-12-16",
+        "price": 5332.0,
+        "reason": "保有期限",
+        "return_net_pct": -1.5186
+      },
       "exit_weekly": {
         "date": "2026-11-20",
         "price": 5437.0,
         "return_net_pct": 0.4208,
         "source": "intraday_1130"
       },
-      "exit_rule": null,
-      "return_gross_pct": null,
-      "return_net_pct": null,
-      "return_rule_pct": null,
+      "exit_rule": {
+        "date": "2026-12-16",
+        "price": 5332.0,
+        "reason": "保有期限",
+        "return_net_pct": -1.5186
+      },
+      "return_gross_pct": -1.2227,
+      "return_net_pct": -1.5186,
+      "return_rule_pct": -1.5186,
       "return_weekly_pct": 0.4208,
-      "benchmark_pct": null,
-      "excess_pct": null,
+      "benchmark_pct": -3.0081,
+      "excess_pct": 1.4895,
       "exit_price_source": null,
       "missed_return_pct": null,
       "missed_entry_date": null,
@@ -344,21 +359,31 @@
       },
       "fill_date": "2026-11-18",
       "fill_price": 29030.0,
-      "status": "pending",
-      "exit_oco": null,
+      "status": "filled",
+      "exit_oco": {
+        "date": "2026-12-16",
+        "price": 30190.0,
+        "reason": "保有期限",
+        "return_net_pct": 3.6843
+      },
       "exit_weekly": {
         "date": "2026-11-20",
         "price": 29940.0,
         "return_net_pct": 2.8257,
         "source": "intraday_1130"
       },
-      "exit_rule": null,
-      "return_gross_pct": null,
-      "return_net_pct": null,
-      "return_rule_pct": null,
+      "exit_rule": {
+        "date": "2026-12-16",
+        "price": 30190.0,
+        "reason": "保有期限",
+        "return_net_pct": 3.6843
+      },
+      "return_gross_pct": 3.9959,
+      "return_net_pct": 3.6843,
+      "return_rule_pct": 3.6843,
       "return_weekly_pct": 2.8257,
-      "benchmark_pct": null,
-      "excess_pct": null,
+      "benchmark_pct": -3.0081,
+      "excess_pct": 6.6924,
       "exit_price_source": null,
       "missed_return_pct": null,
       "missed_entry_date": null,
@@ -395,21 +420,31 @@
       },
       "fill_date": "2026-11-18",
       "fill_price": 3687.0,
-      "status": "pending",
-      "exit_oco": null,
+      "status": "filled",
+      "exit_oco": {
+        "date": "2026-12-15",
+        "price": 3395.0,
+        "reason": "損切り",
+        "return_net_pct": -8.1955
+      },
       "exit_weekly": {
         "date": "2026-11-20",
         "price": 3694.0,
         "return_net_pct": -0.1103,
         "source": "intraday_1130"
       },
-      "exit_rule": null,
-      "return_gross_pct": null,
-      "return_net_pct": null,
-      "return_rule_pct": null,
+      "exit_rule": {
+        "date": "2026-12-15",
+        "price": 3395.0,
+        "reason": "損切り",
+        "return_net_pct": -8.1955
+      },
+      "return_gross_pct": -7.9197,
+      "return_net_pct": -8.1955,
+      "return_rule_pct": -8.1955,
       "return_weekly_pct": -0.1103,
-      "benchmark_pct": null,
-      "excess_pct": null,
+      "benchmark_pct": -1.9001,
+      "excess_pct": -6.2954,
       "exit_price_source": null,
       "missed_return_pct": null,
       "missed_entry_date": null,
@@ -446,21 +481,31 @@
       },
       "fill_date": "2026-11-19",
       "fill_price": 4214.0,
-      "status": "pending",
-      "exit_oco": null,
+      "status": "filled",
+      "exit_oco": {
+        "date": "2026-12-17",
+        "price": 3953.0,
+        "reason": "損切り",
+        "return_net_pct": -6.4746
+      },
       "exit_weekly": {
         "date": "2026-11-20",
         "price": 4178.0,
         "return_net_pct": -1.1513,
         "source": "intraday_1130"
       },
-      "exit_rule": null,
-      "return_gross_pct": null,
-      "return_net_pct": null,
-      "return_rule_pct": null,
+      "exit_rule": {
+        "date": "2026-12-17",
+        "price": 3953.0,
+        "reason": "損切り",
+        "return_net_pct": -6.4746
+      },
+      "return_gross_pct": -6.1936,
+      "return_net_pct": -6.4746,
+      "return_rule_pct": -6.4746,
       "return_weekly_pct": -1.1513,
-      "benchmark_pct": null,
-      "excess_pct": null,
+      "benchmark_pct": -0.1999,
+      "excess_pct": -6.2747,
       "exit_price_source": null,
       "missed_return_pct": null,
       "missed_entry_date": null,
@@ -703,11 +748,11 @@
   ],
   "ranking": {
     "k": null,
-    "n": 200,
+    "n": 195,
     "spearman": -0.163,
-    "top_avg_pct": -1.452,
-    "bottom_avg_pct": -0.205,
-    "spread_pct": -1.247,
+    "top_avg_pct": -1.523,
+    "bottom_avg_pct": -0.147,
+    "spread_pct": -1.376,
     "rows": [
       {
         "signal_date": "2026-11-16",
@@ -750,20 +795,6 @@
         "return_net_pct": -0.6514,
         "benchmark_pct": -4.8203,
         "excess_pct": 4.1688
-      },
-      {
-        "signal_date": "2026-11-16",
-        "code": "6191",
-        "name": "エアトリ",
-        "sector": "サービス業",
-        "score": 84.0,
-        "entry_date": "2026-11-17",
-        "entry_price": 1542.0,
-        "exit_date": "2026-11-20",
-        "exit_price": 1514.0,
-        "return_net_pct": -2.1099,
-        "benchmark_pct": -4.8203,
-        "excess_pct": 2.7103
       },
       {
         "signal_date": "2026-11-16",
@@ -1369,20 +1400,6 @@
       },
       {
         "signal_date": "2026-11-17",
-        "code": "6191",
-        "name": "エアトリ",
-        "sector": "サービス業",
-        "score": 82.5,
-        "entry_date": "2026-11-18",
-        "entry_price": 1568.0,
-        "exit_date": "2026-11-20",
-        "exit_price": 1514.0,
-        "return_net_pct": -3.7331,
-        "benchmark_pct": -4.0916,
-        "excess_pct": 0.3585
-      },
-      {
-        "signal_date": "2026-11-17",
         "code": "7453",
         "name": "良品計画",
         "sector": "小売業",
@@ -1929,20 +1946,6 @@
       },
       {
         "signal_date": "2026-11-18",
-        "code": "6191",
-        "name": "エアトリ",
-        "sector": "サービス業",
-        "score": 83.1,
-        "entry_date": "2026-11-19",
-        "entry_price": 1546.0,
-        "exit_date": "2026-11-20",
-        "exit_price": 1514.0,
-        "return_net_pct": -2.3632,
-        "benchmark_pct": -2.9894,
-        "excess_pct": 0.6262
-      },
-      {
-        "signal_date": "2026-11-18",
         "code": "4565",
         "name": "ネクセラファーマ",
         "sector": "医薬品",
@@ -2475,20 +2478,6 @@
       },
       {
         "signal_date": "2026-11-19",
-        "code": "6191",
-        "name": "エアトリ",
-        "sector": "サービス業",
-        "score": 83.9,
-        "entry_date": "2026-11-20",
-        "entry_price": 1549.0,
-        "exit_date": "2026-11-20",
-        "exit_price": 1514.0,
-        "return_net_pct": -2.5523,
-        "benchmark_pct": -1.4883,
-        "excess_pct": -1.064
-      },
-      {
-        "signal_date": "2026-11-19",
         "code": "7832",
         "name": "バンダイナムコホールディングス",
         "sector": "その他製品",
@@ -3007,20 +2996,6 @@
       },
       {
         "signal_date": "2026-11-20",
-        "code": "6191",
-        "name": "エアトリ",
-        "sector": "サービス業",
-        "score": 84.3,
-        "entry_date": "2026-11-24",
-        "entry_price": 1520.0,
-        "exit_date": "2026-11-27",
-        "exit_price": 1596.0,
-        "return_net_pct": 4.6855,
-        "benchmark_pct": 1.9386,
-        "excess_pct": 2.7469
-      },
-      {
-        "signal_date": "2026-11-20",
         "code": "7832",
         "name": "バンダイナムコホールディングス",
         "sector": "その他製品",
@@ -3514,16 +3489,16 @@
   "ai_calibration": {
     "by_verdict": {
       "recommend": {
-        "n": 16,
-        "avg": 0.038,
-        "median": 0.41,
-        "win_rate": 0.562
+        "n": 15,
+        "avg": 0.181,
+        "median": 0.495,
+        "win_rate": 0.6
       },
       "watch": {
-        "n": 44,
-        "avg": 0.501,
+        "n": 42,
+        "avg": 0.474,
         "median": 0.085,
-        "win_rate": 0.523
+        "win_rate": 0.524
       },
       "caution": {
         "n": 10,
@@ -3532,7 +3507,7 @@
         "win_rate": 0.0
       }
     },
-    "recommend_minus_watch_pct": -0.463,
+    "recommend_minus_watch_pct": -0.293,
     "rows": [
       {
         "signal_date": "2026-11-16",
@@ -3540,13 +3515,6 @@
         "verdict": "recommend",
         "rank": 1,
         "return_net_pct": -0.2996
-      },
-      {
-        "signal_date": "2026-11-16",
-        "code": "6191",
-        "verdict": "recommend",
-        "rank": 2,
-        "return_net_pct": -2.1099
       },
       {
         "signal_date": "2026-11-16",
@@ -3851,13 +3819,6 @@
       },
       {
         "signal_date": "2026-11-19",
-        "code": "6191",
-        "verdict": "watch",
-        "rank": 5,
-        "return_net_pct": -2.5523
-      },
-      {
-        "signal_date": "2026-11-19",
         "code": "6532",
         "verdict": "watch",
         "rank": 6,
@@ -4016,13 +3977,6 @@
         "verdict": "watch",
         "rank": 14,
         "return_net_pct": 4.2873
-      },
-      {
-        "signal_date": "2026-11-20",
-        "code": "6191",
-        "verdict": "watch",
-        "rank": 15,
-        "return_net_pct": 4.6855
       }
     ]
   },
@@ -4030,13 +3984,13 @@
     "1": {
       "n_per_day": 1,
       "picks": 5,
-      "n_filled": 3,
-      "n_pending": 2,
+      "n_filled": 5,
+      "n_pending": 0,
       "fill_rate": 1.0,
-      "avg_return_pct": 0.284,
+      "avg_return_pct": -0.315,
       "median_return_pct": -5.773,
-      "win_rate": 0.333,
-      "avg_excess_pct": -3.609,
+      "win_rate": 0.4,
+      "avg_excess_pct": -2.081,
       "best": {
         "code": "6532",
         "name": "ベイカレント",
@@ -4051,13 +4005,13 @@
     "3": {
       "n_per_day": 3,
       "picks": 11,
-      "n_filled": 4,
-      "n_pending": 6,
-      "fill_rate": 0.8,
-      "avg_return_pct": -1.559,
-      "median_return_pct": -6.274,
-      "win_rate": 0.25,
-      "avg_excess_pct": -4.795,
+      "n_filled": 8,
+      "n_pending": 1,
+      "fill_rate": 0.889,
+      "avg_return_pct": -0.812,
+      "median_return_pct": -3.646,
+      "win_rate": 0.375,
+      "avg_excess_pct": -1.323,
       "best": {
         "code": "6532",
         "name": "ベイカレント",
@@ -4072,93 +4026,117 @@
     "5": {
       "n_per_day": 5,
       "picks": 12,
-      "n_filled": 4,
-      "n_pending": 7,
-      "fill_rate": 0.8,
-      "avg_return_pct": -1.559,
-      "median_return_pct": -6.274,
-      "win_rate": 0.25,
-      "avg_excess_pct": -4.795,
+      "n_filled": 9,
+      "n_pending": 1,
+      "fill_rate": 0.9,
+      "avg_return_pct": -1.632,
+      "median_return_pct": -5.773,
+      "win_rate": 0.333,
+      "avg_excess_pct": -1.875,
       "best": {
         "code": "6532",
         "name": "ベイカレント",
         "return_net_pct": 13.3995
       },
       "worst": {
-        "code": "7550",
-        "name": "ゼンショーホールディングス",
-        "return_net_pct": -7.0856
+        "code": "9843",
+        "name": "ニトリホールディングス",
+        "return_net_pct": -8.1955
       }
     }
   },
   "breakdown": {
     "by_entry_type": {
-      "追いかけ": {
+      "押し目待ち": {
         "n": 3,
-        "avg": 0.18,
-        "median": -5.773,
+        "avg": -3.067,
+        "median": -6.475,
         "win_rate": 0.333
       },
-      "押し目待ち": {
-        "n": 1,
-        "avg": -6.776,
-        "median": -6.776,
-        "win_rate": 0.0
+      "追いかけ": {
+        "n": 6,
+        "avg": -0.915,
+        "median": -3.646,
+        "win_rate": 0.333
       }
     },
     "by_overheat": {
       "低": {
-        "n": 4,
-        "avg": -1.559,
-        "median": -6.274,
-        "win_rate": 0.25
+        "n": 9,
+        "avg": -1.632,
+        "median": -5.773,
+        "win_rate": 0.333
       }
     },
     "by_sector": {
+      "食料品": {
+        "n": 1,
+        "avg": 4.049,
+        "median": 4.049,
+        "win_rate": 1.0
+      },
       "サービス業": {
         "n": 1,
         "avg": 13.399,
         "median": 13.399,
         "win_rate": 1.0
       },
+      "その他製品": {
+        "n": 1,
+        "avg": -1.519,
+        "median": -1.519,
+        "win_rate": 0.0
+      },
+      "情報・通信業": {
+        "n": 1,
+        "avg": 3.684,
+        "median": 3.684,
+        "win_rate": 1.0
+      },
       "小売業": {
-        "n": 3,
-        "avg": -6.545,
-        "median": -6.776,
+        "n": 4,
+        "avg": -6.957,
+        "median": -6.931,
+        "win_rate": 0.0
+      },
+      "化学": {
+        "n": 1,
+        "avg": -6.475,
+        "median": -6.475,
         "win_rate": 0.0
       }
     },
     "by_verdict": {
       "推奨": {
-        "n": 4,
-        "avg": -1.559,
-        "median": -6.274,
-        "win_rate": 0.25
+        "n": 9,
+        "avg": -1.632,
+        "median": -5.773,
+        "win_rate": 0.333
       }
     }
   },
   "notes": [
-    "まだ決済が確定していない建玉（未確定）が7件あります。決めた利確・損切（OCO）に届くか、最大保有日数を過ぎると確定するため、翌週以降に結果が出ます。",
+    "まだ決済が確定していない建玉（未確定）が1件あります。決めた利確・損切（OCO）に届くか、最大保有日数を過ぎると確定するため、翌週以降に結果が出ます。",
     "買わずに見送った1件は、翌日に成行で買っていれば平均-2.02%でした（上昇0件/下落1件）。待ったことで、下がる銘柄を避けられた（回避できた）ことを意味します。",
-    "約定して決済まで確定した4件の1件あたり平均損益は-1.56%でした。同じ期間の市場平均（TOPIX）は+3.24%なので、市場を4.80%ポイント下回りました。件数が少ない週は偶然も混じるため、1週の結果だけで良い・悪いを断定しません。",
+    "約定して決済まで確定した9件の1件あたり平均損益は-1.63%でした。同じ期間の市場平均（TOPIX）は+0.24%なので、市場を1.88%ポイント下回りました。件数が少ない週は偶然も混じるため、1週の結果だけで良い・悪いを断定しません。",
     "技術スコアの順位と、その後の上がり具合はほぼ関係ありませんでした（順位相関 -0.16）。スコアが高い＝上がる、とは言えない週でした。",
-    "AIが『推奨』とした銘柄は、『様子見』より1件あたり平均0.46%ポイント悪い結果でした。AIの強気判定が裏目に出た週なので、次回は慎重に見ます。"
+    "AIが『推奨』とした銘柄は、『様子見』より1件あたり平均0.29%ポイント悪い結果でした。AIの強気判定が裏目に出た週なので、次回は慎重に見ます。"
   ],
   "actions": [
-    "過熱度『低』（24件・平均-3.243%）は 減点 +0.00。"
+    "過熱度『低』（25件・平均-3.52%）は 減点 +0.00。"
   ],
   "feedback": {
     "enabled": true,
     "window_weeks": 6,
-    "n_filled": 24,
-    "baseline_avg_pct": -3.243,
+    "n_filled": 25,
+    "baseline_avg_pct": -3.52,
     "overheat_delta": {
       "low": 0.0
     },
     "overheat_stats": {
       "low": {
-        "n": 24,
-        "avg": -3.243
+        "n": 25,
+        "avg": -3.52
       }
     },
     "note": "実績に基づき過熱度別のスコア補正を適用（縮小推定・上限±3.0）"

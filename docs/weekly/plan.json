@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12T00:02:06",
-  "week": "2026-W51",
-  "based_on_date": "2026-12-11",
+  "generated_at": "2026-12-19T00:01:36",
+  "week": "2026-W52",
+  "based_on_date": "2026-12-18",
   "score_version": "v3-research_upside-2026-10-18",
   "prompt_version": "2026-11-22-1",
   "provider": "deepseek",
@@ -10,35 +10,49 @@
     {
       "code": "7832",
       "name": "バンダイナムコホールディングス",
-      "score": 89.0,
+      "score": 89.2,
       "verdict": "recommend",
       "in_range": false
     },
     {
-      "code": "7552",
-      "name": "ハピネット",
-      "score": 87.3,
+      "code": "6532",
+      "name": "ベイカレント",
+      "score": 87.7,
       "verdict": "recommend",
       "in_range": false
     },
     {
-      "code": "2121",
-      "name": "ＭＩＸＩ",
-      "score": 79.1,
+      "code": "4684",
+      "name": "オービック",
+      "score": 86.0,
       "verdict": "recommend",
       "in_range": false
     },
     {
-      "code": "3697",
-      "name": "ＳＨＩＦＴ",
-      "score": 82.1,
+      "code": "6869",
+      "name": "シスメックス",
+      "score": 81.4,
       "verdict": "recommend",
       "in_range": true
     },
     {
-      "code": "2146",
-      "name": "ＵＴグループ",
-      "score": 64.1,
+      "code": "3968",
+      "name": "セグエグループ",
+      "score": 75.5,
+      "verdict": "recommend",
+      "in_range": true
+    },
+    {
+      "code": "4228",
+      "name": "積水化成品工業",
+      "score": 69.0,
+      "verdict": "recommend",
+      "in_range": true
+    },
+    {
+      "code": "2120",
+      "name": "ＬＩＦＵＬＬ",
+      "score": 67.8,
       "verdict": "recommend",
       "in_range": true
     },
@@ -52,138 +66,115 @@
     {
       "code": "7867",
       "name": "タカラトミー",
-      "score": 88.0,
+      "score": 88.2,
       "verdict": null,
       "in_range": false
     },
     {
-      "code": "6532",
-      "name": "ベイカレント",
-      "score": 87.1,
+      "code": "7552",
+      "name": "ハピネット",
+      "score": 87.8,
       "verdict": null,
       "in_range": false
     },
     {
-      "code": "2612",
-      "name": "かどや製油",
-      "score": 85.0,
-      "verdict": null,
-      "in_range": false
-    },
-    {
-      "code": "4684",
-      "name": "オービック",
-      "score": 84.1,
+      "code": "4972",
+      "name": "綜研化学",
+      "score": 85.6,
       "verdict": null,
       "in_range": false
     },
     {
       "code": "9766",
       "name": "コナミグループ",
-      "score": 83.9,
+      "score": 85.3,
       "verdict": null,
       "in_range": false
     },
     {
-      "code": "4911",
-      "name": "資生堂",
-      "score": 83.4,
+      "code": "2612",
+      "name": "かどや製油",
+      "score": 84.8,
       "verdict": null,
       "in_range": false
     },
     {
-      "code": "6191",
-      "name": "エアトリ",
-      "score": 83.2,
+      "code": "4307",
+      "name": "野村総合研究所",
+      "score": 84.5,
+      "verdict": null,
+      "in_range": false
+    },
+    {
+      "code": "3697",
+      "name": "ＳＨＩＦＴ",
+      "score": 84.1,
       "verdict": null,
       "in_range": true
-    },
-    {
-      "code": "9861",
-      "name": "吉野家ホールディングス",
-      "score": 81.3,
-      "verdict": null,
-      "in_range": false
-    },
-    {
-      "code": "6391",
-      "name": "加地テック",
-      "score": 81.1,
-      "verdict": null,
-      "in_range": false
     }
   ],
   "plan": {
-    "market_view": "直近はOCO確定2件で平均-4.43%、勝率0%、TOPIX超過-0.79%と苦戦。地合いは高値圏で、過熱銘柄への追いかけ買いは危険。来週はapprove系の低過熱銘柄に絞り、押し目分割・OCO厳守・少額執行でリスクを抑える。",
+    "market_view": "直近は建玉8・OCO確定0・未確定8・見送り4で、平均OCO／勝率／TOPIX超過は集計なし、金曜はTOPIX -0.02%でした。地合いは小幅安で方向感が薄く、材料株物色は続くものの高値追いは慎重さが必要です。来週は過熱を避けて押し目・打診中心、決算が遠い承認銘柄を少額分散で拾う構えです。",
     "top_pick": {
-      "code": "2121",
-      "name": "ＭＩＸＩ",
-      "reason": "投資委員会approve、低過熱でカップ形成。PER12.5倍・配当4.46%と割安で、押し目からの反発を狙える。",
-      "entry_strategy": "寄り成行は避け、4120円前後の押し目指値。未約定なら4150円まで指値を上げ、4050円と4120円の分割も可。",
-      "entry_price": 4120,
-      "tp_price": 4813,
-      "sl_price": 4003,
-      "scenario": "4200円台定着後に25日線を支えに上昇し、目標株価4813円を試す。4003円割れでOCO損切し、下げ加速に備える。",
+      "code": "4565",
+      "name": "ネクセラファーマ",
+      "reason": "スコア89.2で実行可能候補最高。3Q黒字転換とマイルストーン収入、承認で過熱も限定的",
+      "entry_strategy": "寄成で2078円、または2050〜2078円の押し目指値",
+      "entry_price": 2078,
+      "tp_price": 2300,
+      "sl_price": 1970,
+      "scenario": "3Q黒字転換とマイルストーン収入を背景に押し目を拾い、2300円到達で利確。1970円割れで損切し、パイプライン悪材料時は即撤退。",
       "confidence": "中"
     },
     "backups": [
       {
-        "code": "2146",
-        "name": "ＵＴグループ",
-        "reason": "approve・上方修正と増配、半導体求人2.6倍。ROE24%で低過熱、少額口座でも実行しやすい。",
-        "entry_strategy": "240円前後の押し目指値。245円超の追いかけはせず、233円割れは見送り。",
-        "entry_price": 240
+        "code": "3697",
+        "name": "ＳＨＩＦＴ",
+        "reason": "承認済み。売上18%増計画と配当開始・増配方針、1月決算前の押し目仕込み",
+        "entry_strategy": "1210〜1218円の押し目指値、または寄成",
+        "entry_price": 1218
       },
       {
-        "code": "7867",
-        "name": "タカラトミー",
-        "reason": "approve_strong。上期営業益39%増・増配、トレカ好調。押し目なら最高益更新期待が持続。",
-        "entry_strategy": "5350円前後の押し目指値。5449円の高値追いは避け、分割で拾う。",
-        "entry_price": 5350
+        "code": "4228",
+        "name": "積水化成品工業",
+        "reason": "承認済み。経常69%上方修正と増配、PBR0.54倍の割安、5日線近辺",
+        "entry_strategy": "738〜743円の押し目指値、または寄成",
+        "entry_price": 743
+      },
+      {
+        "code": "2120",
+        "name": "ＬＩＦＵＬＬ",
+        "reason": "承認済み。海外撤退の構造改革、配当5.67%で下値堅く、需給軽い",
+        "entry_strategy": "270〜273円の押し目指値",
+        "entry_price": 273
       }
     ],
     "avoid": [
       {
-        "code": "7552",
-        "reason": "priced_in（買収材料は織込済み）・hold_watchのため見送り。"
-      },
-      {
-        "code": "4565",
-        "reason": "priced_in・バイオ高ボラ・材料出尽くし警戒。"
-      },
-      {
         "code": "6532",
-        "reason": "priced_in・高PER・既に大幅上昇済み。"
+        "reason": "投資委員会hold_watchで織込priced_in、1月決算前の出尽くし警戒"
+      },
+      {
+        "code": "3968",
+        "reason": "hold_watch/priced_in、25日乖離15.37%で高値掴み危険"
+      },
+      {
+        "code": "6869",
+        "reason": "hold_watchで材料weak、中国依存と下方修正歴"
       },
       {
         "code": "2612",
-        "reason": "reject・TOB不成立時の急落リスク大。"
+        "reason": "RSI72.4・52週位置0.997で過熱、追いかけ不可"
       },
       {
-        "code": "9766",
-        "reason": "priced_in・高値圏で押し目確認まで待つ。"
+        "code": "7832",
+        "reason": "株価7005円で100株70万円超、60万円口座では発注不可"
       },
       {
-        "code": "6391",
-        "reason": "RSI83.3の過熱・ATR0.11%で流動性薄く執行リスク。"
-      },
-      {
-        "code": "3697",
-        "reason": "hold_watch・純利益減益で材料weak。"
-      },
-      {
-        "code": "4911",
-        "reason": "投資委員会情報なし・ROE-3.1%で業績不透明。"
-      },
-      {
-        "code": "9861",
-        "reason": "PER53倍・委員会情報なしで割高。"
-      },
-      {
-        "code": "6191",
-        "reason": "RSI64・25日乖離+5.06%・委員会情報なし。"
+        "code": "7552",
+        "reason": "6640円で100株66万円超、資金制約で見送り"
       }
     ],
-    "risk_notes": "60万円・100株単位の制約で、7088円や14285円の銘柄は執行不可のため除外した。決算接近・priced_in・rejectは避けたが、地合い急変で押し目が崩れる可能性は残る。必ずOCOを設定し、1銘柄あたりの投入額を抑えて実行する。"
+    "risk_notes": "トップは創薬パイプライン依存のため、突発ニュースで急落し得ます。60万円口座では100株単位の資金配分を守り、最大3銘柄でも現金余力を残してください。押し目指値は未約定リスクがあり、1月決算銘柄は期待剥がれに注意です。"
   }
 }
