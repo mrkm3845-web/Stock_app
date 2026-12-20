@@ -8,6 +8,22 @@
 
 ---
 
+## 2026-12-21
+
+### DiscordブリーフィングのDeepSeekフォールバック優先順を `deepseek-flash` 優先へ変更
+- **commit**: この変更（daily_briefing DeepSeekフォールバック順調整）
+- **種別**: 運用 / AI設定
+- **変更**:
+  1. [`tools/daily_briefing.py`](tools/daily_briefing.py): `_call_deepseek_briefing()` の試行モデル順を `("deepseek-chat", "deepseek-flash")` から `("deepseek-flash", "deepseek-chat")` へ変更。
+- **根拠・検証**:
+  - 2026-12-14 の DeepSeek-V4.1-Flash-1214 公開（公式API `deepseek-flash` は自動切替・料金据え置き）に伴い、メイン処理（`main8.py` / `weekly_review.py`）と同様にフォールバック時も `deepseek-flash` を優先するよう統一。
+  - `uv run --no-project --python 3.11 python -m py_compile tools/daily_briefing.py` を通過確認。
+- **影響・ロールバック**:
+  - 通常時の Gemini 経路には影響なし。Gemini 失敗時の DeepSeek フォールバックで `deepseek-flash` が優先される（失敗時は従来通り `deepseek-chat` へフォールバック）。戻す場合は該当コミットを `git revert`。
+- **関連**: `tools/daily_briefing.py`, `CHANGELOG.md`
+
+---
+
 ## 2026-12-15
 
 ### 中核ロジックの最小自動テスト（`tests/test_core_logic.py`・6件）を追加

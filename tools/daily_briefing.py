@@ -586,7 +586,7 @@ def _call_deepseek_briefing(system_prompt: str, user_prompt: str, api_key: str) 
         "未確認の当日ニュースや決算情報を推測で補わないでください。"
     )
     last_err = ""
-    for model in ("deepseek-chat", "deepseek-flash"):
+    for model in ("deepseek-flash", "deepseek-chat"):
         payload = {
             "model": model,
             "messages": [
