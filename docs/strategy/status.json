@@ -1,8 +1,8 @@
 {
   "plan_id": "2026-12-14-0622",
-  "checked_at": "2026-12-18T20:21:43.558871+09:00",
+  "checked_at": "2026-12-21T13:32:30.904177+09:00",
   "source": "eod",
-  "data_asof": "2026-12-18T00:00:00",
+  "data_asof": "2026-12-18",
   "market": {
     "regime": {
       "ticker": "1306.T",
@@ -12,11 +12,11 @@
       "risk_on": false
     },
     "breadth": {
-      "n": 2895,
+      "n": 2905,
       "low_sample": false,
-      "above_sma25_pct": 56.3,
+      "above_sma25_pct": 56.5,
       "above_sma200_pct": 42.9,
-      "avg_ret5_pct": 102775.3
+      "avg_ret5_pct": 102421.52
     },
     "bank_sector": {
       "n": 77,
@@ -33,24 +33,47 @@
       "kind": "position",
       "sector": "情報・通信業",
       "sector_color": "green",
-      "sector_above_sma25_pct": 68.2,
+      "sector_above_sma25_pct": 68.1,
       "status": "hold",
-      "current_price": 524.6,
-      "high": 526.9,
-      "low": 516.4,
+      "current_price": 525.0,
+      "high": 525.0,
+      "low": 525.0,
       "entry_price": 515.8,
       "stop": 498,
       "take_profit": 560,
-      "distance_pct": 5.070525509694771,
+      "distance_pct": 5.142857142857142,
       "action": "保有継続",
-      "source": "yfinance-1d",
-      "asof": "2026-12-18T00:00:00",
+      "source": "history-close",
+      "asof": "2026-12-18",
       "last_notified_status": "hold",
-      "last_notified_at": "2026-12-14T06:23:25.403328+09:00",
+      "last_notified_at": "2026-12-21T13:32:30.904177+09:00",
+      "last_near_date": null
+    },
+    {
+      "code": "3968",
+      "name": "セグエグループ",
+      "kind": "position",
+      "sector": "情報・通信業",
+      "sector_color": "green",
+      "sector_above_sma25_pct": 68.1,
+      "status": "hold",
+      "current_price": 1000.0,
+      "high": 1000.0,
+      "low": 1000.0,
+      "entry_price": 1020,
+      "stop": 970,
+      "take_profit": 1120,
+      "distance_pct": 3.0,
+      "action": "保有継続",
+      "source": "history-close",
+      "asof": "2026-12-18",
+      "last_notified_status": "hold",
+      "last_notified_at": "2026-12-21T13:32:30.904177+09:00",
       "last_near_date": null
     }
   ],
   "today_actions": [
-    "4689 ＬＩＮＥヤフー：保有継続"
+    "4689 ＬＩＮＥヤフー：保有継続",
+    "3968 セグエグループ：保有継続"
   ]
 }
