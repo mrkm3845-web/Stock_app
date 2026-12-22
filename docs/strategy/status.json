@@ -1,12 +1,12 @@
 {
   "plan_id": "2026-12-14-0622",
-  "checked_at": "2026-12-21T20:22:28.902173+09:00",
+  "checked_at": "2026-12-22T15:24:26.834462+09:00",
   "source": "eod",
   "data_asof": "2026-12-21",
   "market": {
     "regime": {
       "ticker": "1306.T",
-      "close": 411.1,
+      "close": 413.7,
       "sma": 405.4,
       "sma_days": 200,
       "risk_on": true
@@ -14,16 +14,16 @@
     "breadth": {
       "n": 2904,
       "low_sample": false,
-      "above_sma25_pct": 62.7,
-      "above_sma200_pct": 44.9,
-      "avg_ret5_pct": 102456.71
+      "above_sma25_pct": 68.3,
+      "above_sma200_pct": 46.5,
+      "avg_ret5_pct": 102456.99
     },
     "bank_sector": {
       "n": 77,
       "low_sample": false,
-      "above_sma25_pct": 5.2,
+      "above_sma25_pct": 7.8,
       "above_sma200_pct": 7.8,
-      "avg_ret5_pct": 0.26
+      "avg_ret5_pct": 2.0
     }
   },
   "items": [
@@ -33,20 +33,20 @@
       "kind": "position",
       "sector": "情報・通信業",
       "sector_color": "green",
-      "sector_above_sma25_pct": 75.9,
+      "sector_above_sma25_pct": 77.7,
       "status": "hold",
-      "current_price": 535.0,
-      "high": 535.0,
-      "low": 535.0,
+      "current_price": 534.0,
+      "high": 534.0,
+      "low": 534.0,
       "entry_price": 515.8,
       "stop": 498,
       "take_profit": 560,
-      "distance_pct": 6.915887850467289,
+      "distance_pct": 6.741573033707865,
       "action": "保有継続",
       "source": "history-close",
       "asof": "2026-12-21",
       "last_notified_status": "hold",
-      "last_notified_at": "2026-12-21T13:32:30.904177+09:00",
+      "last_notified_at": "2026-12-22T15:24:26.834462+09:00",
       "last_near_date": null
     },
     {
@@ -55,25 +55,48 @@
       "kind": "position",
       "sector": "情報・通信業",
       "sector_color": "green",
-      "sector_above_sma25_pct": 75.9,
+      "sector_above_sma25_pct": 77.7,
       "status": "hold",
-      "current_price": 1027.0,
-      "high": 1027.0,
-      "low": 1027.0,
+      "current_price": 1068.0,
+      "high": 1068.0,
+      "low": 1068.0,
       "entry_price": 1020,
       "stop": 970,
       "take_profit": 1120,
-      "distance_pct": 5.550146056475171,
+      "distance_pct": 9.176029962546817,
       "action": "保有継続",
       "source": "history-close",
       "asof": "2026-12-21",
       "last_notified_status": "hold",
-      "last_notified_at": "2026-12-21T13:32:30.904177+09:00",
+      "last_notified_at": "2026-12-22T15:24:26.834462+09:00",
+      "last_near_date": null
+    },
+    {
+      "code": "4228",
+      "name": "積水化成品工業",
+      "kind": "position",
+      "sector": "化学",
+      "sector_color": "green",
+      "sector_above_sma25_pct": 77.5,
+      "status": "hold",
+      "current_price": 742.0,
+      "high": 742.0,
+      "low": 742.0,
+      "entry_price": 743.7,
+      "stop": 715,
+      "take_profit": 820,
+      "distance_pct": 3.638814016172507,
+      "action": "保有継続",
+      "source": "history-close",
+      "asof": "2026-12-21",
+      "last_notified_status": "hold",
+      "last_notified_at": "2026-12-22T15:24:26.834462+09:00",
       "last_near_date": null
     }
   ],
   "today_actions": [
     "4689 ＬＩＮＥヤフー：保有継続",
-    "3968 セグエグループ：保有継続"
+    "3968 セグエグループ：保有継続",
+    "4228 積水化成品工業：保有継続"
   ]
 }
