@@ -1,21 +1,123 @@
 {
-  "updated_at": "2026-12-19T00:01:36",
+  "updated_at": "2026-12-26T00:01:53",
   "weeks": [
+    {
+      "week": "2026-W52",
+      "start": "2026-12-21",
+      "end": "2026-12-25",
+      "generated_at": "2026-12-26T00:01:22",
+      "prompt_versions": [
+        "2026-11-22-1"
+      ],
+      "strategy_version": "2026-12-19",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "summary": {
+        "picks_total": 15,
+        "n_filled": 2,
+        "n_pending": 10,
+        "n_not_filled": 0,
+        "fill_rate": 1.0,
+        "avg_return_pct": -5.095,
+        "median_return_pct": -5.095,
+        "win_rate": 0.0,
+        "avg_excess_pct": -4.433,
+        "avg_benchmark_pct": -0.662,
+        "avg_weekly_return_pct": -0.857,
+        "weekly_win_rate": 0.5
+      },
+      "ai_calibration": {
+        "by_verdict": {
+          "recommend": {
+            "n": 18,
+            "avg": -0.95,
+            "median": -0.048,
+            "win_rate": 0.444
+          },
+          "watch": {
+            "n": 15,
+            "avg": 0.539,
+            "median": 0.633,
+            "win_rate": 0.6
+          },
+          "caution": {
+            "n": 6,
+            "avg": 1.17,
+            "median": 0.373,
+            "win_rate": 0.5
+          },
+          "neutral": {
+            "n": 8,
+            "avg": 0.332,
+            "median": 0.415,
+            "win_rate": 0.625
+          }
+        },
+        "recommend_minus_watch_pct": -1.489
+      },
+      "ranking": {
+        "n": 120,
+        "spearman": -0.073,
+        "top_avg_pct": -0.079,
+        "bottom_avg_pct": 0.007,
+        "spread_pct": -0.086
+      },
+      "breakdown": {
+        "by_entry_type": {
+          "追いかけ": {
+            "n": 2,
+            "avg": -5.095,
+            "median": -5.095,
+            "win_rate": 0.0
+          }
+        },
+        "by_overheat": {
+          "低": {
+            "n": 2,
+            "avg": -5.095,
+            "median": -5.095,
+            "win_rate": 0.0
+          }
+        },
+        "by_sector": {
+          "卸売業": {
+            "n": 2,
+            "avg": -5.095,
+            "median": -5.095,
+            "win_rate": 0.0
+          }
+        },
+        "by_verdict": {
+          "推奨": {
+            "n": 2,
+            "avg": -5.095,
+            "median": -5.095,
+            "win_rate": 0.0
+          }
+        }
+      },
+      "plan": {
+        "target_week": "2026-W53",
+        "top_pick_code": "9831",
+        "top_pick_name": "ヤマダホールディングス",
+        "confidence": "中"
+      }
+    },
     {
       "week": "2026-W51",
       "start": "2026-12-14",
       "end": "2026-12-18",
-      "generated_at": "2026-12-19T00:01:03",
+      "generated_at": "2026-12-26T00:01:21",
       "prompt_versions": [
         "2026-11-22-1"
       ],
-      "strategy_version": "2026-12-13",
-      "provider": "deepseek",
-      "model": "deepseek-flash",
+      "strategy_version": "2026-12-19",
+      "provider": null,
+      "model": null,
       "summary": {
         "picks_total": 16,
         "n_filled": 0,
-        "n_pending": 8,
+        "n_pending": 12,
         "n_not_filled": 4,
         "fill_rate": 0.0,
         "avg_return_pct": null,
@@ -23,28 +125,28 @@
         "win_rate": null,
         "avg_excess_pct": null,
         "avg_benchmark_pct": null,
-        "avg_weekly_return_pct": -0.02,
-        "weekly_win_rate": 0.5
+        "avg_weekly_return_pct": 0.234,
+        "weekly_win_rate": 0.667
       },
       "ai_calibration": {
         "by_verdict": {
           "recommend": {
-            "n": 18,
-            "avg": -1.06,
-            "median": -0.755,
-            "win_rate": 0.389
+            "n": 22,
+            "avg": -0.575,
+            "median": -0.004,
+            "win_rate": 0.5
           },
           "watch": {
-            "n": 30,
-            "avg": -1.199,
-            "median": -0.798,
-            "win_rate": 0.333
+            "n": 39,
+            "avg": -0.804,
+            "median": -0.669,
+            "win_rate": 0.41
           },
           "caution": {
-            "n": 10,
-            "avg": -1.176,
-            "median": -0.196,
-            "win_rate": 0.4
+            "n": 14,
+            "avg": -1.684,
+            "median": -0.393,
+            "win_rate": 0.286
           },
           "avoid": {
             "n": 1,
@@ -53,14 +155,14 @@
             "win_rate": 0.0
           }
         },
-        "recommend_minus_watch_pct": 0.139
+        "recommend_minus_watch_pct": 0.229
       },
       "ranking": {
-        "n": 160,
-        "spearman": 0.172,
-        "top_avg_pct": -0.205,
-        "bottom_avg_pct": -0.854,
-        "spread_pct": 0.649
+        "n": 200,
+        "spearman": 0.157,
+        "top_avg_pct": -0.044,
+        "bottom_avg_pct": -0.808,
+        "spread_pct": 0.764
       },
       "breakdown": {
         "by_entry_type": {},
@@ -68,22 +170,17 @@
         "by_sector": {},
         "by_verdict": {}
       },
-      "plan": {
-        "target_week": "2026-W52",
-        "top_pick_code": "4565",
-        "top_pick_name": "ネクセラファーマ",
-        "confidence": "中"
-      }
+      "plan": null
     },
     {
       "week": "2026-W50",
       "start": "2026-12-07",
       "end": "2026-12-11",
-      "generated_at": "2026-12-19T00:01:03",
+      "generated_at": "2026-12-26T00:01:20",
       "prompt_versions": [
         "2026-11-22-1"
       ],
-      "strategy_version": "2026-12-13",
+      "strategy_version": "2026-12-19",
       "provider": null,
       "model": null,
       "summary": {
@@ -182,11 +279,11 @@
       "week": "2026-W49",
       "start": "2026-11-30",
       "end": "2026-12-04",
-      "generated_at": "2026-12-19T00:01:02",
+      "generated_at": "2026-12-26T00:01:18",
       "prompt_versions": [
         "2026-11-22-1"
       ],
-      "strategy_version": "2026-12-13",
+      "strategy_version": "2026-12-19",
       "provider": null,
       "model": null,
       "summary": {
@@ -297,11 +394,11 @@
       "week": "2026-W48",
       "start": "2026-11-23",
       "end": "2026-11-27",
-      "generated_at": "2026-12-19T00:01:01",
+      "generated_at": "2026-12-26T00:01:17",
       "prompt_versions": [
         "2026-11-22-1"
       ],
-      "strategy_version": "2026-12-13",
+      "strategy_version": "2026-12-19",
       "provider": null,
       "model": null,
       "summary": {
