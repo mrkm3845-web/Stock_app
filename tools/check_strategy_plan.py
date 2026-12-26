@@ -26,6 +26,14 @@ from pathlib import Path
 
 JST = timezone(timedelta(hours=9))
 ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from common.market_calendar import (  # noqa: E402
+    NotificationTier,
+    evaluate_notification_policy,
+    is_tse_business_day,
+)
 PLAN_PATH = ROOT / "docs" / "strategy" / "active.json"
 STATUS_PATH = ROOT / "docs" / "strategy" / "status.json"
 EVENTS_PATH = ROOT / "docs" / "strategy" / "events.json"
@@ -106,7 +114,7 @@ def ticker(code: str) -> str:
 
 
 def market_time(now: datetime, mode: str) -> bool:
-    if now.weekday() >= 5:
+    if not is_tse_business_day(now.date()):
         return False
     if mode == "eod":
         return now.hour >= 15
@@ -618,17 +626,32 @@ def main() -> int:
         print("dry-run のため通知・保存はしていません。")
         return 0
 
-    if alerts:
-        header = f"【作戦トリガー】{plan.get('plan_id')}\n"
-        send_discord(DISCORD_URL, header + "\n".join(alerts) + f"\n{WEB_URL}")
-    if args.summary:
-        lines = status["today_actions"][:12]
-        send_discord(
-            DISCORD_URL,
-            f"【今日の作戦】{plan.get('plan_id')}\n" + "\n".join(lines) + f"\n{WEB_URL}",
+    if alerts or args.summary:
+        daily_decision = evaluate_notification_policy(
+            NotificationTier.TSE_BUSINESS_DAY_ONLY,
+            now.date(),
+            force=bool(args.force),
         )
+        if daily_decision.should_notify:
+            if alerts:
+                header = f"【作戦トリガー】{plan.get('plan_id')}\n"
+                send_discord(DISCORD_URL, header + "\n".join(alerts) + f"\n{WEB_URL}")
+            if args.summary:
+                lines = status["today_actions"][:12]
+                send_discord(
+                    DISCORD_URL,
+                    f"【今日の作戦】{plan.get('plan_id')}\n" + "\n".join(lines) + f"\n{WEB_URL}",
+                )
+        else:
+            print(f"Discord通知スキップ（作戦トリガー）: {daily_decision.reason}")
     if args.notify_plan:
-        send_discord(DISCORD_URL, fmt_plan_update(plan, status))
+        plan_decision = evaluate_notification_policy(
+            NotificationTier.ALWAYS,
+            now.date(),
+            force=bool(args.force),
+        )
+        if plan_decision.should_notify:
+            send_discord(DISCORD_URL, fmt_plan_update(plan, status))
     return 0
 
 

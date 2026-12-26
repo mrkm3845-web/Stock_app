@@ -29,7 +29,7 @@
 **AIプロンプト・Web裏取り・ブリーフィング（現行仕様）**
 - `PROMPT_VERSION = 2026-11-22-1`（型サマリ行＋過去検証メモ＋過熱度別エントリー指針を注入）
 - **Gemini Google Search Grounding（Stage 2.5・4人合議制）**: 一次選別（DeepSeek）後の上位最大10銘柄に対し、Gemini API（`google_search`・二段構成）で4人の専門家（材料精査・需給織り込み・悪魔の代弁者・投資委員長）が合議。決算7暦日以内・拒否権発動・出尽くし警戒（`priced_in`）は機械的に `recommend` → `watch` へ格下げし、`docs/ai_analysis/{date}_grounding.json` へキャッシュ。週次プラン（`weekly_review.py`）と自律ブリーフィング（`tools/daily_briefing.py`）にも同プロセスを統一導入。
-- **自律ブリーフィング＆GAS定刻起動**: [`tools/daily_briefing.py`](tools/daily_briefing.py)（`morning`/`midday`/`preclose`/`evening` の4枠を Discord Embed で配信）と [`tools/gas/trigger_workflows.gs`](tools/gas/trigger_workflows.gs)（祝日対応の定刻 `workflow_dispatch` 起動）が稼働中。
+- **自律ブリーフィング＆GAS定刻起動・通知3層制御**: [`tools/daily_briefing.py`](tools/daily_briefing.py)（`morning`/`midday`/`preclose`/`evening` の4枠を Discord Embed で配信）と [`tools/gas/trigger_workflows.gs`](tools/gas/trigger_workflows.gs)（祝日・週内営業日対応の定刻 `workflow_dispatch` 起動）が稼働中。全スクリプトの東証営業日判定とDiscord通知可否は [`common/market_calendar.py`](common/market_calendar.py) の3層ポリシー（層1: 東証営業日のみ／層2: 当該週に東証営業日あり／層3: 常時通知）に一元化。
 
 > 次に進める1フェーズと完了条件は [`docs/PLAN.md`](docs/PLAN.md)、過去の完了ログ（2026-11以前の改修詳細）は [`docs/PLAN_ARCHIVE.md`](docs/PLAN_ARCHIVE.md) を参照。
 
@@ -56,7 +56,7 @@
 ```
 Stock_app/
 ├── main8.py                      # 現行スクリーナー（Stage1 スコア + Stage2 AI）
-├── common/{config,features,patterns,version,persona}.py # 共通（特徴量・スコア・型検出・版管理）
+├── common/{config,features,patterns,version,persona,market_calendar}.py # 共通（特徴量・スコア・型・版・営業日/通知層）
 ├── docs/                         # GitHub Pages 兼 出力
 │   ├── index.html / journal.html # フロント
 │   ├── strategy_params.json      # 単一情報源（バックテストが自動更新）

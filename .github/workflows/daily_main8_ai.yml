@@ -42,14 +42,26 @@ jobs:
           python3 - <<'PY'
           import json, os
           from datetime import datetime, timedelta, timezone
-          today_jst = datetime.now(timezone(timedelta(hours=9))).strftime("%Y-%m-%d")
+          now_jst = datetime.now(timezone(timedelta(hours=9)))
+          today_jst = now_jst.strftime("%Y-%m-%d")
+          out_path = os.environ["GITHUB_OUTPUT"]
+          # 土日・年末年始（12/31〜1/3）は早期スキップ（祝日は後続Python側でJPXカレンダー判定）
+          is_fixed_holiday = (
+              now_jst.weekday() >= 5
+              or (now_jst.month == 12 and now_jst.day == 31)
+              or (now_jst.month == 1 and now_jst.day <= 3)
+          )
+          if is_fixed_holiday:
+              print(f"当日({today_jst})は東証固定休場日のため schedule フォールバックをスキップします。")
+              with open(out_path, "a", encoding="utf-8") as f:
+                  f.write("skip=true\n")
+              raise SystemExit(0)
           rec_date = ""
           try:
               with open("docs/recommendations.json", encoding="utf-8") as f:
                   rec_date = str((json.load(f) or {}).get("date") or "")
           except Exception:
               pass
-          out_path = os.environ["GITHUB_OUTPUT"]
           if rec_date == today_jst:
               print(f"当日({today_jst})のAI推奨は既に完了済みのため schedule フォールバックをスキップします。")
               with open(out_path, "a", encoding="utf-8") as f:

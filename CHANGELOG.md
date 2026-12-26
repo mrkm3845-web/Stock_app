@@ -8,6 +8,31 @@
 
 ---
 
+## 2026-12-26
+
+### 市場営業日に応じたDiscord通知の3層ポリシーを一元化（`common/market_calendar.py`）
+- **commit**: この変更（通知の営業日3層制御の一元化）
+- **種別**: 運用 / 通知制御 / テスト
+- **変更**:
+  1. **[`common/market_calendar.py`](common/market_calendar.py) を新設**:
+     - 東証営業日判定（`is_tse_business_day`：土日・年末年始 12/31〜1/3 固定除外＋`pandas_market_calendars` JPX判定）、週内営業日判定（`has_tse_business_day_in_week`）、および通知3層ポリシー（`NotificationTier`：`TSE_BUSINESS_DAY_ONLY` / `WEEKLY_WITH_BUSINESS_DAYS` / `ALWAYS`）を単一情報源として実装。
+  2. **全通知スクリプトとワークフロー・GASを3層ルールに統一**:
+     - [`main8.py`](main8.py)・[`tools/daily_briefing.py`](tools/daily_briefing.py)・[`tools/check_strategy_plan.py`](tools/check_strategy_plan.py): 営業日判定を共通モジュールへ統合し、日次系通知を層1（東証営業日のみ）、台帳更新push通知（`--notify-plan`）を層3（常時通知）へ層別。特に `check_strategy_plan.py` の平日祝日 `eod` 誤発火の穴を解消。
+     - [`back_tester/weekly_review.py`](back_tester/weekly_review.py): 週次通知を層2（当該週に東証営業日が1日以上ある場合のみ通知）へ統一。
+     - [`.github/workflows/daily_main8_ai.yml`](.github/workflows/daily_main8_ai.yml) / [`plan_check_intraday.yml`](.github/workflows/plan_check_intraday.yml) / [`notify_plan_update.yml`](.github/workflows/notify_plan_update.yml): 固定休場日ガードと `pandas_market_calendars` 導入を統一。
+     - [`tools/gas/trigger_workflows.gs`](tools/gas/trigger_workflows.gs): 土曜の週次レビュー予約に `hasTseBusinessDayInWeek_` を追加して3層ルールと整合。
+  3. **自動テストと関連資料の更新**:
+     - [`tests/test_market_calendar.py`](tests/test_market_calendar.py)（5件）を追加し、計11件の自動テスト PASS を確認。
+     - [`docs/ops.html`](docs/ops.html)・[`PROJECT_STATUS.md`](PROJECT_STATUS.md)・[`docs/PLAN.md`](docs/PLAN.md) を同時更新。
+- **根拠・検証**:
+  - 従来は `main8.py`（JPX）・`daily_briefing.py`（XTKS）・`check_strategy_plan.py`（土日のみ・祝日判定なし）で判定が分散しており、平日祝日に作戦トリガー通知や無駄なActions起動が発生し得る構造だった。
+  - `uv run --offline --no-project --python 3.11 python -m py_compile ...` 全6ファイル通過、および `uv run --offline --no-project --python 3.11 --with numpy --with pandas python -m unittest discover -s tests -v` で 11 tests OK を確認。
+- **影響・ロールバック**:
+  - 既存JSONスキーマ・スコア式・パラメータへの影響なし。GAS本番側への反映には `tools/gas/trigger_workflows.gs` の手動貼り付けが必要。戻す場合は該当コミットを `git revert`。
+- **関連**: `common/market_calendar.py`, `main8.py`, `tools/check_strategy_plan.py`, `tools/daily_briefing.py`, `back_tester/weekly_review.py`, `.github/workflows/daily_main8_ai.yml`, `.github/workflows/plan_check_intraday.yml`, `.github/workflows/notify_plan_update.yml`, `tools/gas/trigger_workflows.gs`, `tests/test_market_calendar.py`, `docs/ops.html`, `PROJECT_STATUS.md`, `docs/PLAN.md`, `CHANGELOG.md`
+
+---
+
 ## 2026-12-21
 
 ### DiscordブリーフィングのDeepSeekフォールバック優先順を `deepseek-flash` 優先へ変更

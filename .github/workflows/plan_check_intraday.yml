@@ -30,7 +30,7 @@ jobs:
 
       - name: Install dependencies
         run: |
-          pip install pandas numpy yfinance
+          pip install pandas numpy yfinance pandas_market_calendars
 
       - name: 作戦台帳をチェック
         env:

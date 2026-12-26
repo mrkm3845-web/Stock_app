@@ -8,8 +8,9 @@
  * 事前準備:
  *   1. スクリプトプロパティに `GITHUB_TOKEN`（GitHub PAT: Actions write 権限）を登録する
  *   2. トリガー画面で `setupTodayExactTriggers` を「毎日 午前4時〜5時」に1つだけ登録する
- *      （その日が東証営業日なら、当日の 06:15 / 12:15 / 14:50 / 16:00 / 20:15 に
- *       分単位のピンポイントトリガーを自動予約します。土曜は 09:00 の週次レビューを予約）
+ *      - 層1（東証営業日のみ）: 当日が東証営業日なら 06:15 / 12:15 / 14:50 / 16:00 / 20:15 を予約
+ *      - 層2（週内営業日ありのみ）: 土曜日は、その週（月〜金）に東証営業日が1日以上あれば 09:00 の週次レビューを予約
+ *      - 層3（常時通知）: 作戦台帳の更新push通知・手動強制実行はGASを経由せず常時通知
  */
 
 const GITHUB_OWNER = 'mrkm3845-web';
@@ -39,8 +40,12 @@ function setupTodayExactTriggers() {
   const d = now.getDate();
   const dayOfWeek = now.getDay(); // 0:日, 6:土
 
-  // 土曜日は週次レビュー（09:00 JST）だけ予約
+  // 土曜日は、その週（月〜金）に東証営業日が1日以上ある場合のみ週次レビュー（09:00 JST）を予約
   if (dayOfWeek === 6) {
+    if (!hasTseBusinessDayInWeek_(now)) {
+      console.log('今週（月〜金）に東証営業日がないため、週次レビュー予約をスキップします。');
+      return;
+    }
     scheduleAt_(y, m, d, 9, 0, 'triggerWeeklyReview');
     console.log('土曜日のため 09:00 に triggerWeeklyReview を予約しました。');
     return;
@@ -93,8 +98,12 @@ function triggerMain8AI() {
   dispatchWorkflow_('daily_main8_ai.yml', {});
 }
 
-/** 土曜（09:00）: 週次答え合わせ＆来週の作戦生成 */
+/** 土曜（09:00）: 週次答え合わせ＆来週の作戦生成（当該週に東証営業日がある場合のみ） */
 function triggerWeeklyReview() {
+  if (!hasTseBusinessDayInWeek_(new Date())) {
+    console.log('今週（月〜金）に東証営業日がないため triggerWeeklyReview をスキップします。');
+    return;
+  }
   dispatchWorkflow_('weekly_review.yml', {});
 }
 
@@ -127,6 +136,24 @@ function isTseBusinessDay(targetDate) {
     console.warn('祝日カレンダー参照に失敗したため平日のみで継続します: ' + e);
   }
   return true;
+}
+
+/** 指定日を含む週（月〜金）に東証営業日が1日以上あるかを判定する */
+function hasTseBusinessDayInWeek_(targetDate) {
+  const day = targetDate.getDay(); // 0:日, 1:月, ..., 6:土
+  const diffToMonday = day === 0 ? -6 : 1 - day;
+  const monday = new Date(
+    targetDate.getFullYear(),
+    targetDate.getMonth(),
+    targetDate.getDate() + diffToMonday
+  );
+  for (let offset = 0; offset < 5; offset++) {
+    const d = new Date(monday.getFullYear(), monday.getMonth(), monday.getDate() + offset);
+    if (isTseBusinessDay(d)) {
+      return true;
+    }
+  }
+  return false;
 }
 
 /** GitHub Actions workflow_dispatch を実行する */

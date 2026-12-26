@@ -27,6 +27,11 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
+from common.market_calendar import (  # noqa: E402
+    NotificationTier,
+    evaluate_notification_policy,
+    is_tse_business_day,
+)
 from common.persona import PERSONA_JA  # noqa: E402
 from tools import check_strategy_plan as csp  # noqa: E402
 
@@ -44,23 +49,6 @@ SLOT_LABELS = {
 
 def now_jst() -> datetime:
     return datetime.now(JST)
-
-
-def is_tse_business_day(target_date: date) -> bool:
-    """東証（XTKS）の営業日かを判定する。ライブラリ未導入時は平日判定。"""
-    if target_date.weekday() >= 5:
-        return False
-    try:
-        import pandas_market_calendars as mcal
-
-        cal = mcal.get_calendar("XTKS")
-        sched = cal.schedule(
-            start_date=target_date.isoformat(),
-            end_date=target_date.isoformat(),
-        )
-        return not sched.empty
-    except Exception:  # noqa: BLE001
-        return True
 
 
 def _extract_ticker_df(data, symbol: str, multi_requested: bool):
@@ -960,8 +948,13 @@ def main() -> int:
     args = parser.parse_args()
 
     now = now_jst()
-    if not args.force and not is_tse_business_day(now.date()):
-        print(f"東証休場日のためスキップします（{now:%Y-%m-%d %H:%M} JST / {args.slot}）")
+    decision = evaluate_notification_policy(
+        NotificationTier.TSE_BUSINESS_DAY_ONLY,
+        now.date(),
+        force=bool(args.force),
+    )
+    if not decision.should_notify:
+        print(f"ブリーフィングをスキップします（{now:%Y-%m-%d %H:%M} JST / {args.slot} / {decision.reason}）")
         return 0
 
     ctx = collect_context(args.slot, now.date())

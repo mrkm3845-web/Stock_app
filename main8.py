@@ -97,30 +97,16 @@ def get_target_date_str():
     return day.strftime("%Y-%m-%d")
 
 
-_MARKET_CAL = None
+from common.market_calendar import (
+    NotificationTier,
+    evaluate_notification_policy,
+    is_tse_business_day,
+)
 
 
 def is_market_open_day(date_str):
-    """date_str が日本の取引所の営業日（土日祝・取引所休場でない）かを判定する。
-
-    判定できない場合（カレンダー未導入・通信不要のローカル判定のみ）は、
-    データ欠損を避けるため安全側で True（営業日扱い）を返す。
-    """
-    try:
-        d = datetime.strptime(date_str, "%Y-%m-%d").date()
-    except Exception:
-        return True
-    if d.weekday() >= 5:  # 土日
-        return False
-    global _MARKET_CAL
-    try:
-        import pandas_market_calendars as mcal
-        if _MARKET_CAL is None:
-            _MARKET_CAL = mcal.get_calendar("JPX")
-        days = _MARKET_CAL.valid_days(start_date=date_str, end_date=date_str)
-        return len(days) > 0
-    except Exception:
-        return True
+    """date_str が日本の取引所の営業日（土日祝・取引所休場でない）かを判定する。"""
+    return is_tse_business_day(date_str)
 
 
 # ---------------------------------------------------------------- JPX銘柄リスト
@@ -2476,7 +2462,15 @@ def main():
     save_picks_snapshot(date, recommendations, pool, ai_map, is_ai)
 
     if not args.no_discord:
-        send_recommendations_to_discord(recommendations, added, updated, date, DISCORD_WEBHOOK_URL, is_ai)
+        decision = evaluate_notification_policy(
+            NotificationTier.TSE_BUSINESS_DAY_ONLY,
+            date,
+            force=bool(args.force_ai),
+        )
+        if decision.should_notify:
+            send_recommendations_to_discord(recommendations, added, updated, date, DISCORD_WEBHOOK_URL, is_ai)
+        else:
+            print(f">> Discord通知スキップ: {decision.reason}")
 
     print(">> スクリーニング（main8）完了")
     for p in recommendations["picks"]:

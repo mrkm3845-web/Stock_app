@@ -444,31 +444,41 @@
 
     <!-- 6 -->
     <div class="card p-3" id="notify">
-        <h2 class="section">6. 通知の種類と意味</h2>
-        <p class="mb-2">Discord に届く通知は<b>4種類</b>です。</p>
+        <h2 class="section">6. 通知の種類と意味（営業日による3層ルール）</h2>
+        <p class="mb-2">Discord に届く通知は<b>5種類</b>で、東証の営業日に応じて<b>3層</b>に分けて制御しています（<code>common/market_calendar.py</code> で一元管理）。</p>
         <div class="table-responsive mb-2">
             <table class="table table-sm table-bordered align-middle">
-                <thead><tr><th style="width:150px">通知</th><th style="width:180px">いつ来る</th><th>内容</th></tr></thead>
+                <thead><tr><th style="width:140px">通知</th><th style="width:140px">営業日層</th><th style="width:160px">いつ来る</th><th>内容</th></tr></thead>
                 <tbody>
                     <tr>
+                        <td><b>自律ブリーフィング</b></td>
+                        <td><span class="badge bg-primary">層1: 東証営業日のみ</span></td>
+                        <td>営業日 06:15 / 12:15 / 14:50 / 20時台AI後</td>
+                        <td>市場状況・保有/監視の行動判断・取引履歴CSVの更新催促（休場日はスキップ）</td>
+                    </tr>
+                    <tr>
                         <td><b>AI推奨</b></td>
-                        <td>平日 20:17 のAI分析後</td>
-                        <td>その日の推奨銘柄（新規・更新があったとき）</td>
+                        <td><span class="badge bg-primary">層1: 東証営業日のみ</span></td>
+                        <td>営業日 20:17 のAI分析後</td>
+                        <td>その日の推奨銘柄（新規・更新があったとき。休場日はスキップ）</td>
                     </tr>
                     <tr>
                         <td><b>作戦トリガー</b></td>
-                        <td>日中の監視／引け後チェック</td>
-                        <td>損切・利確・買い入口に<b>触れたとき</b>、条件が崩れたとき（<b>状態が変わったときだけ</b>）</td>
-                    </tr>
-                    <tr>
-                        <td><b>作戦更新</b></td>
-                        <td>作戦台帳（<code>active.json</code>）が更新されたとき</td>
-                        <td>plan_id・基準日・保有/監視/見送りの件数・今日やること。<b>更新のたびに1通</b>（「更新不要」では送りません）</td>
+                        <td><span class="badge bg-primary">層1: 東証営業日のみ</span></td>
+                        <td>営業日の日中／引け後チェック</td>
+                        <td>損切・利確・買い入口に<b>触れたとき</b>、条件が崩れたとき（<b>状態が変わったときだけ</b>。土日祝・年末年始はスキップ）</td>
                     </tr>
                     <tr>
                         <td><b>週次振り返り</b></td>
+                        <td><span class="badge bg-info text-dark">層2: 週内営業日あり</span></td>
                         <td>土曜 09:00 の答え合わせ後</td>
-                        <td>約定件数・勝率・平均リターン・TOPIX超過・ベスト/ワースト・来週の要点</td>
+                        <td>約定件数・勝率・平均リターン・TOPIX超過・ベスト/ワースト・来週の要点（当該週の営業日が0日の週はスキップ）</td>
+                    </tr>
+                    <tr>
+                        <td><b>作戦更新</b></td>
+                        <td><span class="badge bg-secondary">層3: 常時通知</span></td>
+                        <td>作戦台帳（<code>active.json</code>）更新時</td>
+                        <td>plan_id・基準日・保有/監視/見送りの件数・今日やること。土日祝の更新でも1通通知（手動 <code>--force</code> 実行も同様）</td>
                     </tr>
                 </tbody>
             </table>

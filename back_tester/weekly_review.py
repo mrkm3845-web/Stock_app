@@ -2185,9 +2185,22 @@ def _sector_review_note(params):
 
 
 def notify_weekly_result(result):
-    """週次振り返りの要点を1通にまとめる。"""
+    """週次振り返りの要点を1通にまとめる（当該週に東証営業日がある場合のみ通知）。"""
     if not result:
         return
+    try:
+        from common.market_calendar import NotificationTier, evaluate_notification_policy
+
+        target_date = result.get("end") or result.get("start")
+        decision = evaluate_notification_policy(
+            NotificationTier.WEEKLY_WITH_BUSINESS_DAYS,
+            target_date,
+        )
+        if not decision.should_notify:
+            print(f">> Discord通知スキップ（週次レビュー）: {decision.reason}")
+            return
+    except Exception as e:  # noqa: BLE001
+        print(f">> 警告: 週次通知ポリシー判定に失敗したため通知を継続します ({e})")
     s = result.get("summary") or {}
     lines = [
         f"【週次振り返り {result.get('week')}】{result.get('start')}〜{result.get('end')}",
