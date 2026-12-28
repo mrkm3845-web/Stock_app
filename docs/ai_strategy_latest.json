@@ -1,60 +1,60 @@
 {
   "3762": {
     "code": "3762",
-    "rank": 14,
+    "rank": 12,
     "verdict": "watch",
     "entry_type": "wait",
-    "reason": "子会社追加取得で材料。5日+9.7%と短線過熱気味、押し目待ち。",
-    "news_note": "26/12/8 日経:PSP株式追加取得、出資比率70.02%へ。",
-    "entry_strategy": "3385〜3282の押し目まで待ち、3605突破は確認。",
-    "entry_price": 3510,
-    "support": 3385,
-    "resistance": 3605,
-    "tp_price": 3800,
-    "sl_price": 3280,
-    "trailing_plan": "3605抜け後は5日線トレール、3280割れ撤退。",
+    "reason": "GC1日前で型は出たばかり、過去検証でGC直後は平均以下。25日乖離2.3%と過熱なし。",
+    "news_note": "2026-12-25 ThinkIT: 生成AI品質評価ツール「GENFLUX Evaluation」販売開始。",
+    "entry_strategy": "3306円（5日線）近辺の押し目を待つ。3615突破なら追随可。",
+    "entry_price": 3306,
+    "support": 3070,
+    "resistance": 3615,
+    "tp_price": 3600,
+    "sl_price": 3180,
+    "trailing_plan": "3615突破で建値、5日線割れ撤退。",
     "sector": "情報・通信業",
     "sector_color": "green",
-    "sector_above_sma25_pct": 53.7,
+    "sector_above_sma25_pct": 80.5,
     "sector_n": 328,
-    "date": "2026-12-08",
-    "updated_at": "2026-12-09T07:28:09",
+    "date": "2026-12-28",
+    "updated_at": "2026-12-28T20:22:51",
     "prompt_version": "2026-11-22-1",
     "news_headlines": [
       {
-        "title": "テクマトリックス、子会社で医用臨床支援システム事業のPSPの株式を追加取得 出資比率は70.02%に",
-        "source": "マールオンライン",
-        "domain": "marr.jp",
-        "date": "2026-12-08",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wZ2UwQ3lZRVpvQllDdlNGaW5kbjVJdlBRYWVURTRPQmxuOGM4bFpabGF2LUZhTnN3a0M1QzMtc3BjYUF1LUlCZldKSFljT0JuRV9kLVBpYUctZWxjazRCZVpuM1dQdw?oc=5"
-      },
-      {
-        "title": "テクマトリックス[3762]：連結子会社株式の追加取得の決定に関するお知らせ 2026年12月8日(適時開示) ：日経会社情報DIGITAL",
-        "source": "日本経済新聞",
-        "domain": "nikkei.com",
-        "date": "2026-12-08",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPajctZDNpY3ZScTl3SkdrSUZGNld6NFRnSXV6eFlwakxYRXZYdjM4WEpBdTYwSG91OUdyU1lrWFJvM3hRNGdGcDZyNkJscE5JVUhPQXJYYWhiR3g0WXB3S3hodW1kb1VIdEo2MUFReHEzdVJXc0pJSktvYW14WVNiWEg2ZTlmalpYX2pDZlo0Y21fclRIWW5tMndsMGZpcWNqd3dKVGRWbmRhaDVjMkVtSy1GYzZiRW16TkZIUWpvOWhRUWxHdTFnb0FkeXM?oc=5"
-      },
-      {
-        "title": "機能安全開発におけるGoogleTestの活用を支援!「Parasoft C/C++test CT」で実現する効率化＆AI連携",
+        "title": "生成AIの回答が正しいかを人の目視で確かめる限界に──テクマトリックスがElith開発の品質評価ツール「GENFLUX Evaluation」を販売開始",
         "source": "ThinkIT",
         "domain": "thinkit.co.jp",
-        "date": "2026-12-05",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1XbHd6Q2VwRjlhM2UwQnlfTzhmcjREX2VOX000aURKcjctZmttV1g0bnRZVkp1dFIxaWdNSTZtZkZ0ZzJKbDFqRUctWQ?oc=5"
+        "date": "2026-12-25",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rbE56X2hQbXQ0cDNNRUlINGF5QTl2Mm1IVFEwZHNfU2JrWW9vX3RMRWdGTk5JdS1STk1YYV9PN3FiY0RBSFJMSkpPWQ?oc=5"
       },
       {
-        "title": "テクマトリックス[3762]：自己株式の取得状況に関するお知らせ 2026年12月1日(適時開示) ：日経会社情報DIGITAL",
+        "title": "テクマトリックス[3762]の株価・株主優待など。",
         "source": "日本経済新聞",
         "domain": "nikkei.com",
-        "date": "2026-12-01",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRTkVVNjBKZEdQUUhuTUNkcXVEbDFmNThSWnlYYUpxWnFLZDZxNFpIWGV3cXV0U1hGQXZCZ1hyREV5Z1ItTDR4aDhQNkh6eVE1RThhdDl3OXVoaVFWX0tKaGtwNU9RWTNqTFE?oc=5"
+        "date": "2026-12-25",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41Z19kRk45WFJuWmdQZ0RWVnNDREpSOXhYUmhJekdFazUyWjgxV2U0NTNJdFphSzJXX18weEpyY2w3WmkxTGU1M2IzOVlJMndJQnVqM3pqX0tiVjlZbG1HZ3J3?oc=5"
       },
       {
-        "title": "2月19日（金）、ザ・プリンスパークタワー東京にて開催される「テクマトリックス CRM FORUM 2027」に出展いたします。",
-        "source": "時事ドットコム",
-        "domain": "jiji.com",
-        "date": "2026-11-30",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WaXlycnVrdndLb0MwVy1sVU45dTMySG1IS1ItOFBkMU5Fc2xPTnh4clNxalFvRGVmVWFQQVFYT1VBdUZkSzBzdVNEMFU5YlJjME9xejFVTWdDTlgwQ1dIdlNCZ2lkUERTOUFv?oc=5"
+        "title": "テクマトリックス（3762）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト",
+        "source": "LIMO | くらしとお金の経済メディア",
+        "domain": "finance.limo.media",
+        "date": "2026-12-25",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE83OTB2RDAtZm1mallvMFlUVHY3OFFla3J6WXVzSVNqT0t0b0twbnMwNU44NlRyU1hJaE15S2dpUXEzQlhoUEc0UVJHcmZXY0JfNy1vOHRsbEVTUGtfdWc?oc=5"
+      },
+      {
+        "title": "テクマトリックス(株)【3762】：株主優待",
+        "source": "Yahoo!ファイナンス",
+        "domain": "finance.yahoo.co.jp",
+        "date": "2026-12-24",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNLTlmMEp2Sk9LQUNncWJSV09HOHZYZUxtUk5aanFZaU5DVXltMUpLaXpVLWpxYUxsSjVKM0owcnhTSEhsbnR5cXRDMENrZV84ZUlTdUlzbXFKQjJGd09R?oc=5"
+      },
+      {
+        "title": "テクマトリックス、モバイルアプリを起点とするA2B攻撃に対応する「Ostorlab」を提供（クラウド Watch）",
+        "source": "Yahoo!ニュース",
+        "domain": "news.yahoo.co.jp",
+        "date": "2026-12-21",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lNGQ2cFVaYW5YeFZPemJZS3lBVnFxMzBJR3BNWnJnbzlQNFljXzg5bV8xcE9IeUxKNnRNZ2FjUkFrRnFtbkI3dmtQQ09QX21XbllLcTRSQklMT1JQaWV0RGNXMjFwZ2dyWDlQR1J1dWhjTG1SLVFMT0p1WXpodGc?oc=5"
       }
     ]
   },
@@ -146,60 +146,60 @@
   },
   "6191": {
     "code": "6191",
-    "rank": 12,
+    "rank": 14,
     "verdict": "watch",
     "entry_type": "wait",
-    "reason": "25日線+17%、RSI77で過熱。押し目待ち。",
-    "news_note": "2026-12-25 日経: コーポレートガバナンス報告書",
-    "entry_strategy": "1846〜1853円の5日線近辺まで待つ",
-    "entry_price": 1850,
-    "support": 1555,
-    "resistance": 1960,
-    "tp_price": 1950,
-    "sl_price": 1750,
-    "trailing_plan": "買うなら5日線維持、1950で半利",
+    "reason": "20日+24.8%、RSI75.1、上ヒゲATR比0.92と明確な上ヒゲ拒否。押し目待ち必須。",
+    "news_note": "2026-12-28 PR TIMES: 2027年1月のプロモーション活動を発表。業績直結材料は要確認。",
+    "entry_strategy": "1865〜1928円（5日線）まで押してから。現値1970の追いかけは不可。",
+    "entry_price": 1900,
+    "support": 1566,
+    "resistance": 2075,
+    "tp_price": 2075,
+    "sl_price": 1830,
+    "trailing_plan": "2075突破で建値、5日線割れ撤退。",
     "sector": "サービス業",
     "sector_color": "green",
-    "sector_above_sma25_pct": 72.3,
+    "sector_above_sma25_pct": 77.7,
     "sector_n": 318,
-    "date": "2026-12-25",
-    "updated_at": "2026-12-26T02:49:25",
+    "date": "2026-12-28",
+    "updated_at": "2026-12-28T20:22:51",
     "prompt_version": "2026-11-22-1",
     "news_headlines": [
       {
-        "title": "投資事業 エアトリCVCレポート Vol.12を公開",
-        "source": "新宿経済新聞",
-        "domain": "shinjuku.keizai.biz",
-        "date": "2026-12-25",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02UXFEQWg5ZE43YllZM1FucERsNUdQN291S0o3NDVpQWxoQ180azBsaHhoR055RThKUHV1TzJ3NmdqSVdIanNFcnFqTU5CckJqLXMxWnNB?oc=5"
+        "title": "エアトリ、各種プロモーションにより更なる認知拡大・ブランディング強化へ",
+        "source": "PR TIMES",
+        "domain": "prtimes.com",
+        "date": "2026-12-28",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SemMxM0tnbG9MS09lZG1nUmlsWVVRLWpMejM3Rjc0MjE5aUlEcUZmQU1kTHZyLXk2emRvZGdnTHBFeWhod3pxN1VhZ1RSSlp6bmM0Wm9CXzd3ZUFpbldudnJuN0p6QzJ5VzBV?oc=5"
       },
       {
-        "title": "投資事業 エアトリCVCレポート Vol.12を公開 (2026年12月25日掲載)",
-        "source": "ライブドアニュース",
-        "domain": "news.livedoor.com",
-        "date": "2026-12-25",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE53ejRsaTlDbXkzRm5jel94LXMtRlNRWUc0djdUWFlBNFg0QTFXNHRsTDVUbWlhd1pYT09sMnVZNlBIclFOX0xsWGJVc1RMZ3BrMkVKTWxpWWRZWWNUdVlhMy1B?oc=5"
-      },
-      {
-        "title": "エアトリ[6191]：コーポレート・ガバナンスに関する報告書 2026/12/25 2026年12月25日(適時開示) ：日経会社情報DIGITAL",
-        "source": "日本経済新聞",
-        "domain": "nikkei.com",
-        "date": "2026-12-25",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhRnhFMTR0M1pQQnBqMnRib3RHdnF5RGJCNE5vcVZqVGR0d2FPWElWdWoydWtMTUJUUV9tSDY1cDJZbUJ0Um1uZVZfeENrRUhYUGw1TUZZcTNHYm14eE95VllVNHk0dzN3THc?oc=5"
-      },
-      {
-        "title": "エアトリ、投資事業レポートVol.12を公開 投資先IPO実績25社",
+        "title": "エアトリ、2027年1月のプロモーション活動を発表",
         "source": "Dellows News",
         "domain": "news.dellows.jp",
-        "date": "2026-12-25",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9hUnBpYXZuMnFXSzg3T0VuOFVPWVhmUWtEUVZ4SjJiWnBTVVR3ZFBMWWtZMlJyTUs2TFdmSHRMMS1uQkZnSV80?oc=5"
+        "date": "2026-12-28",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBnUk1iaHdvZmo1bk9CZjA0Znc5QWtQS3Y1dzBXZktSS2VIQm1zUFllV2NKWk02WUczcGdyLTVydi03eFY1aVBv?oc=5"
       },
       {
-        "title": "プレスリリース：株式会社エアトリ との2026-27シーズンパートナー契約締結のお知らせ（PR TIMES）",
-        "source": "毎日新聞",
-        "domain": "mainichi.jp",
-        "date": "2026-12-25",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UTURPTHBKVjhfaktFTF8zRWltRms2eGpiQ3FUVWpJWE8xS1NIZ2tONFhxR25nQWhrLU5naGNQR0UwWFNrNVl5Ym1ScU5VYmRacW9tYnRqM1lMbTJHN3JkSng5Wm9xeGJT?oc=5"
+        "title": "エアトリ、各種プロモーションにより更なる認知拡大・ブランディング強化へ～2027年1月エアトリプロモーション活動のご紹介～",
+        "source": "株式会社エアトリ",
+        "domain": "airtrip.co.jp",
+        "date": "2026-12-28",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB2b09CZDJqWTQ3S0NEdWx4Mzg4VXpZY2Z2Yzk2dHZsQTV1WF9Tb29fQllsOTZhaHlSNzZHR2ljUGt0UUZMZjFJMml6dS01QQ?oc=5"
+      },
+      {
+        "title": "投資事業エアトリCVCレポート最新版が公開、投資先IPO実績25社を達成",
+        "source": "South65",
+        "domain": "south65.jp",
+        "date": "2026-12-26",
+        "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOd3FTR3ZkTE5YVkE1b0pNd3R0YlQwME4wSzY1d1ZhdVJ1VU93ZV9ZbTREdmt2TzVwYnRmZVNocHhpUU5Nb2hvUXl2Zl9jSEI0MFo0VTM5VVpSS1l3Zy1iLW0yc3d6dVFpRDQ2M0s5SlBaVWd6X1YtdGw3YjBBdm1ybFVkaDVtSWdzc1A3cjhnOEtpQVNlY1BYTVZkdzZJeGRTOVc1ejNCVFVBYnlWczJaLWNOdVJFZ2NYVXZNNXFPSnVaVl81QllFazQ5WVp5MnJ4emZQOTMxOVhVczZkTTZfSTluMjhSRGdRU3J5Yk53Qm9wTGZkRFpodXBfMHlpWjBhSkw2Ym1VTlRJSmFaLVJaSkI3amJzSkh6YXBZdnRDRHBKbUtKbzZHUVo1bDA5ekQxN0ZjTVp6c9IBvAJBVV95cUxNTUxCOGF2SGoyUGZKOGw1ekU5dU15NjhSMGZLSjhuMi1EX3h3NVo0c0Q2TWU1MWZ2RzlFZHFFcXVrWTJHSHBDV2x6TnA3MEVHLW4tSGZUaU8zbEZLVlZhVHRTaEV0c1UxN3JHa0JtXzM1aTJaU2dwaDdMQVFyTUhqamhYV0pOWldYd0Nqei1hS0VQZGhVQjY2Mm14Y2d0T2pXMjdwRVVoUmp3ckhObEJkbVpWVVlzNS1UOUJtWnp6VnIxS2x5NDNKbkxmZ3ppNGdfS2pTM3hWd1hOWklYdGVka1A0NnVEaTFzRUQ4dG1Ha3F5OU1kUVRqUC0yTHhzTEFmVnlKdUNWdlZHdHR2dm50YWN6RElWZFZ1SExtSnJqcktXUkxJdHZmM05RV2h2QVpFRE5MOU1RWmRTa3RT?oc=5"
+      },
+      {
+        "title": "投資事業 エアトリCVCレポート Vol.12を公開",
+        "source": "ニコニコニュース",
+        "domain": "news.nicovideo.jp",
+        "date": "2026-12-26",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9nQVFjVmVPWEFpX3Z3SlRhQkFEWEdLMjBYSlJRazMtT1ZHMTdqTlk0c1h3YkktcWRTNWJZMXdqejRZRXBYbm5GZzh3eVZrcDBLcGdTcWtiT2FpYTMybDNjXzdfUlpXUWt5azM2eVlYS2dRTHVHWE5IYmo5Yw?oc=5"
       }
     ]
   },
@@ -4794,68 +4794,68 @@
   "3131": {
     "code": "3131",
     "rank": 10,
-    "verdict": "neutral",
-    "entry_type": "pullback_wait",
-    "reason": "PER5.4倍割安だが20日+32%急騰・上ヒゲ0.47・流動性薄。",
-    "news_note": "2026-12-22 Yahoo:値動き背景をAI解説。材料不明瞭で要確認。 / [Web合議] ④委員長: 業績変化率は凄まじいが、需給が先行しすぎ。深い押し目がない限り静観。",
-    "entry_strategy": "25日線6976近辺まで待つ",
-    "entry_price": 6976,
-    "support": 5770,
+    "verdict": "watch",
+    "entry_type": "wait",
+    "reason": "PER5.5倍・PBR1.49・ROE30.7%と割安、グレアム上回る。ただし5日代金2億円弱と薄く約定注意。",
+    "news_note": "2026-12-25 Yahoo!: 企業情報、12-24: 株主優待。新規の業績材料は確認できず要確認。 / [Web合議] ④委員長: 業績・分割ともに強力だが、株価は既に反応。押し目…",
+    "entry_strategy": "7576円（5日線）近辺を指値、薄商いのため小口のみ。",
+    "entry_price": 7576,
+    "support": 6510,
     "resistance": 8280,
-    "tp_price": 8200,
-    "sl_price": 6700,
-    "trailing_plan": "8280突破で引上げ、25日線割れ撤退",
+    "tp_price": 8280,
+    "sl_price": 7200,
+    "trailing_plan": "8280突破で建値、5日線割れ撤退。板薄のため成行注意。",
     "sector": "卸売業",
     "sector_color": "green",
-    "sector_above_sma25_pct": 72.9,
+    "sector_above_sma25_pct": 81.4,
     "sector_n": 258,
     "committee_verdict": "hold_watch",
     "catalyst_quality": "strong",
     "priced_in_risk": "priced_in",
     "committee_notes": {
-      "bull": "①材料精査官: 2Q経常1298%増と驚異的。半導体商社として構造的な追い風を享受。",
-      "timing": "②需給判定官: 25日乖離7.8%と高く、過熱気味。好決算は既に相当程度織り込まれている。",
-      "bear": "③リスク審査官: 出来高が細ると逃げ場を失うリスク。急騰後の大陰線に警戒が必要。",
-      "chair": "④委員長: 業績変化率は凄まじいが、需給が先行しすぎ。深い押し目がない限り静観。"
+      "bull": "①材料精査官: 12/17に1:2の株式分割を発表。2Q経常1298%増と驚異的な伸び。",
+      "timing": "②需給判定官: 分割発表で急騰し25日乖離約8%。過熱度lowだが、短期的には材料織り込み済み。",
+      "bear": "③リスク審査官: 急騰後の利食い売り。半導体商社特有の市況変動リスクを内包。",
+      "chair": "④委員長: 業績・分割ともに強力だが、株価は既に反応。押し目待ちが賢明と判断。"
     },
-    "date": "2026-12-23",
-    "updated_at": "2026-12-24T02:58:05",
+    "date": "2026-12-28",
+    "updated_at": "2026-12-28T20:22:51",
     "prompt_version": "2026-11-22-1",
     "news_headlines": [
       {
-        "title": "シンデン・ハイテックス(株)【3131】：今の株価の理由は？値動きの背景をAIが解説",
-        "source": "Yahoo!ファイナンス",
-        "domain": "finance.yahoo.co.jp",
-        "date": "2026-12-22",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lM3RjOWpsbE94NzdTLXZZM3E1blN4eHhkTjY4a25IX243ZFdRenN0cUJ3eEZTc200RjEyTDZFYVBsOHJ3Z1JWUlh1WjB2Yl96QVFCc0d4Q0J1UFBBY1BN?oc=5"
+        "title": "マーケット速報",
+        "source": "山陽新聞",
+        "domain": "sanyonews.jp",
+        "date": "2026-12-26",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaHRKU3k5SXdTeHl3VWxxUTBMcFVIcXNfOGd3NHNVbzhqcmZURnJkZTJnemNhTm1XYTdyZGJNQ2daREEyTXAzN1Zld0QxeXJNVVZUNFh2OEw1cnNrS0tHWFA4Y3VYY0IwSDV4T1hpXzJBUi1IQjFIeHh6RURvbmFjdUFLcVNSMzRWV1h0ZktuWnhDcHI5TWVjRmdmR1NzZ2VZOTZSRGRPems3VWdIam4ybkRR?oc=5"
       },
       {
-        "title": "シンデン・ハイテックス(株)【3131】：株つぶやき",
+        "title": "シンデン・ハイテックス(株)【3131】：企業情報（決算時期・代表者名・大株主情報・IR動画など）",
         "source": "Yahoo!ファイナンス",
         "domain": "finance.yahoo.co.jp",
-        "date": "2026-12-21",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44dWE0Q3pHMmxlTVl3YnY4MVZPMkNkWHQtbFBCVU5vU3M3elczTTg2X1NrQ2ZnQVJxNjlPSklnTEptb3NnVXY2NVYzM0wzeVl6TS1fWE1SQk0?oc=5"
+        "date": "2026-12-25",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ES3VTX0VDeUNaQTU2b3RnTG1SbG9HNnQ4UXJkWms2ZlJmd0E5Tm9falZBZ1gtNkJERUd5cE1tV3F0NTVDWHRDYVItZ2M3bm9PZHczSHF6VDFwcnJG?oc=5"
+      },
+      {
+        "title": "シンデン・ハイテックス(株)【3131】：株主優待",
+        "source": "Yahoo!ファイナンス",
+        "domain": "finance.yahoo.co.jp",
+        "date": "2026-12-24",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BTkI3SDloVVpFdVk0eFMwdDQxdVNGN2VNbnN3TjN4elpoUUNsSFJjR2NZVzM3M3NVS2hKZklkUXFBekIxVlFWa2lTdzV2N0haNzdmTDEwXzhGbEZNTDE4?oc=5"
+      },
+      {
+        "title": "3131 シンデン・ハイテックス | 2022年3月期決算短信[日本基準](連結)（2022/05/12 15:00提出） | IRBANK",
+        "source": "Howl.link",
+        "domain": "t.co",
+        "date": "2026-12-23",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5WaHJldU54OEFjWE9JR3pGN3o3LVJUMFEwSjdkb0N6eDZ6Nkw1ZWoxUFRKRzlwblg4V0lB?oc=5"
       },
       {
         "title": "シンデン・ハイテックス（3131）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト",
         "source": "LIMO | くらしとお金の経済メディア",
         "domain": "finance.limo.media",
-        "date": "2026-12-19",
+        "date": "2026-12-23",
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WOVBjMGRxcEFSNDdESUdzVG5pZW1YSzdBZFJKS0NNQkhpTlE5WU83Ml95QW5hUEpYUEdOc0pYbHRvSE9ZUmlwOXNndmg5XzI4eDYxSFFXMFpOWVVodGc?oc=5"
-      },
-      {
-        "title": "シンデン・ハイテックス－後場上げ幅拡大 1株を2株に分割 基準日は1月31日(トレーダーズ・ウェブ)",
-        "source": "Yahoo!ファイナンス",
-        "domain": "finance.yahoo.co.jp",
-        "date": "2026-12-17",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdHJBQ2k0OG1jTTlhVm1sdHZVNnZhbGFQTEJ1bmpFVzJadDJhTWdlNnZJenlpR01MeTYwTFozLWJvdGg0WUwwY1B3YUs5SVE0ME1GejBkVnI0eFFRWThjRTVXbmthN2ZoNm5BbVlkVzdpODhGTUthRm1Jbllvd0lhNGM3WGFtM3M?oc=5"
-      },
-      {
-        "title": "シンデンハイが後場終盤に上げ幅拡大、２７年１月３１日を基準日とする１株から２株への株式分割を発表",
-        "source": "ライブドアニュース",
-        "domain": "news.livedoor.com",
-        "date": "2026-12-17",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCUVR5Y2hnbjRTRGNlcHRuOE02Ulk0OWxiVGVaOGdfZ3NNYUhlS282T2s4TTFHQXpCV2dtdGhQZjRhY2VJTWEtNlpwMWcwVHRlbkstZmViaGxvcTdOdy1r?oc=5"
       }
     ]
   },
@@ -5664,32 +5664,46 @@
   },
   "4746": {
     "code": "4746",
-    "rank": 12,
+    "rank": 11,
     "verdict": "watch",
     "entry_type": "wait",
-    "reason": "13期連続増配の材料、GC1日前。25日乖離7%で押し目待ち",
-    "news_note": "2026-12-17 ダイヤモンド:13期連続増配、配当利回り7.4%",
-    "entry_strategy": "watch。5日線2019近辺の浅押し待ち",
-    "entry_price": 1939,
-    "support": 1893,
+    "reason": "25日乖離5.2%・RSI60.9で過熱low、下ヒゲなく高値圏。流動性8.6億で板はやや薄い。",
+    "news_note": "2026-12-25 日経: 非上場の親会社等の決算情報に関する適時開示。実質材料は要確認。",
+    "entry_strategy": "2000〜2025円（5日線）の押し目でIN、2077突破は追加。",
+    "entry_price": 2005,
+    "support": 1752,
     "resistance": 2077,
-    "tp_price": 2077,
-    "sl_price": 1820,
-    "trailing_plan": "watch。押し目少量",
+    "tp_price": 2160,
+    "sl_price": 1930,
+    "trailing_plan": "2077突破で建値、2160で半利、1930割れ撤退。",
     "sector": "情報・通信業",
     "sector_color": "green",
-    "sector_above_sma25_pct": 73.2,
+    "sector_above_sma25_pct": 80.5,
     "sector_n": 328,
-    "date": "2026-12-24",
-    "updated_at": "2026-12-25T02:47:16",
+    "date": "2026-12-28",
+    "updated_at": "2026-12-28T20:22:51",
     "prompt_version": "2026-11-22-1",
     "news_headlines": [
       {
         "title": "(株)東計電算【4746】：今の株価の理由は？値動きの背景をAIが解説",
         "source": "Yahoo!ファイナンス",
         "domain": "finance.yahoo.co.jp",
-        "date": "2026-12-23",
+        "date": "2026-12-25",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YeFVrZ1hwb3hWTHd3U21Ubm95ZzJzcXdHV245bHNmNlJyVDlZNHFOUS13WHE2WGZvY2E3SWlzUnN6LW5jWVBaa1poVUYyM1lUMjV1TFJrZzktY0VBQmJj?oc=5"
+      },
+      {
+        "title": "東計電算[4746]：非上場の親会社等の決算情報に関するお知らせ 2026年12月25日(適時開示) ：日経会社情報DIGITAL",
+        "source": "日本経済新聞",
+        "domain": "nikkei.com",
+        "date": "2026-12-25",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZeFdhVE1vUGFqX0FOa1Flb3dCMVhyZkE3SGNMd1liOXBvbnBXMEpBd3NWMlJiQVNrTDRnUmt6RlpIcV9sY2VTTDZ6OGZkQmd4RXl2M1dFQ2lGYWowWlNhbzV5MlBCOS1ZYmc?oc=5"
+      },
+      {
+        "title": "(株)東計電算【4746】：株主優待",
+        "source": "Yahoo!ファイナンス",
+        "domain": "finance.yahoo.co.jp",
+        "date": "2026-12-24",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LMUF3WGlhS1otT0gtelhlcHZIRU9ZQ3dKWlJKQ3RpWlZnUm1zLU16LXhIcnAteVJPakhydW9nMVJMdE1lR0lEeGlIZlVGTnNXWVJmbjBHTU9Uc2pVbTZz?oc=5"
       },
       {
         "title": "東計電算、社長に佐野真樹氏",
@@ -5704,20 +5718,6 @@
         "domain": "diamond.jp",
         "date": "2026-12-17",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JOEJVM3QtcVZBLU43c05wV0xNYzVIOUVpM25haGpzeGk3VVdBZ294YS12RFE3TzVGZzF2cnp1Ukdaa2psX05LbTJpNkJNUWZyNk92eE9oN0g?oc=5"
-      },
-      {
-        "title": "東計電算(4746)、13期連続｢増配｣を発表し、配当利回り7.4％に！ 年間配当は13年で25倍に増加、2026年12月期は前期比102.3円増の｢1株あたり145.6円｣（ダイヤモンド・ザイ）",
-        "source": "Yahoo!ニュース",
-        "domain": "news.yahoo.co.jp",
-        "date": "2026-12-16",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Ick1qdVNibHQxcWFmN3F3MV9oUms4Yl9mYlFidmRhRlBPeEozaHJfRUhyX2lMRkhrY1cyZlhJYmdZS1pDOWVyd1VSZ24wUDdsSXBJWlhVRWRZOFZoQWplTTY2TUlSUjJ2OEtCUXFyYkNOckRmVUpkNXk1TDVvUTQ?oc=5"
-      },
-      {
-        "title": "（再送）業績修正（取引時間中）－梅の花Ｇ、東計電算",
-        "source": "TradingView",
-        "domain": "es.tradingview.com",
-        "date": "2026-12-16",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QM2dCT19HWmxJRFpib3BQdUNfOGV1Wkk0VzNSLVN1NjBCRkxERnFFYmh1RUprUTBhSkYxNldYLXNfN0lhazFMTGc1bGFsUTgxOUE4RmxDdUtyaGlFMVJCeFpBQW9USERhZ3ZhVENOMA?oc=5"
       }
     ]
   },
@@ -6781,39 +6781,48 @@
   },
   "1518": {
     "code": "1518",
-    "rank": 13,
+    "rank": 8,
     "verdict": "watch",
     "entry_type": "wait",
-    "reason": "船舶ボイラー買収は材料だがRSI79.5・6連騰で過熱。",
-    "news_note": "2026-12-24 読売: ボルカノ買収発表、アンモニア燃料船用",
-    "entry_strategy": "2412〜2494円の押し目待ち。現値追い不可",
-    "entry_price": 2450,
+    "reason": "船舶ボイラー買収の材料と配当5.1%は魅力だがRSI74.7・20日+12%で短期過熱、追いかけ不可。",
+    "news_note": "2026-12-24 読売: 船舶用ボイラー「ボルカノ」買収発表。アンモニア燃料船用バーナーに強み。 / [Web合議] ④委員長: 材料は一級品だが、タイミングがpriced_in。深い…",
+    "entry_strategy": "2470〜2505円（5日線）まで押したら押し目IN、現値2557追いは見送り。",
+    "entry_price": 2500,
     "support": 2219,
     "resistance": 2594,
-    "tp_price": 2590,
-    "sl_price": 2350,
-    "trailing_plan": "買うなら5日線維持、2590で半利",
+    "tp_price": 2750,
+    "sl_price": 2400,
+    "trailing_plan": "2594突破で建値、2750で半利、2505割れ撤退。",
     "sector": "その他製品",
     "sector_color": "green",
-    "sector_above_sma25_pct": 64.6,
+    "sector_above_sma25_pct": 63.4,
     "sector_n": 82,
-    "date": "2026-12-25",
-    "updated_at": "2026-12-26T02:49:25",
+    "committee_verdict": "hold_watch",
+    "catalyst_quality": "strong",
+    "priced_in_risk": "priced_in",
+    "committee_notes": {
+      "bull": "①材料精査官: 12/22に自社株買い枠設定とM&Aを発表。株主還元姿勢は極めて強い。",
+      "timing": "②需給判定官: 25日乖離10%超、RSI74と明確な過熱圏。材料発表後の急騰で追っかけは危険。",
+      "bear": "③リスク審査官: 短期的な過熱による大陰線のリスク。利食い売りをこなす期間が必要。",
+      "chair": "④委員長: 材料は一級品だが、タイミングがpriced_in。深い押し目を確認するまで待機。"
+    },
+    "date": "2026-12-28",
+    "updated_at": "2026-12-28T20:22:51",
     "prompt_version": "2026-11-22-1",
     "news_headlines": [
+      {
+        "title": "三井松島ホールディングス(株)【1518】：今の株価の理由は？値動きの背景をAIが解説",
+        "source": "Yahoo!ファイナンス",
+        "domain": "finance.yahoo.co.jp",
+        "date": "2026-12-25",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ZdkZfaGVPQlVUemRDQ1R3ZW1iZmFtVXBmWlRKeGFQM1ZDMGU3YVlRZDgyV2ZqOU9FUXpuUnViTXBXSmtkelRMTWpZbHJLbWVuV2QzVWE3MDhGZWtrR29J?oc=5"
+      },
       {
         "title": "三井松島ホールディングス（1518）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト",
         "source": "LIMO | くらしとお金の経済メディア",
         "domain": "finance.limo.media",
         "date": "2026-12-25",
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5INno5TEV0N05CTTBMcmNJNEZLempReFFneHQ2ZUVoLU1tcVZhd25kc2VGbUwzM29aRE9JX0hFOUgyTHVQcWVrUnE2WTlfY1BHSzBVZmNiSnhfSnhwa1E?oc=5"
-      },
-      {
-        "title": "三井松島ＨＤが船舶用ボイラー製造・販売「ボルカノ」買収発表…アンモニア燃料船用バーナーなどに強み（読売新聞オンライン）",
-        "source": "Yahoo!ニュース",
-        "domain": "news.yahoo.co.jp",
-        "date": "2026-12-24",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoVFNNMk0tM3EzWHktSTNSQk9rekV2YUxqQjlSV0pYNFBmSHJMWkEza3VDcUZsVHc0WHktVi1lMlo4MU0tUWFVcHJnYy1RSzlIWFBPbVlFbWM0a2FYSWdXQVhHRFhhaUFoWXcxcGhwT1M5M1dXVHlodS15NDZhVXM?oc=5"
       },
       {
         "title": "三井松島ＨＤが船舶用ボイラー製造・販売「ボルカノ」買収発表…アンモニア燃料船用バーナーなどに強み",
@@ -6840,41 +6849,62 @@
   },
   "7552": {
     "code": "7552",
-    "rank": 1,
-    "verdict": "recommend",
-    "entry_type": "breakout_chase",
-    "reason": "低過熱で5日線近辺、流動性十分。浅い押し目を優先。",
-    "news_note": "2026-12-25 PR TIMES: バイオハザード4K UHD発売決定 / [Web合議] ④委員長: 圧倒的な進捗率と低過熱度が魅力。スイング視点で上値追いを推奨する。",
-    "entry_strategy": "6820〜6860円の浅い押し目、6860円超えは追加",
-    "entry_price": 6840,
+    "rank": 7,
+    "verdict": "watch",
+    "entry_type": "wait",
+    "reason": "GC4日直後は過去検証で平均以下、5日-5.35%と調整中。20日支持6120の押し目確認が必要。",
+    "news_note": "2026-12-28 AUTOMATON: 『Tokyo Stories』2027年発売。12-27 AppBank: ハピネットセール1/8まで。業績材料は要確認。 / [Web合議] …",
+    "entry_strategy": "6120〜6200円で下ヒゲ止まり確認後にIN、現値追いかけは不可。",
+    "entry_price": 6120,
     "support": 6120,
     "resistance": 7200,
-    "tp_price": 7200,
-    "sl_price": 6650,
-    "trailing_plan": "7200接近で半利確、残りは5日線割れで撤退",
+    "tp_price": 6820,
+    "sl_price": 5900,
+    "trailing_plan": "6730（5日線）回復で追加、7200手前で半利、5900割れ撤退。",
     "sector": "卸売業",
     "sector_color": "green",
-    "sector_above_sma25_pct": 81.0,
+    "sector_above_sma25_pct": 81.4,
     "sector_n": 258,
-    "committee_verdict": "approve_strong",
-    "catalyst_quality": "strong",
-    "priced_in_risk": "fair",
+    "committee_verdict": "approve",
+    "catalyst_quality": "moderate",
+    "priced_in_risk": "early",
     "committee_notes": {
-      "bull": "①材料精査官: 上期経常53%増益、進捗率85%超。玩具・アミューズ好調で通期上振れ期待大。",
-      "timing": "②需給判定官: 25日乖離1.2%と過熱感なし。好決算後の調整を経て、再評価の押し目買い好機。",
-      "bear": "③リスク審査官: 下期偏重の反動懸念あるが、進捗率の高さが補完。重大な悪材料は未確認。",
-      "chair": "④委員長: 圧倒的な進捗率と低過熱度が魅力。スイング視点で上値追いを推奨する。"
+      "bull": "①材料精査官: 12月にドリームズを子会社化。たまごっちやポケカ等のクリスマス商戦期待が残る。",
+      "timing": "②需給判定官: 25日乖離-5%超、5日騰落-5%と売られすぎ水準。自律反発狙いの好機。",
+      "bear": "③リスク審査官: 直近の急落理由は不明確だが、需給悪化が継続するリスク。決算は2月で遠い。",
+      "chair": "④委員長: 業績懸念より需給の投げ売りが先行。リバウンド狙いのスイングとして優位性あり。"
     },
-    "date": "2026-12-25",
-    "updated_at": "2026-12-26T02:49:25",
+    "date": "2026-12-28",
+    "updated_at": "2026-12-28T20:22:51",
     "prompt_version": "2026-11-22-1",
     "news_headlines": [
       {
-        "title": "「消えゆく東京」舞台の3DピクセルアートADV『Tokyo Stories』2027年中に発売予定と発表！ウィッシュリストも10万件突破",
-        "source": "Infoseek",
-        "domain": "news.infoseek.co.jp",
-        "date": "2026-12-25",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE11TjdMS3BRMnJaODdVZjZBSHdXWXM3RzlnN21ya0JsTFBrWllWcloxbzlOS3pMWHdJOFF2cTlWT05oR0lVQ0RHU0lYUkpFRkRyMlVBVGRTWThjdUROU0pkWmRETQ?oc=5"
+        "title": "注目の“誰もいなくなった東京”探索ゲーム『Tokyo Stories』ついに2027年発売へ。無期限延期から「再始動」経て、いよいよ出る",
+        "source": "AUTOMATON",
+        "domain": "automaton-media.com",
+        "date": "2026-12-28",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PVGNzRnl0UjZGZHc5RDhjOXRNdFJVakp0RVRhT2xhVUdHcGpERC1BeEFhbUZsZzNhZXZyWVVnZEg3VDRlLXRGSVlqUVVFTWhGcU9faXpCLWJqSm9GWDlHeDlUaFVTVXdXUURkRg?oc=5"
+      },
+      {
+        "title": "『ブリガンダイン アビス』が20％OFFの7,216円など全12作品が最大70％OFF。ハピネットのセールは最長2027年1月8日まで",
+        "source": "AppBank",
+        "domain": "appbank.net",
+        "date": "2026-12-27",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPMkRTOEtKY1U4ZGNReUZuNHpKYWFLXzBqUlg2TFFrOUlkU09LcEpFM0xvblZ6OW50SmNZSUlsbjJrOWgwbGZqU0VlcWM0Ty1iUjNKSDRiN1JTS1Jjd2F2Ng?oc=5"
+      },
+      {
+        "title": "終わりにしよう家族＜ぼくら＞のために 「夜桜さんちの大作戦」第2期 第2クール Blu-rayが2027年3月26日(金)より発売決定！",
+        "source": "PR TIMES",
+        "domain": "prtimes.com",
+        "date": "2026-12-27",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nUVRuUVQ3eUxyZEhuWWU2OXM3MzBGVUdldm8weW8tbzNfajFJX3Z1R3lxZGZLbWNocE51QzVLeGtBeE93Z3ZralpDN0VlNUpwazY2MFlkTkNzVDBYTjhmVXZuLTlxbm1McFNr?oc=5"
+      },
+      {
+        "title": "カプセルトイ専門店『gashacoco（ガシャココ）』のフランチャイズ店舗36号店『gashacoco ウェルプレイドハピーズ西大寺モール』7月31日（金）オープン！",
+        "source": "山陽新聞",
+        "domain": "sanyonews.jp",
+        "date": "2026-12-26",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRDhXV1JuZ1cycGlueHRINkZvaURDS1Itd0doSzkzay1MelFXZXNJNDdFQmJHeXJYMjdnQnlTRmx1Uzl5TWp6VEhyOGpmeHZueDFJVXhVZkFOM3hNWm5MelVOaGFib0dwNEU1V1RqREFBOTdGVTdCZUJzR0pYS05rTlV0aEdGUEZRNGJONDhB?oc=5"
       },
       {
         "title": "映画『バイオハザード』４K ＵＨＤ + ブルーレイ セット、ブルーレイ + DVD セット 3/17(水)発売決定！同日ブルーレイ＆DVDレンタル開始！",
@@ -6882,27 +6912,6 @@
         "domain": "prtimes.com",
         "date": "2026-12-25",
         "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SaXZGLXJoSXJhWHBaaHVLQ0h1WVl1alZzREFUZHhleTZQUGh3ZGQ1ZWF4ZWplTkhOQmVFRDVuOU9UUGFWdjVQaU1MbmZYTngycFpjQVVldC1zRzJYd0N3empCSEsxSFVVZ2JN?oc=5"
-      },
-      {
-        "title": "世界的人気ゲームシリーズ『ストリートファイター』が待望の実写映画化！『ストリートファイター／ザ・ムービー』4K UHD&ブルーレイ＆DVD 2027年4月14日(水)発売決定！",
-        "source": "PR TIMES",
-        "domain": "prtimes.com",
-        "date": "2026-12-25",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YcWhTams3bnBPMUc2VVVJaVM4dUdvQzVMOThHWW95RVJqZGdwUnl3aVN1SHFqOF9MVWxEMkozVnZid2xVb0k1Y3hiR3ZKcU9vWEZEbjlDMTJLR0lBNV9oRlM1ZXFxWlVUX0xN?oc=5"
-      },
-      {
-        "title": "玩具卸のハピネット、7年で株価15倍に 「推し活」人気で株も推される",
-        "source": "日本経済新聞",
-        "domain": "nikkei.com",
-        "date": "2026-12-25",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5lMHJBUWxNZkRWTDR0bE9qVDBTdXZTeEJUenhIMFM0LXdRTEpDdE92VGJvdEtudTJIT2I5VUZfZERiMmJ4dkxBVmtJZkF3UENuYjdsTjVNek5SRVRSVTIxd3lYdE5ZQW83Q2h0ZGhOVDVYd0NYNmFxSGdRdVB3dw?oc=5"
-      },
-      {
-        "title": "ハピネット「R/C 陸上自衛隊 10式戦車」レビューBB弾発射の射撃アクション可能！ 泥の中も力強く走り、水洗いOK",
-        "source": "千葉テレビ放送株式会社",
-        "domain": "chiba-tv.com",
-        "date": "2026-12-24",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pYnY5ZUUwalpxZmdaaTRIdmMzaWlzX25XZkxXVk9paWh0SlZ6SDdtTWxzZnFVb2N6Wm5HU0dCTTBTejRLcU5RaXFhWFFIQjdOUmhmZmMtbjZWWXhYRkJB?oc=5"
       }
     ]
   },
@@ -8093,69 +8102,69 @@
   },
   "6532": {
     "code": "6532",
-    "rank": 7,
-    "verdict": "watch",
-    "entry_type": "wait",
-    "reason": "好業績だが25日線+6.5%、RSI63.7で高値圏。押し目待ち。",
-    "news_note": "2026-12-24 재경일보: 反発し15355円で引け / [Web合議] ④委員長: 業績は良いが、短期的な上げすぎと決算接近を考慮し、押し目を待ちたい。",
-    "entry_strategy": "14900〜15100円まで待つ。現値追いは避ける",
-    "entry_price": 15000,
+    "rank": 1,
+    "verdict": "recommend",
+    "entry_type": "breakout_chase",
+    "reason": "ROE38.6%・営利32.5%の高収益、流動性234億。25日乖離4.85%で過熱low、5日調整の浅い押し目が買い場。",
+    "news_note": "2026-12-27 日刊スポーツ: 東京6大学進路で大手総合コンサル「ベイカレント」に人気集中。業績直結材料は要確認。 / [Web合議] ④委員長: MSCI採用期待と好業績が下支え。…",
+    "entry_strategy": "15300〜15370円の浅い押し目で分割IN、5日線15365回復確認を優先。深い指値は取り逃し注意。",
+    "entry_price": 15300,
     "support": 13425,
     "resistance": 15795,
-    "tp_price": 15750,
-    "sl_price": 14500,
-    "trailing_plan": "買い時は5日線復帰後、15750で半利",
+    "tp_price": 16200,
+    "sl_price": 14850,
+    "trailing_plan": "15795突破で建値SLへ引上げ、5日線割れ終値で半利、残りは10日線トレール。",
     "sector": "サービス業",
     "sector_color": "green",
-    "sector_above_sma25_pct": 72.3,
+    "sector_above_sma25_pct": 77.7,
     "sector_n": 318,
-    "committee_verdict": "hold_watch",
-    "catalyst_quality": "moderate",
-    "priced_in_risk": "priced_in",
+    "committee_verdict": "approve_strong",
+    "catalyst_quality": "strong",
+    "priced_in_risk": "early",
     "committee_notes": {
-      "bull": "①材料精査官: DX・サイバーセキュリティ需要で2桁増益継続。コンサル需要は旺盛。",
-      "timing": "②需給判定官: 25日乖離6.5%、5日騰落6.6%と急騰。RSI63で短期過熱。",
-      "bear": "③リスク審査官: 1/14決算まで3週間。三菱UFJの保有比率低下など需給悪化懸念。",
-      "chair": "④委員長: 業績は良いが、短期的な上げすぎと決算接近を考慮し、押し目を待ちたい。"
+      "bull": "①材料精査官: MSCI新規採用候補に浮上。1Q純利益19%増と好調で、機関投資家の実需買いが期待。",
+      "timing": "②需給判定官: 過熱度lowかつ5日騰落マイナスで押し目形成中。MSCI基準日前で先回り妙味あり。",
+      "bear": "③リスク審査官: 1/14決算まで2週間以上あり、現時点で拒否権発動の致命的悪材料は確認されず。",
+      "chair": "④委員長: MSCI採用期待と好業績が下支え。需給イベントを控えた初動・押し目として高く評価。"
     },
-    "date": "2026-12-25",
-    "updated_at": "2026-12-26T02:49:25",
+    "date": "2026-12-28",
+    "updated_at": "2026-12-28T20:22:51",
     "prompt_version": "2026-11-22-1",
     "news_headlines": [
+      {
+        "title": "2027年ナショナルチーム発表 「ベイカレント」出場の長崎煌心が初選出",
+        "source": "au Webポータル",
+        "domain": "article.auone.jp",
+        "date": "2026-12-28",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fUUhUSVN3Snk2X0ZFQXh0QkNmYnlZZGhJWEpuelVvckRoUHhQSHc0VklfTXgtb1dsNVlUeEZlZDZFLUMxYlpwZ1hNWmxnbTB5c1FxY2VNVTkzenlJZXF4THZfYnNWVVlmbXN1WXlR?oc=5"
+      },
+      {
+        "title": "東京６大学進路 大手総合コンサルティング会社「ベイカレント」に人気集中 (日刊スポーツ)",
+        "source": "Yahoo!ニュース",
+        "domain": "news.yahoo.co.jp",
+        "date": "2026-12-27",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYmFJZm9RTGlnbUQ1QTZPTld6cS1fYW1BRlJXaVRfR3lIMjdWRTVsTG9FZ2F6Y2VVQXZJUkVBbDFLZVNJM1lJNmw5enpXM3ZXRGliWnJTQWtSUTZaaDZidlBjal9RaExJUnY3Qk9JbzBkRTRfbEkyc0tBWDJqM0lZUVoxTzFzMm9qLU4zUGJB?oc=5"
+      },
+      {
+        "title": "東京６大学進路 大手総合コンサルティング会社「ベイカレント」に人気集中",
+        "source": "日刊スポーツ",
+        "domain": "nikkansports.com",
+        "date": "2026-12-27",
+        "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOVEY5bG9faGJHYTdwdGptV2dDNHlIeVUtLW9wWVJENnZScnBRbW5qa3VkTXc0OGlDUXFRMy1CbHVDMWltdFpmbUxKZXA1X1dIeTc0TGdrRlJoR1d1T0IzTHhya0U3a2pzbEtlcFdfYmhaY2lZcHo3cTlPUzRyU0ZsY1ZRZmdQNmVDT1VvQ25Sb2NvUEZsT19LbnJVaWRuU25YNWVBb05CZU00LTlzcW0tUW9KTUg4OVFVNGN5blFGN0swSVVNZkhDVUxjM0hoRXp6WFZhUmNPVTUtaXpJTHNSSElYc0xoVWRUTzFjdmNtb05vM2loMlZfLXZoa09VWHFnRkNkaTdrcTE2QjZwMHZ3Z29qaXFuQXhYckhZREt5NWRjU2ph?oc=5"
+      },
+      {
+        "title": "双日やベイカレントが上昇(主要銘柄の後場寄り付き)",
+        "source": "QUICK Money World",
+        "domain": "moneyworld.jp",
+        "date": "2026-12-25",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83MzRrLXQwZGNZT2hMbGJUTnlXSXhPNndEdnREb3RjT3JjQ2pCMWVfWUQ1QlBUOEFoaVVGWTBIQ00xUnI1Mk9pNkVrX3lZWk5GSFVJZUN3?oc=5"
+      },
       {
         "title": "ベイカレントが反発、前日比1.99%高の1万5355円で引ける",
         "source": "재경일보",
         "domain": "news.jkn.co.kr",
         "date": "2026-12-24",
         "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rNG5NcU54X0JXZTFodEk3dlllTnRhRFRQRExhd0lBWjlDMDNQZG1Mbkp4dzBrWXJaTTllQWMzekY3akZKYVMxMTBFY2Qyb1h4WXBrcG5heThCVEJvNDgxb2F6aw?oc=5"
-      },
-      {
-        "title": "ベイカレントが反落、前日比2.43%安の1万5055円で取引を終える",
-        "source": "재경일보",
-        "domain": "news.jkn.co.kr",
-        "date": "2026-12-23",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9iZmJQQm5VVjkzYXhTX1J2bkxJbkVDMWlnRnFjb0FfMWRGZldXQnlDZWx3SkRVNk5hdHNTdGxGVEFtWUltSXlWWXN6aDl4Z3pEbzFGOF95VnMzckRfaHRWVGE3Zw?oc=5"
-      },
-      {
-        "title": "「新たな防衛戦略とベイカレントの挑戦」と題して、株式会社ベイカレント 執行役員 松本",
-        "source": "ニコニコニュース",
-        "domain": "news.nicovideo.jp",
-        "date": "2026-12-22",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5feVpGSy0tUDlyWGo4SlBPMGxzaW01NXNFZ2lyTGpYcncxNE5TdU5DRzIwMnZUZm9oS1pxb2NIU09vejdBZUduSlZ5WkhCUERTM242bQ?oc=5"
-      },
-      {
-        "title": "来年も日本開催は同規模で継続 米ツアー27年フォールシリーズ日程が発表",
-        "source": "ALBA Net",
-        "domain": "alba.co.jp",
-        "date": "2026-12-22",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xUE9sZ0s3ZVpmYzdIelBLLW5tLVhMRHl4c3ZuSGVHM3h6UFB5VU91TDVzaXRvREJITXV6el9uUmFScjNybnVRX1E3am9iRXJrcDZoekEzc1ZGTkhuSW9JNzJXMnJseXBFMl9HVUk4b29CVXIxUXc?oc=5"
-      },
-      {
-        "title": "後場の日経平均は17円安でスタート、スクリーンHDやベイカレントなどが下落／後場の寄り付き概況(フィスコ)",
-        "source": "Yahoo!ファイナンス",
-        "domain": "finance.yahoo.co.jp",
-        "date": "2026-12-22",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMkM4MmZpNmYxV3JINjJqdktHSkZQRV9rQk9RWklub2VROUlJeTh6NGxqbWZJVDFSU0VOd0R1S1d2Mkx5bGJKRlZtUFg1cEdlZ2V6VTlFTDE4YkwzRVdFbHlsZ0M1amY4cmdoVXZZdGlKcHA2NV8zdGZIaE5GYVFFdmlUTzBvQWM?oc=5"
       }
     ]
   },
@@ -8642,69 +8651,69 @@
   },
   "6869": {
     "code": "6869",
-    "rank": 6,
-    "verdict": "watch",
-    "entry_type": "wait",
-    "reason": "カップ形成・過熱lowだが材料弱い。押し目待ちが無難",
-    "news_note": "2026-12-23 シスメックス:血液検査MIRAI Lab特設サイト開設 / [Web合議] ④委員長: 中国懸念は織り込み済み。米欧の成長とAI材料を背景に、リバウンド狙いの好機。",
-    "entry_strategy": "watch。5日線2224近辺まで押したら検討",
-    "entry_price": 2166,
+    "rank": 4,
+    "verdict": "recommend",
+    "entry_type": "breakout_chase",
+    "reason": "25日乖離1.9%・RSI60.7で過熱low、下ヒゲ厚く押し目堅調。配当2.2%、100株22万円で買いやすい。",
+    "news_note": "2026-12-25 薬事日報: 特設サイト「Sysmex MIRAI Lab.」を開設。血液検査領域の広報。業績材料は要確認。 / [Web合議] ④委員長: 上方修正後の押し目完了から…",
+    "entry_strategy": "2230〜2245円の浅い押し目でIN、5日線2239維持を条件に。",
+    "entry_price": 2235,
     "support": 2083,
     "resistance": 2274,
-    "tp_price": 2274,
-    "sl_price": 2050,
-    "trailing_plan": "2224超回復で押し目買い検討",
+    "tp_price": 2340,
+    "sl_price": 2175,
+    "trailing_plan": "2274突破でSL引上げ、2320で半利、5日線割れ終値で全撤退。",
     "sector": "電気機器",
     "sector_color": "green",
-    "sector_above_sma25_pct": 83.2,
+    "sector_above_sma25_pct": 85.6,
     "sector_n": 202,
     "committee_verdict": "approve",
     "catalyst_quality": "moderate",
-    "priced_in_risk": "early",
+    "priced_in_risk": "fair",
     "committee_notes": {
-      "bull": "①材料精査官: 米国での更新需要強く、AI合弁会社設立など新領域も着手。業績回復鮮明。",
-      "timing": "②需給判定官: 2Q好決算後の出尽くし売りが一巡。25日乖離1.9%と底堅く、反転の初動。",
-      "bear": "③リスク審査官: 中国市場の減収継続が重荷。地政学リスクや現地競合との価格競争に注意。",
-      "chair": "④委員長: 中国懸念は織り込み済み。米欧の成長とAI材料を背景に、リバウンド狙いの好機。"
+      "bull": "①材料精査官: 11月に通期予想を上方修正。カザフスタン法人設立など海外展開の強化が続く。",
+      "timing": "②需給判定官: 5日騰落プラスだが過熱感なし。25日乖離1.9%と安定した上昇トレンドを維持。",
+      "bear": "③リスク審査官: 2Q経常は微減益着地。上方修正済みだが、成長鈍化懸念が重石になる可能性あり。",
+      "chair": "④委員長: 上方修正後の押し目完了から再浮上。決算まで余裕があり、トレンドフォローに適する。"
     },
-    "date": "2026-12-24",
-    "updated_at": "2026-12-25T02:47:16",
+    "date": "2026-12-28",
+    "updated_at": "2026-12-28T20:22:51",
     "prompt_version": "2026-11-22-1",
     "news_headlines": [
+      {
+        "title": "シスメックス(株)【SSMXY】：株価・株式情報",
+        "source": "Yahoo!ファイナンス",
+        "domain": "finance.yahoo.co.jp",
+        "date": "2026-12-28",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1yMklDdEdva1JDbDYxenhTQmduSk9wUFlwcWh6YmtBN2xNdVNkYWpXaWd1MkV0b28tMnMzUGttWHZSTXBQVGQweFBJOW5KUzRP?oc=5"
+      },
+      {
+        "title": "シスメックス(株)【6869】：今の株価の理由は？値動きの背景をAIが解説",
+        "source": "Yahoo!ファイナンス",
+        "domain": "finance.yahoo.co.jp",
+        "date": "2026-12-25",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE81V2RwYmd0TF9FVTVZamZxSkh6V0tMNW15QUZ1V2R6aXZvTUNydnhDS2E4S01fRG5odHJVTVBfSkNxWHZnQTlSaU5VeEJLdDBBZUdsSEhETzdBME40OXJZ?oc=5"
+      },
       {
         "title": "【シスメックス】特設サイト「Sysmex MIRAI Lab.」を開設‐血液検査で医療の未来はどう変わる？",
         "source": "薬事日報",
         "domain": "yakuji.co.jp",
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1yRWJxR3VwOVpzd3lkZ0VSNkF4aWdFeWMxQmQxMkF4eU9hRHpoMEZwXzFqUk1GbU5ZYXY3bUw3NTJiX1l5THF6d09jbkhLaTF6ZHR3?oc=5"
       },
       {
-        "title": "特設サイト「Sysmex MIRAI Lab.」を開設 ～血液検査で医療の未来はどう変わる？～",
-        "source": "シスメックス - Sysmex",
-        "domain": "sysmex.co.jp",
+        "title": "シスメックス（6869）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト",
+        "source": "LIMO | くらしとお金の経済メディア",
+        "domain": "finance.limo.media",
+        "date": "2026-12-24",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBaamJmelQzS3FHaTNXeTI4VFlxNll2WDlrbVhUaEZUVVo2aTdOeGY5QkNxQy1zOElGVmFralZNSFVfZlY2b0l5eVV4Nll2Q2JCVXB1VHJPdUR2ZnBLeUE?oc=5"
+      },
+      {
+        "title": "シスメックス (6869) の株価・株式",
+        "source": "QUICK Money World",
+        "domain": "moneyworld.jp",
         "date": "2026-12-23",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JQ0o1ZzZ1enI0aGFqTHFyRFAzaUhoSmcwSmhWanJBTDQyVGF5bjRIaUwtV0djR1NxdXR3b1NNb3dabk5WNTVQS1BweG5wT2ZqS1d1Y3J3RWRtVy0xN21saTdYMEFodGFs?oc=5"
-      },
-      {
-        "title": "坂本花織が行く！シスメックス血液検査リポーターに就任｜Sysmex",
-        "source": "Howl.link",
-        "domain": "t.co",
-        "date": "2026-12-23",
-        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE81UFNfMjduQ3h0djNwSzNsem14TXdEWEpLbnh6dldSQW9xSGxOT1VYbmRSTG5ObHo4bFNZ?oc=5"
-      },
-      {
-        "title": "【12月25日】氷上で体感、白い煙の天使の輪が彩るクリスマス シスメックス神戸アイスキャンパス",
-        "source": "神戸新聞",
-        "domain": "kobe-np.co.jp",
-        "date": "2026-12-22",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNelhTVHV1YndjQmVWZEQ0cUFoMFRteGJhSW9fRjcwOVZIOXZuRjBrb1prV01yLXh6ZlpKRVBNYmF5Qjd2SEtBSmhyNUdsS1FaMG9VbmRtMWJPdHhqVHhzNVZJbU1TdTJuMGNUcmZnR0Y3S29JS1UzWkh4SHhQdUtzaFFnNW42RkFWTkZrYjJiYnF0ZElrcjJ3b0pmaDdzSGg3SGhVYWhFNm1YZnVrUUE5UQ?oc=5"
-      },
-      {
-        "title": "冬のリンク彩る天使の羽根 松蔭中・高生の空間芸術展示 25日シスメックス神戸アイスキャンパス",
-        "source": "神戸新聞",
-        "domain": "kobe-np.co.jp",
-        "date": "2026-12-22",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IMTlQMzJ1eGdGWTZ4c1JmOFYxdnlDbFdMbXZSZUtjOGphTGE0MjFManlSTUN4SWlXNXg3MWNhM3ZsVXBwcWxLQ0cwZUJsTTdMVzFBdHJoS3NfSU4tQjN4Uk9xNDY1RlE4TXc?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1nZGw5TDJlWWlOZ2oxYWtMc2VMWVFicXotUmxNS3BMWFI5Z0wzQjU2eDQtaVBBa21UZUo0aUlOSzFxemFpS3lmeFNHSEc3cE5DUy1NaG1Tbw?oc=5"
       }
     ]
   },
@@ -8829,35 +8838,42 @@
   },
   "4684": {
     "code": "4684",
-    "rank": 4,
+    "rank": 2,
     "verdict": "recommend",
     "entry_type": "breakout_chase",
-    "reason": "高利益率・低過熱、25日線上の押し目。流動性良好。",
-    "news_note": "2026-12-16 Yahoo: 保有銘柄一覧。直近決算材料は要確認 / [Web合議] ④委員長: 自社株買いの下支えと堅実な業績を評価。着実な上昇を狙える銘柄。",
-    "entry_strategy": "6700〜6760円の押し目、6820円超えで追加",
-    "entry_price": 6750,
-    "support": 6295,
+    "reason": "営利67.7%の高収益体質、25日乖離2.7%・RSI59.8で過熱なく、上ヒゲ極小の強い値動き。流動性61億。",
+    "news_note": "2026-12-28 재경일보: オービックが反落し6833円で取引終了。業績系の新規材料は要確認。 / [Web合議] ④委員長: 派手さはないが需給・ファンダ共に安定。スイング期間内に…",
+    "entry_strategy": "6830円前後（5日線6832）で指値IN、6820割れ引けなら見送り。6985上放れは追加可。",
+    "entry_price": 6830,
+    "support": 6326,
     "resistance": 6985,
-    "tp_price": 6980,
-    "sl_price": 6550,
-    "trailing_plan": "6980接近で半利確、5日線割れで残り撤退",
+    "tp_price": 7150,
+    "sl_price": 6650,
+    "trailing_plan": "6985突破でSLを建値へ、7050で半利、5日線割れで全撤退。",
     "sector": "情報・通信業",
     "sector_color": "green",
-    "sector_above_sma25_pct": 77.4,
+    "sector_above_sma25_pct": 80.5,
     "sector_n": 328,
     "committee_verdict": "approve",
     "catalyst_quality": "moderate",
     "priced_in_risk": "fair",
     "committee_notes": {
-      "bull": "①材料精査官: 継続的な自社株買い実施中。DX需要背景にストック型収益が極めて堅実。",
-      "timing": "②需給判定官: 25日乖離2.4%と落ち着いた推移。過熱度lowでエントリーしやすい。",
-      "bear": "③リスク審査官: 1月下旬決算。沈黙期間入りが近く、短期的な流動性低下に注意。",
-      "chair": "④委員長: 自社株買いの下支えと堅実な業績を評価。着実な上昇を狙える銘柄。"
+      "bull": "①材料精査官: 安定したストック型ビジネス。1月下旬の3Q決算に向けた堅実な業績進捗が期待される。",
+      "timing": "②需給判定官: 25日乖離2.7%と適温。過熱感なく、決算前の仕込み時期として妥当な水準。",
+      "bear": "③リスク審査官: 1月下旬決算で沈黙期間入り。サプライズ不足による横ばいリスクはあるが致命傷なし。",
+      "chair": "④委員長: 派手さはないが需給・ファンダ共に安定。スイング期間内に決算を跨がない前提で承認。"
     },
-    "date": "2026-12-25",
-    "updated_at": "2026-12-26T02:49:25",
+    "date": "2026-12-28",
+    "updated_at": "2026-12-28T20:22:51",
     "prompt_version": "2026-11-22-1",
     "news_headlines": [
+      {
+        "title": "オービックが反落、前日比1.20%安の6833円で取引を終了",
+        "source": "재경일보",
+        "domain": "news.jkn.co.kr",
+        "date": "2026-12-28",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5MnAtTHdCbHVfSFFzNWRjRWVldXNhZ3U4Wkl5RVdxcXRoWFp1aGpZeVZza0hPOGRmZEFyUkQxX05KN3RlU19qYmdyVk02aWl3MmlQZDlvajF4VXdrSTE2WV9mUQ?oc=5"
+      },
       {
         "title": "オービックビジネスコンサルタント",
         "source": "LIMO | くらしとお金の経済メディア",
@@ -8866,11 +8882,11 @@
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIVW1jU0lfSlpVbnVPa3ZJQzgzU01uNzEzU2NaTDNKck02Z01vV3pFdWNjRUMzQzBGTFhOdGgxNnBGc0ctQmpKUlQ5dnIzemNpeVEtNGtjdkpja3JUdWc?oc=5"
       },
       {
-        "title": "オービックの保有銘柄一覧",
+        "title": "オービックビジネスコンサルタントの保有銘柄一覧",
         "source": "Yahoo!ファイナンス",
         "domain": "finance.yahoo.co.jp",
-        "date": "2026-12-16",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGUzhMLWMyeWdnTjJYRkU0SnJKWldOOTBhVVJlLUNrelZGeTJwOGRKMEMtWDFabC1VeFJKeTRWZ1RzNUdQVHBZUm96OC0yS1Y2UjliOGJKUjFTVGs?oc=5"
+        "date": "2026-12-25",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MSXdGa0E3T3pwc1k0WUY4ZlQ1cFR6eVI1R19tZUxLd2hWTjIzdnB0c2pDRldMUkdiMllRZkJKQ2gxR2w2ZXhyQlA3ZmtPdjl2eFZ6aXl3VUpJMlE?oc=5"
       },
       {
         "title": "オービックビジネスコンサルタント（OBC）、奉行AIフォーラムなど4イベントの個人情報漏洩を確認 対象は最大10,515件、eventosへのサイバー攻撃|セキュリティニュースのセキュリティ対策Lab",
@@ -9004,66 +9020,66 @@
     "rank": 6,
     "verdict": "watch",
     "entry_type": "wait",
-    "reason": "材料は強いが営利赤字・ROE負。押し目確認まで様子見。",
-    "news_note": "2026-12-24 日経: vamorolone希少疾病指定、アルツハイマーで約20億円 / [Web合議] ④委員長: 直近の好材料と株価の出遅れ感が魅力。リバウンド狙いのスイングに合…",
-    "entry_strategy": "2000円割れの押し目待ち。成行追いかけは避ける",
-    "entry_price": 2000,
+    "reason": "スコア最高で25日乖離3.1%・RSI58.6と過熱low。ただし赤字・無配で材料不明、バイオ特有の振れ大。",
+    "news_note": "2026-12-25 日経: 株価・株主優待、決算情報。事業上の新規材料は見当たらず要確認。 / [Web合議] ④委員長: 材料の質は高いがバイオ枠。ポートフォリオの一部として、決算前の…",
+    "entry_strategy": "5日線2083近辺まで押したら小口検討、現値追いかけは見送り。",
+    "entry_price": 2083,
     "support": 1918,
     "resistance": 2291,
-    "tp_price": 2200,
-    "sl_price": 1880,
-    "trailing_plan": "買わない想定。買う場合は5日線回復後に小口",
+    "tp_price": 2290,
+    "sl_price": 1980,
+    "trailing_plan": "2083割れ引けで見送り、IN時は2290手前で半利、5日線割れ撤退。",
     "sector": "医薬品",
     "sector_color": "green",
-    "sector_above_sma25_pct": 60.5,
+    "sector_above_sma25_pct": 63.2,
     "sector_n": 38,
     "committee_verdict": "approve",
     "catalyst_quality": "moderate",
-    "priced_in_risk": "early",
+    "priced_in_risk": "fair",
     "committee_notes": {
-      "bull": "①材料精査官: 12/24に20億円のマイルストン受領発表。4Q業績への寄与が期待される。",
-      "timing": "②需給判定官: 5日騰落マイナスで押し目形成中。25日乖離0.7%と割安感あり。",
-      "bear": "③リスク審査官: バイオ特有の不確実性。マイルストンは織り込みが進む可能性あり。",
-      "chair": "④委員長: 直近の好材料と株価の出遅れ感が魅力。リバウンド狙いのスイングに合致。"
+      "bull": "①材料精査官: 希少疾患薬の指定や治験開始など材料豊富。2027年のP3結果判明に向け期待先行。",
+      "timing": "②需給判定官: バイオ株としてはボラティリティが落ち着いており、25日線近辺での拾い場。",
+      "bear": "③リスク審査官: 創薬特有の不確実性。短期的な収益貢献は限定的で、期待剥落時の下げは速い。",
+      "chair": "④委員長: 材料の質は高いがバイオ枠。ポートフォリオの一部として、決算前の期待上げを狙う。"
     },
-    "date": "2026-12-25",
-    "updated_at": "2026-12-26T02:49:25",
+    "date": "2026-12-28",
+    "updated_at": "2026-12-28T20:22:51",
     "prompt_version": "2026-11-22-1",
     "news_headlines": [
+      {
+        "title": "ネクセラファーマ[4565]の株価・株主優待など。",
+        "source": "日本経済新聞",
+        "domain": "nikkei.com",
+        "date": "2026-12-25",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYQkpkdHJEODhTRWoyUDNENU9ha3pGbUY1Q0QxcFNueDFZMG1naGVoamxWb1dVeG40TV9LY0QyeVExWFFZRUNJbG9TbEticEIwRlV2NHVuOERhNXhtY3A0aGpMNA?oc=5"
+      },
+      {
+        "title": "ネクセラファーマ(株)【4565】：決算情報",
+        "source": "Yahoo!ファイナンス",
+        "domain": "finance.yahoo.co.jp",
+        "date": "2026-12-25",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wdmlTbkp0bkNscmdJMTZ3V3V0WGNFVExVNEJKZ0k4a1BJZDJLVHhjSmFXOHprRnE4bWZ4bTA5a29peGtROVNBaHBtOXZCWlNneHFwVm5ZSC1pN0NBa096UQ?oc=5"
+      },
+      {
+        "title": "ネクセラファーマ(株)【4565】：適時開示情報",
+        "source": "Yahoo!ファイナンス",
+        "domain": "finance.yahoo.co.jp",
+        "date": "2026-12-25",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1RHdwelNIcWVwbmo1MjNGSXlweW9CUmNvZWhfaTFVQ01Hd0tZdnFzcDRZVUxVYXhjU2lKak1qeTdJYU50YkFWTUJpbTFBaUZDTEN5c0F1Y0Q0NGlNOWhxeg?oc=5"
+      },
+      {
+        "title": "ネクセラファーマ(株)【4565】：今の株価の理由は？値動きの背景をAIが解説",
+        "source": "Yahoo!ファイナンス",
+        "domain": "finance.yahoo.co.jp",
+        "date": "2026-12-25",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2RVlTdVJyTDV4djFqNzFkYjhGTkpEaXE2ZUVkWDhJZ2E5a0YwSkRHNVlwNVV1aHVCLWw2Wi1wS1RfUjlDcTdJbC1BbTdsNlA3QTdwNFh2TmhTYk5JVUNN?oc=5"
+      },
       {
         "title": "ネクセラファーマ[4565]：デュシェンヌ型筋ジストロフィー治療薬vamoroloneの厚生労働省による希少疾病用医薬品指定のお知らせ 2026年12月24日(適時開示) ：日経会社情報DIGITAL",
         "source": "日本経済新聞",
         "domain": "nikkei.com",
         "date": "2026-12-24",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOMnkzQWpza0NMTjNmUjY2V3B0ejVLcW5HODEzTml5THFUQ21LU0RVUlF6NVo3S0IwLXBEcnh2WlpCalRtMHNncmEtVmp4dzhXaXdjMTRxVkhJa2lnZXdMMmhIbWhidC1RTGc?oc=5"
-      },
-      {
-        "title": "ネクセラファーマ、アルツハイマー病治療薬の第２相試験開始で約２０億円受領へ",
-        "source": "Howl.link",
-        "domain": "t.co",
-        "date": "2026-12-24",
-        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1SUnFhVlgxRUZnV1A0TGNULUxwdmdJcHA1NUZUbWZtLThuM0s1QlgwQWc3RkowSFNySHFN?oc=5"
-      },
-      {
-        "title": "ネクセラファーマ[4565]：当社提携先であるニューロクライン社によるアルツハイマー病における認知機能障害を対象としたNBI-1117567のフェーズ2試験における被験者投与開始のお知らせ 2026年12月23日(適時開示) ：日経会社情報DIGITAL",
-        "source": "日本経済新聞",
-        "domain": "nikkei.com",
-        "date": "2026-12-23",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jUmtvcHFJWXNvRWdNTWt2andXUFJhVXNWZVQ5UFREeDZzdzZWS1JoMDVaT1lhNEg0bUpmUmRVd0pQeGl0NG1nSXk3eTlPbkczOU5tSjM2ZjdjeHJOdEVuRnhQRUFfTkxxRUE?oc=5"
-      },
-      {
-        "title": "動いた株・出来た株（前場）part2：アドバンテスト、ネクセラファーマなど12社(フィスコ)",
-        "source": "Yahoo!ファイナンス",
-        "domain": "finance.yahoo.co.jp",
-        "date": "2026-12-23",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObHdLc29sSDIzQkRoRFc4TEMtWHlMZ1VORl9xRVZtRWdHWnRZNUNpRWNoUEQyS3U5ZHNneFZCU0dNY25rZlhaX0tmWHBoTFMxR0NMTndKYXNwUm9qVVg3S292STA5OVFGYWRONmlZTjBES0ZoNVpubjZkOG11QmpySUtyOWZlSWc?oc=5"
-      },
-      {
-        "title": "ネクセラファーマ、米アッヴィから１５８億円受領",
-        "source": "化学工業日報 電子版",
-        "domain": "chemicaldaily.com",
-        "date": "2026-12-21",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kUjg4aUhmUlFNcDdkZTZ3eXd6YTREbzc3NGtzc2t6ajVwbGRYTXVnU3FxZ05HU3lvTWN2aHBhVEIzYkV2WDlDZHZSMGVNVEtrN3pN?oc=5"
       }
     ]
   },
@@ -9413,41 +9429,55 @@
   },
   "9766": {
     "code": "9766",
-    "rank": 5,
+    "rank": 3,
     "verdict": "recommend",
     "entry_type": "breakout_chase",
-    "reason": "低過熱・高流動性、ROE21%。25日線上の押し目狙い。",
-    "news_note": "2026-12-25 KONAMI: eFootball最新アップデート / [Web合議] ④委員長: 業績の勢いが本物。最高益更新銘柄としてスイングでの上値追いに適する。",
-    "entry_strategy": "31500〜31900円の押し目、32050円超えは追加",
-    "entry_price": 31800,
+    "reason": "ROE21.2%・営利35%で安定、25日乖離1.17%と過熱感なく5日線下の押し目。流動性140億円。",
+    "news_note": "2026-12-25 KONAMI: コナステ版『麻雀ファイトガール』制作決定。将棋棋王戦協賛。決算材料は要確認。 / [Web合議] ④委員長: 業績の勢いは本物。決算まで1ヶ月弱あり、…",
+    "entry_strategy": "31600円前後で分割IN、5日線32054回復で追加。30800割れは即撤退。",
+    "entry_price": 31600,
     "support": 29210,
     "resistance": 32790,
-    "tp_price": 32750,
-    "sl_price": 31000,
-    "trailing_plan": "32750手前で半利確、5日線割れで撤退",
+    "tp_price": 33000,
+    "sl_price": 30800,
+    "trailing_plan": "32790突破で建値SL、33500で半利、10日線割れで残り撤退。",
     "sector": "情報・通信業",
     "sector_color": "green",
-    "sector_above_sma25_pct": 77.4,
+    "sector_above_sma25_pct": 80.5,
     "sector_n": 328,
-    "committee_verdict": "approve_strong",
-    "catalyst_quality": "strong",
+    "committee_verdict": "approve",
+    "catalyst_quality": "moderate",
     "priced_in_risk": "fair",
     "committee_notes": {
-      "bull": "①材料精査官: 2Q営業益73%増、過去最高益更新。eFootball等の主力IPが絶好調。",
-      "timing": "②需給判定官: 5日騰落5.3%と強いが、25日乖離2.4%で過熱感は限定的。",
-      "bear": "③リスク審査官: 株価絶対値が高くボラティリティに注意。重大な悪材料は未確認。",
-      "chair": "④委員長: 業績の勢いが本物。最高益更新銘柄としてスイングでの上値追いに適する。"
+      "bull": "①材料精査官: デジタルエンタメ好調で3期連続最高益更新中。27年3月期も増収増益見通しを維持。",
+      "timing": "②需給判定官: 過熱度low、RSI56と中立。直近の小幅調整でエントリーしやすい位置にある。",
+      "bear": "③リスク審査官: 1月下旬決算。ヒット作依存の側面あるが、現状で下方修正等のリスクは見当たらない。",
+      "chair": "④委員長: 業績の勢いは本物。決算まで1ヶ月弱あり、スイングでの値幅取りは十分に狙える。"
     },
-    "date": "2026-12-25",
-    "updated_at": "2026-12-26T02:49:25",
+    "date": "2026-12-28",
+    "updated_at": "2026-12-28T20:22:51",
     "prompt_version": "2026-11-22-1",
     "news_headlines": [
+      {
+        "title": "［将棋］［第52期・棋王戦 コナミグループ杯］ 本戦3回戦 第3局",
+        "source": "沖縄タイムス社",
+        "domain": "okinawatimes.co.jp",
+        "date": "2026-12-26",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KNXFpUHZkUTZKMldiWFc2Sm53a0I1Qm9sM0tzVy1iQ0FnUlZBZm80UHpoMEU3ZVBOTDN6TnBSM2M0MDEzbTRKbHlNc0o3azJQRzZ4NGppNVgwWE9EaUE?oc=5"
+      },
       {
         "title": "コナステ版『麻雀ファイトガール』が制作決定！",
         "source": "KONAMI GROUP CORPORATION",
         "domain": "konami.com",
         "date": "2026-12-25",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1LaVFRem9NXzR6S3B6V0RKZ296ZGMzUFlZWDhfX3JaclJBWndIZTBUSjg4Wm80c1dSUzhNYUgxQ0VmdFpnRzlzN2hreDM5Z1lycjh6eVJaSVNVcGZUd3J1WnpGZHFHcGUzY2xtaVk0NTVVNFE?oc=5"
+      },
+      {
+        "title": "渡辺九段、藤井棋王に挑戦 将棋、２月に静岡で開幕",
+        "source": "山陽新聞",
+        "domain": "sanyonews.jp",
+        "date": "2026-12-25",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xVkFRVFJFN19GMjlDQkI3TWMwS2dnN1Zsc3VQMG5YZ3gxT1BjRVBPMzlacGNveXpEQ1UxR2RQS1VNNllmaVpKdjBSY2Itb0o0MzZzbWx4VlFtTHllLXRkWFdDN1QxS1E?oc=5"
       },
       {
         "title": "「eFootball™」が最新アップデート！様々な新機能も搭載 | コナミグループ株式会社",
@@ -9457,25 +9487,11 @@
         "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE14WE9wcHVrc2xyQVpTZkV5cVhYUFc3YjZ2X19TVzVjS1VsdjlKNFhkUW0xMGZSdzVHazJQYm1sakU0dWJoSTNXaURZa2NWQVcwd09zdGFpaTdzS0JyS0lwUDBKeGQtUlNaSGtZbDVHMndJRk9DcmVFQlRYOXE?oc=5"
       },
       {
-        "title": "［将棋］［第52期・棋王戦 コナミグループ杯］ 本戦3回戦 第3局",
-        "source": "沖縄タイムス社",
-        "domain": "okinawatimes.co.jp",
+        "title": "コナミグループ（9766）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト",
+        "source": "LIMO | くらしとお金の経済メディア",
+        "domain": "finance.limo.media",
         "date": "2026-12-25",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPZVhya3h2SmkwTVZkOU9namNidHpnVmZFM3hVRzZCNE5PSjk3c2g2Zk1zU21tZG9VT2FJbGtya0lHZC1weHFONWswSGdfd3dqdklzekxEUzlvMHV5eFE?oc=5"
-      },
-      {
-        "title": "「遊戯王 マスターデュエル」新セレクションパック「カオティック・ホライズン」登場 | コナミグループ株式会社",
-        "source": "KONAMI GROUP CORPORATION",
-        "domain": "konami.com",
-        "date": "2026-12-24",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9uVEpFcGtYSHBybnpRZHFuOTVEcF9lVGZfZGlzSnJGUlVWUURhNkFVelpINnY5czJZejlzZ3o4Z0FPT2RKeUV5QXRPUlZsaVlwWlBKUnpVQkVYTnlKa3gtU0ptSF93SEhGNmNiX2h6YjBFNWlROHhZUWtrTzg?oc=5"
-      },
-      {
-        "title": "第三回関東ジュニア棋王戦コナミグループ杯 参加者募集",
-        "source": "下野新聞社",
-        "domain": "shimotsuke.co.jp",
-        "date": "2026-12-24",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB4ZUdtblhFWnd0QUxzVEY4V0FnUGdRRkJ3cjFiN1dCdURNVHRhUEJCV1Job20xellCSkQtbVQ4a2c2T2FTYVZISmQzTnQ4bzNGa0k4dEY5b3JmeUU?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXckt2d1gwaFhUbFFpcE4wR0dhenY2TTNKbGRaYWhtMHpuUHJpOThwS25iRzFTVGwzMWxtb1ZILThiSC14ZXN2WnVnTkkxckVXZ3l0QnR4ZUFjQnJkamc?oc=5"
       }
     ]
   },
@@ -9913,69 +9929,69 @@
   },
   "9616": {
     "code": "9616",
-    "rank": 6,
-    "verdict": "watch",
-    "entry_type": "pullback_wait",
-    "reason": "カップ形成と上場来高値、業績良好。5日線まで押せば好機",
-    "news_note": "2026-12-19 株探:上場来高値銘柄に選出 / [Web合議] ④委員長: 材料は強力だが、需給面で過熱。スイングとしては深い押し目を待つべき局面。",
-    "entry_strategy": "5日線4331円までの浅い押し目を待つ",
-    "entry_price": 4331,
-    "support": 3807,
+    "rank": 5,
+    "verdict": "recommend",
+    "entry_type": "breakout_chase",
+    "reason": "PER15.3倍・PBR1.95倍と妥当、25日乖離2.9%、RSI64、上ヒゲなしの堅調。流動性17億円。",
+    "news_note": "2026-12-24 R.E.port: 千葉・習志野に学生寮。12-27 朝日: 早稲田駅伝に特別協賛。開示材料は要確認。 / [Web合議] ④委員長: 観光需要の恩恵をフルに享受。フ…",
+    "entry_strategy": "4275〜4300円（5日線近辺）でIN、4424突破は追加。",
+    "entry_price": 4290,
+    "support": 3898,
     "resistance": 4424,
-    "tp_price": 4700,
-    "sl_price": 4180,
-    "trailing_plan": "約定後+3%で建値、5日線追随で引上げ20日線割れ撤退",
+    "tp_price": 4520,
+    "sl_price": 4150,
+    "trailing_plan": "4424突破で建値SL、4500で半利、10日線（約4200）割れで全撤退。",
     "sector": "サービス業",
     "sector_color": "green",
-    "sector_above_sma25_pct": 54.1,
+    "sector_above_sma25_pct": 77.7,
     "sector_n": 318,
-    "committee_verdict": "hold_watch",
+    "committee_verdict": "approve_strong",
     "catalyst_quality": "strong",
-    "priced_in_risk": "priced_in",
+    "priced_in_risk": "fair",
     "committee_notes": {
-      "bull": "①材料精査官: ドーミーイン稼働率上昇で2Q最高益。12月に目標株価引き上げが相次ぐ。",
-      "timing": "②需給判定官: 25日乖離6.9%、RSI72.9と過熱。上場来高値更新中で押し目待ちが妥当。",
-      "bear": "③リスク審査官: 短期的な過熱感が強く、利確売りに押されるリスク。重大な悪材料は未確認。",
-      "chair": "④委員長: 材料は強力だが、需給面で過熱。スイングとしては深い押し目を待つべき局面。"
+      "bull": "①材料精査官: 2Qとして3期連続最高益。インバウンド需要と価格適正化で実質成長率12.7%増。",
+      "timing": "②需給判定官: 過熱度lowで放置。好業績の割に株価は落ち着いており、見直し買いの余地大きい。",
+      "bear": "③リスク審査官: 継続的なコスト高が懸念だが、価格転嫁で吸収済み。重大な悪材料は未確認。",
+      "chair": "④委員長: 観光需要の恩恵をフルに享受。ファンダメンタルズの強さに対し需給が軽く、妙味大。"
     },
-    "date": "2026-12-21",
-    "updated_at": "2026-12-22T05:17:12",
+    "date": "2026-12-28",
+    "updated_at": "2026-12-28T20:22:51",
     "prompt_version": "2026-11-22-1",
     "news_headlines": [
       {
-        "title": "共立メンテナンス、要冷蔵・冷凍の医薬品の受け取りや預かり拒否 注意喚起掲載",
-        "source": "千葉テレビ放送株式会社",
-        "domain": "chiba-tv.com",
-        "date": "2026-12-20",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RWnJNTzBURU9TdWhraW1jdXN2MXY0TEhsNkFLTnA5R1M1bGhHN01lRlFsb0l6ZU5BZURkWTR0RmxhZm1oU2M2OFV0M3gyaXZfQlEtQTczbGFhdnNTVXhJ?oc=5"
-      },
-      {
-        "title": "(株)共立メンテナンス【9616】：株つぶやき",
-        "source": "Yahoo!ファイナンス",
-        "domain": "finance.yahoo.co.jp",
-        "date": "2026-12-19",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB3d2ZHanJKeVFQWkFHLVkzSXZ0aUFMU3A0VGxaYll0RmhuUEtmVnJqRGtNTExxcnVOWjdTR2pXQlh6eUZHOFNUd1BLUkx4VFJaSDhyYnZwQnI?oc=5"
-      },
-      {
-        "title": "今週の【上場来高値銘柄】エヌアイデイ、東名、共立メンテなど30銘柄",
-        "source": "株探",
-        "domain": "kabutan.jp",
-        "date": "2026-12-19",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00TFJKanF5cUNfTFk5NEpwOC01YUlpZXJ0d25ZU1BHWllCME9EMktRR0trX3VFVncxRTZHWGFkZFNKTi1XdzRzclhSUnB1Z1Z3ZzNaX0FKMzRjYWNOWm5zLQ?oc=5"
+        "title": "早稲田大学プロデュースの、チャリティイベント「第15回 早稲田駅伝 in お台場」に共立メンテナンスが特別協賛",
+        "source": "朝日新聞",
+        "domain": "asahi.com",
+        "date": "2026-12-27",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kc1FKc09GZ1RDZnR3OGFieVp3SWNRM0s1S200NDFzUzhKR3AtRGNzSXhJNjI2TmlWRFBjREdINmo5Y01LcVJFSy0xelV3T3ZxS01JbjdwbHNOd3c?oc=5"
       },
       {
         "title": "(株)共立メンテナンス【9616】：今の株価の理由は？値動きの背景をAIが解説",
         "source": "Yahoo!ファイナンス",
         "domain": "finance.yahoo.co.jp",
-        "date": "2026-12-18",
+        "date": "2026-12-25",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jcVQ4bmdRT1N4emJ6Uk9GME5jX2dISzJRbUdYOVZxMDlyRzB3dTl1bzBEbUVwZHptUVBiakZvenhSTVpYSjFyUGV2Tl9MYTEybG4tbHVCaF9lWEdHOFM0?oc=5"
       },
       {
-        "title": "共立メンテナンスの保有銘柄一覧",
+        "title": "千葉・習志野に学生寮／共立メンテナンス",
+        "source": "最新不動産ニュースサイト「R.E.port」",
+        "domain": "re-port.net",
+        "date": "2026-12-24",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzalZOSjlaWmpObGNRM3lZaWtfRTFEbFI1ZWFqbnlsQ1BtSURQNW9kd1pDMjFHeGV4cnNlNGlrUW54cVRiSWp4VzhkUl92VHl3MkpnZ2x6NVowU3df?oc=5"
+      },
+      {
+        "title": "(株)共立メンテナンス【9616】：株主優待",
         "source": "Yahoo!ファイナンス",
         "domain": "finance.yahoo.co.jp",
-        "date": "2026-12-18",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lYzBSQXFZUXBNTXR6dzFjVnlXWURINDhJb2lIWVVNdkZ5MFdlX3UyMmg5am9UdGZIVjhXYVZPUDlHRGFOYmdQRFcyRTliemxiUjZLSzNPRzZiaU0?oc=5"
+        "date": "2026-12-24",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Zc0FKOWV3MElfSE9nODU1SllKOGlxdDIzTTBPSjRYNDc1WTJOYXpyV3RYWGN6ckdrR3ExY2YwSy1XaXI0cHJkVVdTbEdCaENrcWJMcmdlRS1NY1J1b1hr?oc=5"
+      },
+      {
+        "title": "日本大学生産工学部・東邦大学まで徒歩約1分『ドーミー京成大久保』が2027年4月に新築オープン",
+        "source": "時事ドットコム",
+        "domain": "jiji.com",
+        "date": "2026-12-23",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MWkdLRVBjaDZQbUFFVkV1blBCWGZoNUdkajl1bTRPYktPVFRFVGJkQ0dQRTZOb3VpZVljbUFBQWJJdWhDMGxQMkxCMEg1OEQyWTY2MnRrMmg0RlB5S1VsOEJ0X0hOeWMzTkVJ?oc=5"
       }
     ]
   },
@@ -10035,69 +10051,60 @@
   },
   "3774": {
     "code": "3774",
-    "rank": 7,
-    "verdict": "watch",
+    "rank": 13,
+    "verdict": "caution",
     "entry_type": "wait",
-    "reason": "トレンド良好だが連騰5日・25日乖離5.4%。押し目待ちが妥当",
-    "news_note": "2026-12-17 Jetstream:IIJmioで緊急システムメンテナンス実施、直接の業績材料は要確認 / [Web合議] ④委員長: 上方修正後の調整局面。不正アクセスのリスクはあ…",
-    "entry_strategy": "4204円（5日線）近辺まで待つ。4100円割れ撤退",
-    "entry_price": 4204.0,
-    "support": 4100.0,
-    "resistance": 4356.0,
-    "tp_price": 4500.0,
-    "sl_price": 4080.0,
-    "trailing_plan": "4356円突破で追加、4500円で半利確、5日線割れで返済",
+    "reason": "トレンドは健全だが、メアド30万件漏えい恐れのニュースで需給・信頼面に不透明感。決算2/5も接近。",
+    "news_note": "2026-12-26 山陽新聞: メアド30万件漏えい恐れ、IIJサービス利用13社。信頼回復を確認したい。",
+    "entry_strategy": "4225円（5日線）近辺まで待ち、漏えい続報が出ないことを条件に。",
+    "entry_price": 4225,
+    "support": 3710,
+    "resistance": 4419,
+    "tp_price": 4400,
+    "sl_price": 4080,
+    "trailing_plan": "4419突破で建値、4109割れ撤退。",
     "sector": "情報・通信業",
     "sector_color": "green",
-    "sector_above_sma25_pct": 61.8,
-    "sector_n": 327,
-    "committee_verdict": "approve",
-    "catalyst_quality": "moderate",
-    "priced_in_risk": "fair",
-    "committee_notes": {
-      "bull": "①材料精査官: 11月に通期予想を上方修正。AI関連のセキュリティ需要や再エネ可視化など新施策も豊富。",
-      "timing": "②需給判定官: 25日乖離4.4%だが5日騰落はマイナス。過熱度lowで、上昇トレンドの押し目形成中。",
-      "bear": "③リスク審査官: 11月末にMailSaaSへの不正アクセス公表。影響範囲の拡大がないか注視が必要。",
-      "chair": "④委員長: 上方修正後の調整局面。不正アクセスのリスクはあるが、業績トレンドを重視し承認。"
-    },
-    "date": "2026-12-18",
-    "updated_at": "2026-12-19T01:49:59",
+    "sector_above_sma25_pct": 80.5,
+    "sector_n": 328,
+    "date": "2026-12-28",
+    "updated_at": "2026-12-28T20:22:51",
     "prompt_version": "2026-11-22-1",
     "news_headlines": [
       {
-        "title": "「IIJmio」終了時期未定の緊急システムメンテナンス実施",
-        "source": "Jetstream",
-        "domain": "jetstream.blog",
-        "date": "2026-12-17",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOa2pTTE01SFVqaVhDV09hRzU5SmoxWWpMTUh5X2lHVHI3UlUzVWFLZS1FSkxSWEh0bVpMLVl2NkxTY3ZsQTZVcnI0RVRNVU9kbUtjeDlaT3JsNEV2cnB1a2FndC0wMzdQVU8wYzkyWEJOYWh2czhSVzE0d2taN2x6ZkNBOWRVUQ?oc=5"
+        "title": "メアド３０万件漏えい恐れ ＩＩＪサービス利用の１３社",
+        "source": "山陽新聞",
+        "domain": "sanyonews.jp",
+        "date": "2026-12-26",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1xYmJ0dzNFSWFITWFaWHhDWkVvUGV3cjRDU1lva05vT0p3VFpWT2JwdTdjX1ZTVDZhcHN2d1VBRXl3bDVDbi1RNmtwMTVHZ0NTV2RpWjR2VUx0d1U0YmhMT0V5dw?oc=5"
       },
       {
-        "title": "【ITmedia Mobile25周年祝辞】IIJ：「みおふぉん」から日本初のフルMVNO、eSIMまで　多様な選択肢を提供 - ITmedia Mobile",
+        "title": "「OPPO Reno16 5G」がIIJmioにMNPで3万円割引、5万9800円に【スマホお得情報】 - ITmedia Mobile",
         "source": "ITmedia",
         "domain": "itmedia.co.jp",
-        "date": "2026-12-17",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XRm53THZHRFRRLWcwNjhUOU9jSlFyQmt2a21yQjdWdDJzUXh4eWU3YW8zNUhyanA4bU4wcnZyMURQZGxSUEE1TnVZVkdCRVZwMDRmcUgxYUhtTWRvT09sM2hXWnhkd0MwZkttYjVCWdIBaEFVX3lxTFA0WEhzaDhMc2txUUV0VE5OYk9UVzRVbkZKbmk5N2ZHcGsyVUtmOTVMRGZ1U3ppdWRqczExTkZTTVZOOGhxaGQ0ak43RXg3Y1l4S3doblNKeEp1TnVZSmQyWEFzU2c0VUZl?oc=5"
+        "date": "2026-12-25",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pb2JLMDZieE1CbjFtREtGS1l2OEV3dUZ2eTZMM2JiS094RnZsY0JxaFlnNkJaVjVDdjB2d1hEYURRczNyVnB6SktlTzlCenhSWjEzamdfbmJGSzFwWG1wWkJNQWRuUHlB0gFoQVVfeXFMTWlvYkswNmJ4TUJuMW1ES0ZLWXY4RXd1RnZ5NkwzYmJLT3hGdmxjQnFoWWc2QlpWNUN2MHZ3WERhRFFzM3JWcHpKS2VPOUJ6eFJaMTNqZ19uYkZLMXBYbXBaQk1BZG5QeUE?oc=5"
       },
       {
-        "title": "IIJから「OPPO Find X10／X10 Pro Max」発売、MNPで15万9800円～[Sponsored]",
-        "source": "ケータイ Watch",
-        "domain": "k-tai.watch.impress.co.jp",
-        "date": "2026-12-17",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KNi1Eci15TF95WDljaFg1cTltdDU2SmdtRDVTNi00NjdPWW1jN3lEWllIMm95ekxLem1pWElkdERPY3RmSExYUkpZdTRxQTNaOXhlZXBMLXdLWjV2MUpsSUhwRlA1NW9TSG9lZDlKWGd0ZjQ?oc=5"
+        "title": "メルカリ、格安スマホ「メルカリモバイル」終了へ 来年6月 IIJへの乗り換え優遇",
+        "source": "産経ニュース",
+        "domain": "sankei.com",
+        "date": "2026-12-24",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT3l6M3pWeXloNmpXOU1lczdscS1ER0FDR3dySzJYc0I3S2I0cUNWbWw5N2FsZTNzNXFCVTlBYlR3SGtpUWtmcS0ycFV3cTh0VkpLT09mdmRaRDc1UVFYSEJJaE9heVdzQWlqZzFQcURoMkZUMmNLVXdQX0RpRXVzZUhiamZ0R0QtMmVXbQ?oc=5"
       },
       {
-        "title": "IIJ所属パラフェンシング選手 笹島貴明が全日本選手権で3種目すべて優勝",
-        "source": "PR TIMES",
-        "domain": "prtimes.jp",
-        "date": "2026-12-16",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQczI2MVRGNXNNZjFtMnluNE5uUUJGNGMyOFZOX3dlNmQ4V2I3OXRJX3R3X0hmRzJITzduZXhpeVhsTWZoNmVMWWxldFE4UnRlS053NWh6VWF3MThmd25BNWR4Y1Z4bGpnWWc?oc=5"
+        "title": "マルチキャリアで通信を止めない！ IIJの高信頼なモバイル回線",
+        "source": "ビジネスネットワーク",
+        "domain": "businessnetwork.jp",
+        "date": "2026-12-24",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hQnhDWGhkRHptOUVXbm1tZFNwZlFwdDM1VGR0SVoxMGdmdzc4bUhWZHdHRlA0dW1jNGVtY2Fqc09aQ1lUZy1ZWVVheWRBOVc5OW80?oc=5"
       },
       {
-        "title": "IIJ、インテリジェントフォースと資本業務提携 上流コンサルやAI領域を強化へ",
-        "source": "EnterpriseZine",
-        "domain": "enterprisezine.jp",
-        "date": "2026-12-16",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vc3Rjem1LNW1rRjZpV1BDeE1KNkg5MHZidW1DVHBsbFptQnNiVFZ4WHhQYjdRR1IzZDExTlYxWEF3ZTFQZmJETUxyclh3bWlZdHRTVHQySVgzQQ?oc=5"
+        "title": "インターネットイニシアティブの保有銘柄一覧",
+        "source": "Yahoo!ファイナンス",
+        "domain": "finance.yahoo.co.jp",
+        "date": "2026-12-21",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ra0paOWY2Mm5uT1hTYTlJLWU5WjkxWGh4N2RIRzlrYmdvQi1KTUNFbjFkMkk2R1ExaW5GSnB3ZDRqVXduMGZuR2VsVW11OVZGY1ZSSUw5TkdpdTNK?oc=5"
       }
     ]
   },
@@ -10239,35 +10246,56 @@
   },
   "3697": {
     "code": "3697",
-    "rank": 8,
+    "rank": 9,
     "verdict": "watch",
     "entry_type": "wait",
-    "reason": "5日+9.1%・25日乖離10%と過熱感、決算1/14控え追いかけ危険",
-    "news_note": "2027-01-14決算予定。直近材料はNIKKE関連で要確認 / [Web合議] ④委員長: 材料は豊富だが需給が完全にオーバーヒート。決算前の利確売りに押されるリスク大。",
-    "entry_strategy": "watch。5日線1264近辺まで押したら少量",
-    "entry_price": 1202,
-    "support": 1180,
-    "resistance": 1324,
-    "tp_price": 1324,
-    "sl_price": 1150,
-    "trailing_plan": "watch。決算跨ぎ回避、押し目少量",
+    "reason": "トレンド良好だが決算2027/1/14接近、25日乖離8.4%とやや伸び。決算跨ぎはリスク大。",
+    "news_note": "2026-12-27 朝日: 相模原市企業誘致の愛称が「SHIFT」に決定。12-28 松山経済新聞: Meta広告調査。業績材料は要確認。 / [Web合議] ④委員長: 需給の過熱と決…",
+    "entry_strategy": "決算通過後、1293円（5日線）近辺の押し目で再評価。決算前は見送り。",
+    "entry_price": 1293,
+    "support": 1080,
+    "resistance": 1345,
+    "tp_price": 1400,
+    "sl_price": 1230,
+    "trailing_plan": "決算後に1250割れなら回避、1345突破で建値、1400で半利。",
     "sector": "情報・通信業",
     "sector_color": "green",
-    "sector_above_sma25_pct": 73.2,
+    "sector_above_sma25_pct": 80.5,
     "sector_n": 328,
     "committee_verdict": "hold_watch",
     "catalyst_quality": "moderate",
     "priced_in_risk": "priced_in",
     "committee_notes": {
-      "bull": "①材料精査官: ゲームテストAIや次世代SOCなどAI関連サービスを連発。成長期待は高い。",
-      "timing": "②需給判定官: 25日乖離10%超、5日騰落9%超と明確に過熱。RSIも高く、調整不可避。",
-      "bear": "③リスク審査官: 1/14決算まで3週間。この過熱感での決算跨ぎは期待外れ時の暴落リスク大。",
-      "chair": "④委員長: 材料は豊富だが需給が完全にオーバーヒート。決算前の利確売りに押されるリスク大。"
+      "bull": "①材料精査官: 10月の本決算は堅調。1/14の1Q決算に向けた期待感はあるが、新味に欠ける。",
+      "timing": "②需給判定官: 25日乖離8%超とやや過熱。1/14決算が近く、今からの参戦はリスクが高い。",
+      "bear": "③リスク審査官: 決算発表まで約2週間。期待先行で買われており、出尽くし売りの警戒が必要。",
+      "chair": "④委員長: 需給の過熱と決算接近が重なる。スイングとしては一旦見送り、決算後の反応を確認。"
     },
-    "date": "2026-12-24",
-    "updated_at": "2026-12-25T02:47:16",
+    "date": "2026-12-28",
+    "updated_at": "2026-12-28T20:22:51",
     "prompt_version": "2026-11-22-1",
     "news_headlines": [
+      {
+        "title": "ペットフード業界のMeta広告75本を調査、最多は動画（75%）、動画は56本すべてが縦長【2026年12月調査】",
+        "source": "松山経済新聞",
+        "domain": "matsuyama.keizai.biz",
+        "date": "2026-12-28",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9iVlExbFVtUl9FSEdTQkFRR200cDJRSmJWYTV5cElObWMwbXpfamxBQ3YxNEJ2azE4ZFRQYmVBSkxFYnZoWktRTzNyX1RUdy1CTi1OZDlmQQ?oc=5"
+      },
+      {
+        "title": "リニア開業見据えた相模原市の企業誘致策 愛称「SHIFT」に決定（朝日新聞）",
+        "source": "Yahoo!ニュース",
+        "domain": "news.yahoo.co.jp",
+        "date": "2026-12-27",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JcW9QNGE1eXJCT0FMekR2Sm5CLUw3MVJWYnNyTXlITkZ1RHNXRUhfSHRtQzc5bVp3RUNQUmUzNlRWWjd2YVhUZ2pCeUk5UGhDallETktFYkp5T3VSSW5PeFNWMUxobDRyT05oZlZGMmI5NUtoRXBpSnRCbUdOMVE?oc=5"
+      },
+      {
+        "title": "リニア開業見据えた相模原市の企業誘致策 愛称「SHIFT」に決定 [神奈川県]",
+        "source": "朝日新聞",
+        "domain": "asahi.com",
+        "date": "2026-12-27",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObTlUWHdaSEFSOERYemZDLXBPWDNKZWVYVWRwWi05SHdTR3R0QkdMRGhaUVNjZlRla244ZTh4RVExMDFtRWJsdVU4a2ZXallNcFJXelcwTWhKMlZIbUZzVmJnQVJ4MmIxSlJOZXdnNEZiXzBPdkVEZ1cyNWF2ZGxGamZ4VnBrdw?oc=5"
+      },
       {
         "title": "工業化学用品で社会を支える（ナガオ 岡山県岡山市）",
         "source": "TVer",
@@ -10276,32 +10304,11 @@
         "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FLWQ5RXBzdzJKZVdPN3JTVkVsYlRFLVNqT2FuNTB6VjJGNEZ4akZXWGlMZU9zd2lHOGw4YmlMcVhFajRHN29DUVpoWQ?oc=5"
       },
       {
-        "title": "『勝利の女神：NIKKE』「反響が大きかった新コスは先生プリバティ」「4周年で物語は一区切り、そこから第2部がスタート」SHIFT UP直撃インタビュー《後編》",
-        "source": "電撃オンライン",
-        "domain": "dengekionline.com",
-        "date": "2026-12-24",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqQl9SeGd3cXJ4MFh0bTdMTzltVEVRcktSa0haSGJ5STZWY3JNZDBBRlQxQUk0U3U2c1JKZGVkODhxakdVaUl5S0RNX0VZQkNDeDZILUdzOGJUUQ?oc=5"
-      },
-      {
         "title": "TTArtisan、富士フイルムGFX用シフトレンズ「Shift 24mm f/5.6 ASPH.」を発売",
         "source": "kakaku.com",
         "domain": "news.kakaku.com",
         "date": "2026-12-24",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mN1A5ODFhcWhqNXV2YzhGWHFnU1pjVF9Bb082ZmN4VUg1QzV0TmtBdi0wN25iYTdtM0RjdWdMc1cySjNzS3AwZW5tTWk3VUJVWmtFeG9kZGRuTjEyNGJMVVc2OC1GZFhpZ25FY1FCQQ?oc=5"
-      },
-      {
-        "title": "【2026年AI調査総括】子どもの宿題、親のAI利用、飲食店の料理画像。暮らしの中で生成AIはどこまで「アリ」？",
-        "source": "PR TIMES",
-        "domain": "prtimes.com",
-        "date": "2026-12-24",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5IdDZrVHhKaGNXdWwzbTRCT2ZvczVMWG5YVGN4X3psVG5JTV9sY0cxeEdwa00zREpnM1ZOZHM2b0J2YjlaNmpmTm11cC1UQWxKUmlVMTc3bjFmYWlvZnJYRFpTdzVwbzJFT2Vv?oc=5"
-      },
-      {
-        "title": "Deadlock Night Shift #71 - Europe - Deadlock - 視聴率、概要、賞金総額",
-        "source": "Esports Charts",
-        "domain": "escharts.com",
-        "date": "2026-12-24",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZTFRaGx3My1FbWw0OTBBc3RURGt0bU1GVkxZbDd6Z0ZLRDA0NFpaNHN2Ty1rVjYxSGo3d3BWd0l2SzhnLVhsS2pQaV8zQWVUOGRWUkNEYUFPeUVwYU9IdWFkMHJmamZJVWhGTmJRdTlRZGpzei1FX2RpNUlONll6Rg?oc=5"
       }
     ]
   },
@@ -10649,98 +10656,105 @@
   },
   "6145": {
     "code": "6145",
-    "rank": 11,
+    "rank": 16,
     "verdict": "caution",
     "entry_type": "wait",
-    "reason": "25日線+56%、RSI90、5日+26%の極端過熱。追いかけ厳禁。",
-    "news_note": "2026-12-24 日経: フィジカルAI関連に短期マネー",
-    "entry_strategy": "6328〜6384円まで深押し待ち。成行不可",
-    "entry_price": 6384,
-    "support": 3105,
+    "reason": "25日乖離+36.8%、寄付ギャップ+9.66%、RSI72.9でstrong過熱。窓埋めリスク大。",
+    "news_note": "2026-12-26 日経: フィジカルAI相場再来でNITTOKU株急騰、テスラの影。テーマ性が主導。",
+    "entry_strategy": "5700〜5900円まで窓埋め・押し目形成を待つ。現値6360の追いかけは厳禁。",
+    "entry_price": 5750,
+    "support": 3540,
     "resistance": 7000,
     "tp_price": 7000,
-    "sl_price": 6000,
-    "trailing_plan": "買わない。押し目でも小口、戻り売り警戒",
+    "sl_price": 5400,
+    "trailing_plan": "窓埋めしても25日線4649方向までの調整なら再評価、IN時は5日線割れ撤退。",
     "sector": "機械",
     "sector_color": "green",
-    "sector_above_sma25_pct": 86.2,
+    "sector_above_sma25_pct": 88.7,
     "sector_n": 195,
-    "date": "2026-12-25",
-    "updated_at": "2026-12-26T02:49:25",
+    "date": "2026-12-28",
+    "updated_at": "2026-12-28T20:22:51",
     "prompt_version": "2026-11-22-1",
     "news_headlines": [
+      {
+        "title": "前場コメント No.9 新都ＨＤ、ＮＩＴＴＯＫＵ、ニチレイ、フィットイージ、ＮＥ、三陽商(トレーダーズ・ウェブ)",
+        "source": "Yahoo!ファイナンス",
+        "domain": "finance.yahoo.co.jp",
+        "date": "2026-12-28",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSmFQaVRud1BKWFk0YUhibDFlSHJ2dGZoN2xoeGtabGl1TG9MeXV0MWNRNWF0WEFnaTRhUF9pUDdYdVFsUTZVWkZNVDVvLV9UWFpYQXFXcHJzMlo5eklTUnQ0QTBfTVR4REdoVXVvaktXSWxNMGQzc1NhMjVfbVNpWVluaEYteUE?oc=5"
+      },
+      {
+        "title": "ＮＩＴＴＯＫＵ－急騰 フィジカルAI相場再来 ちらつくテスラの影＝日経(トレーダーズ・ウェブ)",
+        "source": "Yahoo!ファイナンス",
+        "domain": "finance.yahoo.co.jp",
+        "date": "2026-12-28",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMXhPOHhObDMtZnlqYU14ODJNeG9QZjUxVmxrSW80ZGRPLWxBRHYyZHlCR0tyZ2VrMW91cDR6a1RKZDVxTWlUekhiZE5COEFWbXhXQ1hVNnFVdHRYa1pCbmpsQ2tOX1VnMDQ2SDB3OFlIdldKTWQ2UENlZTVUb0s1ckVwdE5XN1k?oc=5"
+      },
+      {
+        "title": "フィジカルAI相場再来、NITTOKU株が急騰 ちらつくテスラの影",
+        "source": "日本経済新聞",
+        "domain": "nikkei.com",
+        "date": "2026-12-26",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlLVNYVzdRX3J6VEJGaVVHUXpZalllalBSRWZiMWw1THY2VVF3QWpwMVg5SlZIOHJEd3FKWW9JNS0wSkxHZUtGa05IVVV3eUVEREgtWEhTdGctamlLdEpyRjlPTzc1QzNfbUlDVg?oc=5"
+      },
+      {
+        "title": "ＮＩＴＴＯＫＵ(株)【6145】：決算情報",
+        "source": "Yahoo!ファイナンス",
+        "domain": "finance.yahoo.co.jp",
+        "date": "2026-12-25",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2Y3phNjlSdEcyYWUtTHlJdFNJVDBJeXZHWTdDZWRPM0dwVlBjaVZEU0dBVi1QZFNYWGNhdndMdC1iYnNrUmlCaVF4OFRwMHNoMjk5WkVTajhNWjd1NEhVQw?oc=5"
+      },
       {
         "title": "NITTOKU株が連日高値 フィジカルAI関連に短期マネー",
         "source": "日本経済新聞",
         "domain": "nikkei.com",
         "date": "2026-12-24",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fV2lfRThGODFnSFdRSENDTWtwQ2xvd0p5VERoNU1FcUo5TGV2SDlqaFd3V21VcFA3NC1VWHF4elNUVlNJOHB5ZDB0MncwWG5FdWpvS2hWYWdiYkFVQlNFUVhLMU1VbE4xZTRxcQ?oc=5"
-      },
-      {
-        "title": "NITTOKU（6145）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト",
-        "source": "LIMO | くらしとお金の経済メディア",
-        "domain": "finance.limo.media",
-        "date": "2026-12-23",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5sa2hpNjdVOTY5NVRXNHRRSVhLenZzQjB4VzY1WDE1c2IzaVlfaEtBejBUaTJhcDktSHBmcXd2aG5oR3diamw4aENBaC12VF9wOEZuSWFkSDJlanRzRUE?oc=5"
-      },
-      {
-        "title": "NITTOKUが大幅反発し年初来高値を更新 前日比14.03％高の6,420円",
-        "source": "재경일보",
-        "domain": "news.jkn.co.kr",
-        "date": "2026-12-21",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HMFB4cVFIUE9qYW44LVlHTWU0ejlmVmhLWFFDNC11S3g2MElaUEVSWnYxXzh6UmZjQ0VUajVtLV9uUkFTaG51MGxab0hiMnFaWktlTm16aERwVTJnM2h4SDg1bw?oc=5"
-      },
-      {
-        "title": "フィジカルAI関連株が高い NITTOKUは最高値、値幅取り買いで",
-        "source": "日本経済新聞",
-        "domain": "nikkei.com",
-        "date": "2026-12-21",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HNWIxRFZIY24xd0ZWRFh3Mm9mekd1M2RvWTRpRW1Zb2ZiclJXSWRtRXhtSXowcWJRS0VrbmVxTUhyUXZ0aXktYjByajFMRjY5VEZSQ1VCM2Nrem5TNXIwamNuLTMzb0JfU0RreQ?oc=5"
-      },
-      {
-        "title": "三井住友DSアセットマネジメント株式会社がNITTOKU株式会社＜6145＞株式の大量保有報告書を提出",
-        "source": "ｄメニューニュース",
-        "domain": "topics.smt.docomo.ne.jp",
-        "date": "2026-12-21",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVkpvaWZnMGVBZjJDQzJMY25aYWxrX1BVbHRwczdJZ1UtQ0h2WEdWV2VSdGpSRlNVeWJBa0VEbjM1dUplQWdiUFhMRXRJTWVZZUlHclFRNDBqM2dKMWx3WjlWc1hfd3QybkJnTVM5ZElYQkl3N0M4YWtNQjhqLXp6eTFqczM1S0ZEOVHSAYoBQVVfeXFMT1ZKb2lmZzBlQWYyQ0MyTGNuWmFsa19QVWx0cHM3SWdVLUNIdlhHVldlUnRqUkZTVXliQWtFRG4zNXVKZUFnYlBYTEV0SU1lWWVJR3JRUTQwajNnSjFsd1o5VnNYX3d0Mm5CZ01TOWRJWEJJdzdDOGFrTUI4ai16enkxanMzNUtGRDlR?oc=5"
       }
     ]
   },
   "4847": {
     "code": "4847",
-    "rank": 14,
+    "rank": 15,
     "verdict": "caution",
     "entry_type": "wait",
-    "reason": "25日線+74%、RSI96、5日+37%の極端過熱。追いかけ厳禁。",
-    "news_note": "2026-12-23 dメニュー: 大量保有報告書提出",
-    "entry_strategy": "3363〜3606円でも危険。見送り推奨",
-    "entry_price": 3400,
+    "reason": "RSI96.4・25日乖離+60.9%・20日+124.9%の極端な過熱。高値掴みリスク最大級。",
+    "news_note": "2026-12-23 dメニュー: 安達一彦氏が大量保有報告書を提出。需給材料で実業績材料は要確認。",
+    "entry_strategy": "買わない。押すなら3374円以下で25日線（2240）方向までの大きな調整を待つ。",
+    "entry_price": 3374,
     "support": 1565,
     "resistance": 3610,
-    "tp_price": 3600,
-    "sl_price": 3200,
-    "trailing_plan": "買わない。押し目でも小口、反転注意",
+    "tp_price": 3610,
+    "sl_price": 3100,
+    "trailing_plan": "仮にINしても即半利、3605超えなければ手仕舞い。",
     "sector": "情報・通信業",
     "sector_color": "green",
-    "sector_above_sma25_pct": 77.4,
+    "sector_above_sma25_pct": 80.5,
     "sector_n": 328,
-    "date": "2026-12-25",
-    "updated_at": "2026-12-26T02:49:25",
+    "date": "2026-12-28",
+    "updated_at": "2026-12-28T20:22:51",
     "prompt_version": "2026-11-22-1",
     "news_headlines": [
+      {
+        "title": "(株)インテリジェント ウェイブ【4847】：株価チャート",
+        "source": "Yahoo!ファイナンス",
+        "domain": "finance.yahoo.co.jp",
+        "date": "2026-12-25",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XMHo2NUdNX0NCU05WQms2MllNNFVHVlk1WjVaOGE0dE1Dd2ppODQzRXZRQVdCbmd1cUJmR2dlQ3V5aHpuLTZ2Y2xVdFk4U2VQb2V6ZjRaNEJ0QQ?oc=5"
+      },
+      {
+        "title": "インテリジェント ウェイブ（4847）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト",
+        "source": "LIMO | くらしとお金の経済メディア",
+        "domain": "finance.limo.media",
+        "date": "2026-12-25",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE81RVRudHVtdzZLeWpqMklza0t4RjdRRFM1bTB4cGNuaXBqaWI3WXNYMGNLVUVDZWV2dWN1OFA2SVE1ODJ1OXdUSnYyRk1BeC1IbWF0dlkxLU11WHFXMUE?oc=5"
+      },
       {
         "title": "安達　一彦が株式会社インテリジェント　ウェイブ＜4847＞株式の大量保有報告書を提出",
         "source": "ｄメニューニュース",
         "domain": "topics.smt.docomo.ne.jp",
         "date": "2026-12-23",
         "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdkZybnowa3RzWXY2a1c4RGhDYm83OTBKUGxIeFNiOVJlbS1teVBUWnhISkdWb3BpR1A1OXhqYXh5R3RfVkxxM1NWUzRjSkFIVzVGbEZiWTdaWDZHVWw3RXlUNWRGS25pa1JoMF9DNUE0QzRQTG16QjBvUG5weXo3ai01TkzSAYoBQVVfeXFMTmhxSjF0VlRZMjhBTWdORVhZQWptUlFhdGFSOFBtX094S2Z4bi1nZnB1Qy10ZFdpc200Q08wM1dNb00yc1VVdVlMbUFUalE3T3VqT1RjZnVXQ1RwMEhXUEU0SjRiU3ZfRU9fWG5jWE85cUtUTmtocXZqMlY5ZDN0ZDMwblB5dHRDczZR?oc=5"
-      },
-      {
-        "title": "子どもたちの夢に寄り添うインテリジェントウェイブ　函館の小学校で「夢の教室」を通じて未来を応援",
-        "source": "ｄメニューニュース",
-        "domain": "topics.smt.docomo.ne.jp",
-        "date": "2026-12-23",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcmNPdWQ0QU1kME1fQXhIRE1Tb0x5RDVXVU9qUHRIOFk0YzdhR1BQYXJmVjJ1enlfc0NyeU1FMHVpc2VGYlpyMk1CMV9GYnVZZTRyUWEzQ09QcS1hMWZkSWtNM2xtRUFZQWRfbWtXdi1tYUFNaEpubVMzeURoSEtXbU1GVmU4R2pIQTlTUk9Db3haUdIBjgFBVV95cUxNc1ZpYWQzT2dPbXVpMGh5N0plcEVvWV8ydlFwT3hxdFVoMlI1c1RnYVctLVRiV2UxbFNaQmxRZFYyNUJ2UkQ4WEpTOVBmc2tHcDVsZmFpaTkyRTZKZUhCbE9hXzFVUnZDWkhFMjFsdTk2amVVOWp3eFdhT19ORm55a2N6TEE5V0k2UHNCeDRR?oc=5"
       },
       {
         "title": "【5％ルール】：インテリジェントウェイブ、浅香工業など7社(フィスコ)",
@@ -10750,18 +10764,11 @@
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNHNXeW0wbF9CalFORVBqbnllRVlNVVZ6V0NNelNXTW12dEpQYWhKVVJLTGhtQnlNTVhOc214LW1YSWhLSXlBX0M1SlQ0SGFvT0RIVHpJNWtTYlc5dG9keDBHeVlQR0VhRHVrdTRDZk92ay1UZFlJSXVJTldRdy10NjdsbnVkM2c?oc=5"
       },
       {
-        "title": "TISI株式会社と大日本印刷株式会社が株式会社インテリジェント　ウェイブ＜4847＞株式の大量保有報告書を提出",
-        "source": "ｄメニューニュース",
-        "domain": "topics.smt.docomo.ne.jp",
-        "date": "2026-12-22",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVFc1Z3o5a2YwWnBWVklqNlA1TnBVeENzMjhxVXY4eGdOT1FEbkxUcllnTHZHWGlBMmZZS2FpRTU3OFVUd1NjSVFWVW1pT3ZnUG95U1p1TlZNcVlvWmVtdFNHN0xUQzdZYVQ4cXBENHd0alNsOHFqaXh4bFFCOWM1aEJUN07SAYoBQVVfeXFMTjZBVTJNU1JLWDVWWnJUQ3VkZXJCckYzaEtpZFBGVFB0aWNiZ3ZzMVluT0dlaEtHbnREdFQ5V21QYnBpT3dlX01XeXI4T3l1NENMNHB5ekVBRGk5ZHFwY0tydmRkZXpldXdIU0F5dTh4cDdrd1F6bFJYejE4OEpqcGZzZzBTdGsxc0dB?oc=5"
-      },
-      {
-        "title": "前日に動いた銘柄 part1ベビーカレンダー、インテリジェント ウェイブ、ダブルスタンダードなど 執筆 Fisco",
-        "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-        "domain": "jp.investing.com",
-        "date": "2026-12-21",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFX0xOejlBRzZHbnZhS3pNbEkyV201YUdNZ29obEF4LUlhOVRiblVPbjFGMGVzOWV1VHNTSXV6a0NxUU5XMWJ3SHRQVDJkdUdNWWZzc2VhUkJXYkZXZERaa2ZVZ1Nvdl9Jell1cVExakg?oc=5"
+        "title": "子どもたちの夢に寄り添うインテリジェントウェイブ 函館の小学校で「夢の教室」を通じて未来を応援",
+        "source": "千葉テレビ放送株式会社",
+        "domain": "chiba-tv.com",
+        "date": "2026-12-23",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GYkRCNW8xRVRpZ2tFY1RtelNPWnhjMzdvX1YxYkxLZExsQTJ0dHJNRHFiOGRkM2FBZUYwT2kyRnVnN0RFRzVSWS15cDBzUmZVV19jeEVPcmxVTlFmdk1B?oc=5"
       }
     ]
   }
