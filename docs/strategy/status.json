@@ -1,29 +1,29 @@
 {
   "plan_id": "2026-12-14-0622",
-  "checked_at": "2026-12-28T20:22:52.518776+09:00",
+  "checked_at": "2026-12-29T11:42:43.582789+09:00",
   "source": "eod",
   "data_asof": "2026-12-28",
   "market": {
     "regime": {
       "ticker": "1306.T",
-      "close": 412.5,
-      "sma": 405.7,
+      "close": 414.9,
+      "sma": 406.0,
       "sma_days": 200,
       "risk_on": true
     },
     "breadth": {
       "n": 2904,
       "low_sample": false,
-      "above_sma25_pct": 76.5,
-      "above_sma200_pct": 52.0,
-      "avg_ret5_pct": 446951.0
+      "above_sma25_pct": 79.2,
+      "above_sma200_pct": 53.3,
+      "avg_ret5_pct": 472008.72
     },
     "bank_sector": {
       "n": 77,
       "low_sample": false,
-      "above_sma25_pct": 18.2,
-      "above_sma200_pct": 5.2,
-      "avg_ret5_pct": 0.15
+      "above_sma25_pct": 29.9,
+      "above_sma200_pct": 7.8,
+      "avg_ret5_pct": 1.71
     }
   },
   "items": [
@@ -33,7 +33,7 @@
       "kind": "position",
       "sector": "情報・通信業",
       "sector_color": "green",
-      "sector_above_sma25_pct": 80.5,
+      "sector_above_sma25_pct": 86.3,
       "status": "hold",
       "current_price": 524.0,
       "high": 524.0,
@@ -46,29 +46,7 @@
       "source": "history-close",
       "asof": "2026-12-28",
       "last_notified_status": "hold",
-      "last_notified_at": "2026-12-22T15:24:26.834462+09:00",
-      "last_near_date": null
-    },
-    {
-      "code": "3968",
-      "name": "セグエグループ",
-      "kind": "position",
-      "sector": "情報・通信業",
-      "sector_color": "green",
-      "sector_above_sma25_pct": 80.5,
-      "status": "hold",
-      "current_price": 1018.0,
-      "high": 1018.0,
-      "low": 1018.0,
-      "entry_price": 1020,
-      "stop": 970,
-      "take_profit": 1120,
-      "distance_pct": 4.715127701375246,
-      "action": "保有継続",
-      "source": "history-close",
-      "asof": "2026-12-28",
-      "last_notified_status": "hold",
-      "last_notified_at": "2026-12-22T15:24:26.834462+09:00",
+      "last_notified_at": "2026-12-29T11:42:43.582789+09:00",
       "last_near_date": null
     },
     {
@@ -77,26 +55,25 @@
       "kind": "position",
       "sector": "化学",
       "sector_color": "green",
-      "sector_above_sma25_pct": 75.9,
+      "sector_above_sma25_pct": 79.1,
       "status": "hold",
-      "current_price": 745.0,
-      "high": 745.0,
-      "low": 745.0,
+      "current_price": 743.0,
+      "high": 743.0,
+      "low": 743.0,
       "entry_price": 743.7,
       "stop": 715,
       "take_profit": 820,
-      "distance_pct": 4.026845637583892,
+      "distance_pct": 3.768506056527591,
       "action": "保有継続",
       "source": "history-close",
       "asof": "2026-12-28",
       "last_notified_status": "hold",
-      "last_notified_at": "2026-12-22T15:24:26.834462+09:00",
+      "last_notified_at": "2026-12-29T11:42:43.582789+09:00",
       "last_near_date": null
     }
   ],
   "today_actions": [
     "4689 ＬＩＮＥヤフー：保有継続",
-    "3968 セグエグループ：保有継続",
     "4228 積水化成品工業：保有継続"
   ]
 }
