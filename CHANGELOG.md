@@ -8,6 +8,31 @@
 
 ---
 
+## 2026-12-30
+
+### ブリーフィングの候補適格性・現在値RR／飛び乗り警戒の機械判定化と作戦台帳ルールの最新化
+- **commit**: この変更（ブリーフィング候補判定の強化＋台帳ルール整合）
+- **種別**: 運用 / AIブリーフィング / 作戦台帳 / テスト
+- **変更**:
+  1. **[`tools/daily_briefing.py`](tools/daily_briefing.py) に `evaluate_recommendation_candidate()` を新設し、コンテキストとプロンプトを強化**:
+     - `docs/sector_colors.json` の最新業種別25日線上比率・色を直接読み込み、`market.red_sectors` / `market.relevant_sectors` および各候補の `sector_above_sma25_pct` / `sector_color` に反映。
+     - 保有銘柄のセクター構成（`portfolio_state.held_sectors`）を集計し、新規候補（最大5件抽出）ごとに **赤セクター除外・保有セクター重複（`max_per_sector`）・100株予算上限・想定損失枠・決算5営業日前以内・AI警戒（`caution`）** を機械判定して `eligible` / `block_reasons` / `action_hint` を付与。
+     - 現在値ベースの期待リスクリワード（`live_rr`）と推奨入口からの乖離率（`live_dist_from_entry_pct`）を算出し、`live_rr < 1.0` または `+2.0%` 以上上振れ時は `chase_warning=True`（「押し目待ち（成行飛び乗り禁止）」）を立てて自動整列（適格・飛び乗り警戒なし → 適格・押し目待ち → 見送り）。
+     - システムプロンプトに、`eligible=true` 優先・`chase_warning=true` の飛び乗り厳禁・最新セクター数値優先のルールを明記。
+  2. **[`docs/strategy/active.json`](docs/strategy/active.json) のルールと地合いメモを最新データへ整合**:
+     - 2週間前の固定数値が残っていた `rules`（銀行1.3%・保険0.0%・旧リスクオフ基準）を最新データで判定する原則ルールへ刷新し、同一業種重複禁止と飛び乗り禁止（RR 1.0未満見送り）を明文化。`check_strategy_plan.py --mode eod --force` で `status.json` を整合確認。
+  3. **自動テストと関連資料の更新**:
+     - [`tests/test_daily_briefing.py`](tests/test_daily_briefing.py)（5件）を追加し、計16件の自動テスト PASS を確認。
+     - [`PROJECT_STATUS.md`](PROJECT_STATUS.md)・[`docs/PLAN.md`](docs/PLAN.md) を同時更新。
+- **根拠・検証**:
+  - 2026-12-29夜〜12-30朝のDiscordブリーフィングで、台帳の古い固定ルール（金融見送り）と最新セクター色（保険業100.0%緑・銀行業29.9%赤）の矛盾により、夜（ＮＴＴ）と朝（東京海上）で推奨筆頭が逆転した事象、および急騰後のリスクリワード悪化局面（東京海上597円・RR<1.0）での飛び乗りリスクを構造的に解消するため。
+  - `uv run --offline --no-project --python 3.11 python -m py_compile tools/daily_briefing.py tests/test_daily_briefing.py` 通過、`uv run --offline --no-project --python 3.11 --with numpy --with pandas python -m unittest discover -s tests -v` で 16 tests OK を確認。
+- **影響・ロールバック**:
+  - 既存JSONスキーマ（`active.json`・`recommendations.json`・`strategy_params.json`）の互換性維持。スコア式・パラメータへの影響なし。戻す場合は該当コミットを `git revert`。
+- **関連**: `tools/daily_briefing.py`, `docs/strategy/active.json`, `docs/strategy/status.json`, `tests/test_daily_briefing.py`, `PROJECT_STATUS.md`, `docs/PLAN.md`, `CHANGELOG.md`
+
+---
+
 ## 2026-12-26
 
 ### 市場営業日に応じたDiscord通知の3層ポリシーを一元化（`common/market_calendar.py`）

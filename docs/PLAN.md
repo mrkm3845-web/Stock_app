@@ -2,7 +2,7 @@
 
 - **現在の基準コミット**: `9c73930`（2026-12-15・最小自動テスト追加コミット直前）
 - **現在の実験・仕様基準**: `score_version = v3-research_upside-2026-10-18` / `experiment_id = research_upside_v3_2026-10` / `PROMPT_VERSION = 2026-11-22-1`
-- **現在のテスト基準**: **中核自動テスト 11件 PASS**（`uv run --no-project --python 3.11 --with numpy --with pandas python -m unittest discover -s tests -v`、オフライン時は `--offline` 可）
+- **現在のテスト基準**: **中核自動テスト 16件 PASS**（`uv run --no-project --python 3.11 --with numpy --with pandas python -m unittest discover -s tests -v`、オフライン時は `--offline` 可）
 - **過去の完了ログ**: [`docs/PLAN_ARCHIVE.md`](PLAN_ARCHIVE.md) へ退避済み（通常セッションでは参照不要）
 - **現行仕様の正**: [`PROJECT_STATUS.md`](../PROJECT_STATUS.md)（詳細確認が必要なときだけ参照）
 

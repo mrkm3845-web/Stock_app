@@ -310,12 +310,141 @@ def evaluate_csv_reminder(
     return list(dict.fromkeys(reasons))
 
 
+def evaluate_recommendation_candidate(
+    rec: dict,
+    live_price: float | None,
+    chg_pct: float | None,
+    policy: dict,
+    held_sector_counts: dict[str, int],
+    sector_colors_map: dict[str, dict],
+) -> dict:
+    """AI推奨候補をプロ基準（最新セクター色・重複・予算・リスク・現在値RR・飛び乗り）で評価する。"""
+    sector = str(rec.get("sector") or "").strip()
+    sec_info = sector_colors_map.get(sector) or {}
+    sector_color = sec_info.get("color") or rec.get("sector_color")
+    sector_above_sma25_pct = (
+        sec_info.get("above_sma25_pct")
+        if sec_info.get("above_sma25_pct") is not None
+        else rec.get("sector_above_sma25_pct")
+    )
+
+    hist_price = rec.get("price")
+    px = float(live_price) if live_price is not None else (float(hist_price) if hist_price is not None else None)
+
+    min_lot = int(policy.get("min_lot") or 100)
+    ref_cap = float(policy.get("reference_capital_jpy") or 600000)
+    max_pos_pct = float(policy.get("max_position_pct") or 20)
+    max_budget_jpy = ref_cap * max_pos_pct / 100.0
+    max_per_sector = int(policy.get("max_per_sector") or 1)
+    max_risk_jpy = float(
+        policy.get("max_risk_per_trade_jpy")
+        or policy.get("normal_max_risk_per_trade_jpy")
+        or 5000
+    )
+
+    lot_cost_jpy = round(px * min_lot) if px is not None else None
+    within_budget = bool(lot_cost_jpy is not None and lot_cost_jpy <= max_budget_jpy)
+    sector_conflict = bool(sector and held_sector_counts.get(sector, 0) >= max_per_sector)
+
+    advice = rec.get("advice") or {}
+    entry_price = rec.get("entry_price") if rec.get("entry_price") is not None else advice.get("entry_price")
+    sl_price = rec.get("ai_sl_price") if rec.get("ai_sl_price") is not None else rec.get("sl_price")
+    tp_price = (
+        rec.get("ai_tp_price")
+        if rec.get("ai_tp_price") is not None
+        else (rec.get("resistance") if rec.get("resistance") is not None else rec.get("tp_price"))
+    )
+
+    live_dist_from_entry_pct = None
+    if px is not None and entry_price:
+        live_dist_from_entry_pct = round((px / float(entry_price) - 1.0) * 100.0, 2)
+
+    live_risk_jpy = None
+    live_reward_jpy = None
+    live_rr = None
+    if px is not None and sl_price is not None and float(sl_price) < px:
+        risk_per_share = px - float(sl_price)
+        live_risk_jpy = round(risk_per_share * min_lot)
+        if tp_price is not None:
+            reward_per_share = float(tp_price) - px
+            live_reward_jpy = round(reward_per_share * min_lot)
+            live_rr = round(max(0.0, reward_per_share) / risk_per_share, 2)
+
+    # 現在値でRR<1.0、または推奨入口から+2%以上上に飛んでいる場合は飛び乗り警戒
+    chase_warning = bool(
+        (live_rr is not None and live_rr < 1.0)
+        or (live_dist_from_entry_pct is not None and live_dist_from_entry_pct >= 2.0)
+    )
+    earnings_soon = bool(rec.get("earnings_soon"))
+    verdict = str(rec.get("verdict") or "")
+
+    block_reasons: list[str] = []
+    if sector_color == "red":
+        pct_txt = f"{sector_above_sma25_pct}%" if sector_above_sma25_pct is not None else "-"
+        block_reasons.append(f"赤セクター({sector}:{pct_txt})")
+    if sector_conflict:
+        block_reasons.append(f"保有セクター重複({sector})")
+    if lot_cost_jpy is not None and not within_budget:
+        block_reasons.append(f"100株予算超過({lot_cost_jpy:,}円>{int(max_budget_jpy):,}円)")
+    if earnings_soon:
+        block_reasons.append("決算5営業日前以内")
+    if live_risk_jpy is not None and live_risk_jpy > max_risk_jpy:
+        block_reasons.append(f"想定損失超過({live_risk_jpy:,}円>{int(max_risk_jpy):,}円)")
+    if verdict == "caution":
+        block_reasons.append("AI警戒銘柄(caution)")
+
+    eligible = len(block_reasons) == 0
+    if not eligible:
+        action_hint = "見送り"
+    elif chase_warning:
+        action_hint = "押し目待ち（成行飛び乗り禁止）"
+    else:
+        action_hint = "エントリー候補"
+
+    return {
+        "code": str(rec.get("code") or ""),
+        "name": rec.get("name"),
+        "sector": sector,
+        "sector_color": sector_color,
+        "sector_above_sma25_pct": sector_above_sma25_pct,
+        "verdict": verdict,
+        "score": rec.get("score"),
+        "hist_price": hist_price,
+        "live_price": live_price,
+        "chg_pct": chg_pct,
+        "lot_cost_jpy": lot_cost_jpy,
+        "within_budget": within_budget,
+        "sector_conflict_with_holding": sector_conflict,
+        "entry_price": entry_price,
+        "sl_price": sl_price,
+        "tp_price": tp_price,
+        "resistance": rec.get("resistance"),
+        "atr14": rec.get("atr14"),
+        "overheat_level": rec.get("overheat_level"),
+        "entry_type": rec.get("entry_type"),
+        "live_dist_from_entry_pct": live_dist_from_entry_pct,
+        "live_risk_jpy": live_risk_jpy,
+        "live_reward_jpy": live_reward_jpy,
+        "live_rr": live_rr,
+        "chase_warning": chase_warning,
+        "earnings_date": rec.get("earnings_date"),
+        "earnings_soon": earnings_soon,
+        "eligible": eligible,
+        "action_hint": action_hint,
+        "block_reasons": block_reasons,
+        "entry_strategy": rec.get("entry_strategy"),
+        "news_note": rec.get("news_note"),
+    }
+
+
 def collect_context(slot: str, today: date) -> dict:
     """台帳・推奨・履歴・リアルタイム株価・5分足・セクター・CSV催促を集約する。"""
     plan = csp.load_json(csp.PLAN_PATH, {}) or {}
     status_doc = csp.load_json(csp.STATUS_PATH, {}) or {}
     events_doc = csp.load_json(csp.EVENTS_PATH, {}) or {}
     recs_doc = csp.load_json(ROOT / "docs" / "recommendations.json", {}) or {}
+    sector_colors_doc = csp.load_json(ROOT / "docs" / "sector_colors.json", {}) or {}
+    sector_colors_map = sector_colors_doc.get("colors") or {}
     hist = csp.read_gzip_json(ROOT / "docs" / "history" / "latest.json.gz")
     meta = csp.load_json(ROOT / "docs" / "history" / "meta.json", {}) or {}
     earnings = csp.load_json(ROOT / "docs" / "earnings.json", {}) or {}
@@ -326,7 +455,7 @@ def collect_context(slot: str, today: date) -> dict:
     watchlist = plan.get("watchlist") or []
     avoid_list = [a for a in (plan.get("avoid") or []) if a.get("reentry_condition")]
 
-    # 推奨銘柄から買いやすいレンジ上位を追加
+    # 推奨銘柄から買いやすいレンジ上位を最大5件まで抽出（重複・赤セクターがあっても次点候補まで見渡す）
     rec_candidates = []
     seen_codes = {str(x.get("code")) for x in positions + watchlist + avoid_list if x.get("code")}
     for p in (recs_doc.get("picks_in_range") or []) + (recs_doc.get("picks") or []):
@@ -334,7 +463,7 @@ def collect_context(slot: str, today: date) -> dict:
         if c and c not in seen_codes:
             seen_codes.add(c)
             rec_candidates.append(p)
-        if len(rec_candidates) >= 3:
+        if len(rec_candidates) >= 5:
             break
 
     target_codes = [str(x.get("code")) for x in positions + watchlist if x.get("code")]
@@ -372,8 +501,10 @@ def collect_context(slot: str, today: date) -> dict:
 
     # 保有・監視銘柄の詳細評価
     now_dt = now_jst()
-    near_pct = float((plan.get("policy") or {}).get("near_pct") or 1.0)
+    policy = plan.get("policy") or {}
+    near_pct = float(policy.get("near_pct") or 1.0)
     pos_evals = []
+    held_sector_counts: dict[str, int] = {}
     for item in positions:
         c = str(item.get("code"))
         snap = daily_px.get(csp.ticker(c)) or {}
@@ -385,9 +516,16 @@ def collect_context(slot: str, today: date) -> dict:
             "low": m5.get("day_low") or snap.get("low") or cur or 0,
         }
         st, act, _, _, _ = csp.evaluate_position(item, px_obj, now_dt, near_pct) if cur else ("unknown", "価格未取得", 0, 0, 0)
+        sec = csp.sector_of(hist, c)
+        if sec:
+            held_sector_counts[sec] = held_sector_counts.get(sec, 0) + 1
+        sec_info = sector_colors_map.get(sec or "") or {}
         pos_evals.append({
             "code": c,
             "name": item.get("name"),
+            "sector": sec,
+            "sector_color": sec_info.get("color"),
+            "sector_above_sma25_pct": sec_info.get("above_sma25_pct"),
             "entry_price": item.get("entry_price"),
             "stop": item.get("stop"),
             "take_profit": item.get("take_profit"),
@@ -485,23 +623,55 @@ def collect_context(slot: str, today: date) -> dict:
             "reentry_condition": item.get("reentry_condition"),
         })
 
-    rec_summary = []
-    for p in rec_candidates:
+    rec_summary_raw = []
+    for idx, p in enumerate(rec_candidates):
         c = str(p.get("code"))
         snap = daily_px.get(csp.ticker(c)) or {}
-        rec_summary.append({
-            "code": c,
-            "name": p.get("name"),
-            "sector": p.get("sector"),
-            "sector_color": p.get("sector_color"),
-            "verdict": p.get("verdict"),
-            "score": p.get("score"),
-            "hist_price": p.get("price"),
-            "live_price": snap.get("close"),
-            "chg_pct": snap.get("chg_pct"),
-            "entry_strategy": p.get("entry_strategy"),
-            "news_note": p.get("news_note"),
-        })
+        ev = evaluate_recommendation_candidate(
+            rec=p,
+            live_price=snap.get("close"),
+            chg_pct=snap.get("chg_pct"),
+            policy=policy,
+            held_sector_counts=held_sector_counts,
+            sector_colors_map=sector_colors_map,
+        )
+        rec_summary_raw.append((idx, ev))
+
+    # 優先順位を機械的に整列: 適格かつ飛び乗り警戒なし > 適格(押し目待ち) > 見送り
+    rec_summary_raw.sort(
+        key=lambda x: (
+            0 if (x[1]["eligible"] and not x[1]["chase_warning"]) else (1 if x[1]["eligible"] else 2),
+            x[0],
+        )
+    )
+    rec_summary = [ev for _, ev in rec_summary_raw]
+
+    # 関連セクター・赤セクターの最新サマリ
+    red_sectors = {
+        sec: info.get("above_sma25_pct")
+        for sec, info in sector_colors_map.items()
+        if isinstance(info, dict) and info.get("color") == "red"
+    }
+    relevant_sector_names = {
+        s
+        for s in (
+            [p.get("sector") for p in pos_evals]
+            + [w.get("sector") for w in watch_evals]
+            + [r.get("sector") for r in rec_summary]
+            + ["銀行業", "保険業"]
+        )
+        if s
+    }
+    relevant_sectors = {
+        sec: {
+            "color": sector_colors_map[sec].get("color"),
+            "above_sma25_pct": sector_colors_map[sec].get("above_sma25_pct"),
+        }
+        for sec in sorted(relevant_sector_names)
+        if sec in sector_colors_map
+    }
+    max_positions_now = int(policy.get("max_positions_now") or policy.get("max_positions") or 3)
+    max_positions_remaining = max(0, max_positions_now - len(positions))
 
     csv_reminders = evaluate_csv_reminder(plan, status_doc, events_doc, recs_doc, slot, today, watch_evals)
     plan_valid_until = str(plan.get("valid_until") or "").strip()
@@ -514,13 +684,20 @@ def collect_context(slot: str, today: date) -> dict:
         "data_dates": {
             "recommendations_date": recs_doc.get("date"),
             "history_meta_date": meta.get("date"),
+            "sector_colors_date": sector_colors_doc.get("date"),
             "plan_id": plan.get("plan_id"),
             "plan_data_date": plan.get("data_date"),
             "plan_valid_until": plan_valid_until or None,
             "plan_expired": plan_expired,
             "trade_history_last_date": plan.get("trade_history_last_date"),
         },
-        "policy": plan.get("policy"),
+        "policy": policy,
+        "portfolio_state": {
+            "holding_count": len(positions),
+            "max_positions_now": max_positions_now,
+            "remaining_slots": max_positions_remaining,
+            "held_sectors": held_sector_counts,
+        },
         "rules": plan.get("rules"),
         "market": {
             "1306_T": etf_1306,
@@ -531,6 +708,8 @@ def collect_context(slot: str, today: date) -> dict:
             "USDJPY": usdjpy,
             "breadth_all_prev": breadth_all,
             "breadth_bank_prev": breadth_bank,
+            "red_sectors": red_sectors,
+            "relevant_sectors": relevant_sectors,
             "recs_overall": recs_doc.get("overall"),
         },
         "positions": pos_evals,
@@ -643,8 +822,9 @@ def generate_ai_briefing(ctx: dict) -> tuple[str, str]:
         "**👉 次の行動**\n（1〜2行：具体的な次の1手）\n"
         "4. **本文全体は必ず750文字以内**に収める（スマホでスクロールせず一目で読める長さ）。\n"
         "5. 数字は率(%)・金額(円)・件数を混ぜずに書く。儲かると断定しない。\n"
-        "6. policyにある資金上限・DDブレーキ・決算5日前ルールを必ず尊重する。\n"
-        "7. 入力JSONの事実とWeb検索で確認した最新事実のみを書く。推測で数値を補わない。地合い数値（1306.T・25日線上比率・5日平均など）は常に market の最新値を正とし、台帳の rules 内に書かれた過去の数値と矛盾する場合は market の最新値を優先する（plan_expired が true なら台帳更新の検討も添える）。positions が空（保有ゼロ）で watchlist が triggered（入口到達）になっただけのときは『入口に到達（指値を出していれば約定確認・未発注なら押し目確認）』と書き、勝手に『約定した』と断定しない。"
+        "6. policyにある資金上限・DDブレーキ・決算5日前ルール・同一業種1銘柄上限（max_per_sector）を必ず尊重する。\n"
+        "7. 入力JSONの事実とWeb検索で確認した最新事実のみを書く。推測で数値を補わない。地合い・セクター数値は常に market（red_sectors / relevant_sectors 含む）と top_recommendations の最新値を正とし、台帳の rules 内に過去の数値が残って矛盾する場合は最新値を優先する（plan_expired が true なら台帳更新の検討も添える）。positions が空（保有ゼロ）で watchlist が triggered（入口到達）になっただけのときは『入口に到達（指値を出していれば約定確認・未発注なら押し目確認）』と書き、勝手に『約定した』と断定しない。\n"
+        "8. 新規エントリー候補は top_recommendations のうち eligible=true の銘柄から優先選定し、eligible=false の銘柄（赤セクター・保有セクター重複・予算超過・損失枠超過・決算直前など）は block_reasons を踏まえて原則見送る。また chase_warning=true（現在値ベースの期待リスクリワード live_rr が1.0未満、または推奨入口 entry_price から+2%以上乖離）の銘柄は成行での飛び乗りを厳禁とし、押し目指値（entry_price 付近）での待機または見送りを提案する。"
     )
 
     user_prompt = (
