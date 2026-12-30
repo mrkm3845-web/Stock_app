@@ -47,7 +47,7 @@
             <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">
                 <div>
                     <h1 class="h6 mb-0 text-primary fw-bold"><i class="bi bi-journal-bookmark-fill me-1"></i> スイング・トレードジャーナル</h1>
-                    <small class="text-muted" style="font-size:0.75rem;">14日最適ルール連動 ＆ スマート全期間CSV同期対応</small>
+                    <small class="text-muted" style="font-size:0.75rem;">作戦台帳OCO連動 ＆ 価格帯別ルール・CSV同期対応</small>
                 </div>
                 <div class="d-flex flex-wrap gap-1">
                     <a href="index.html" class="btn btn-outline-primary btn-sm fw-bold"><i class="bi bi-sliders me-1"></i> スクリーナー</a>
@@ -150,7 +150,7 @@
                                     <th>株価 (現/買)</th>
                                     <th>含み損益</th>
                                     <th>目標 (🎯利確 / 🛑逆指値)</th>
-                                    <th>14日期限</th>
+                                    <th>保有期限</th>
                                     <th>直近の勢い</th>
                                     <th>操作</th>
                                 </tr>
@@ -298,14 +298,15 @@
                         <div class="row g-2 mb-2 p-2 bg-light rounded border">
                             <div class="col-6">
                                 <label class="form-label small fw-bold text-danger"><i class="bi bi-bullseye me-1"></i>利確目標 (円)</label>
-                                <input type="number" id="form-target-tp" class="form-control form-control-sm" placeholder="自動: 価格帯別">
+                                <input type="number" step="any" id="form-target-tp" class="form-control form-control-sm" placeholder="自動: 台帳/価格帯別">
                             </div>
                             <div class="col-6">
                                 <label class="form-label small fw-bold text-primary"><i class="bi bi-shield-shaded me-1"></i>逆指値/トレール (円)</label>
-                                <input type="number" id="form-target-sl" class="form-control form-control-sm" placeholder="自動: 価格帯別(ATR)">
+                                <input type="number" step="any" id="form-target-sl" class="form-control form-control-sm" placeholder="自動: 台帳/価格帯別">
                             </div>
+                            <div class="col-12 mt-1" id="form-active-plan-box" style="display:none;"></div>
                             <div class="col-12 mt-1">
-                                <small class="text-muted" style="font-size:0.72rem;">※ 買値に応じ、strategy_params の価格帯別ルール（利確%・ATR損切）で自動設定されます</small>
+                                <small class="text-muted" style="font-size:0.72rem;">※ 作戦台帳の保有銘柄は通知と同じ最新OCOに自動連動します（変更して保存すると手動値を優先）。台帳外は価格帯別ルールで算出されます</small>
                             </div>
                         </div>
 
@@ -316,15 +317,15 @@
                             </div>
                             <div class="col-6">
                                 <label class="form-label small fw-bold">売却株価 (円)</label>
-                                <input type="number" id="form-sell-price" class="form-control form-control-sm">
+                                <input type="number" step="any" id="form-sell-price" class="form-control form-control-sm">
                             </div>
                             <div class="col-12 mt-1">
                                 <label class="form-label small fw-bold">決済理由</label>
                                 <select id="form-exit-reason" class="form-select form-select-sm">
                                     <option value="OPEN">保有中 (未決済)</option>
-                                    <option value="TP_RULE">🎯 ルール利確 (+12%)</option>
-                                    <option value="SL_RULE">🛑 ルール損切 (-5% / -2%)</option>
-                                    <option value="TIME_14">⏳ 14日時間切れ手仕舞い</option>
+                                    <option value="TP_RULE">🎯 ルール利確</option>
+                                    <option value="SL_RULE">🛑 ルール損切</option>
+                                    <option value="TIME_14">⏳ 期限切れ手仕舞い</option>
                                     <option value="MANUAL_PROFIT">⚠️ 裁量・手動利食い/トレール</option>
                                     <option value="MANUAL_LOSS">⚠️ 裁量・手動損切り</option>
                                 </select>
@@ -411,6 +412,8 @@
         let J_PICKS = {};
         let J_META = null;
         let EARNINGS = {};
+        let ACTIVE_POSITIONS_MAP = {};  // 作戦台帳（strategy/active.json）の保有ポジション
+        let ACTIVE_PLAN_META = null;
         let chartInstance = null;
         let dailyChartInstance = null;
 
@@ -423,7 +426,7 @@
             stockModalInstance = new bootstrap.Modal(document.getElementById('stockModal'));
             loadTradesFromStorage();
             loadCash();
-            await Promise.all([loadAIStrategies(), loadParams(), loadPicks(), loadMeta(), loadEarnings()]);
+            await Promise.all([loadAIStrategies(), loadParams(), loadPicks(), loadMeta(), loadEarnings(), loadActivePlan()]);
             await loadLatestPrices();
             renderAll();
             renderRecAlert();
@@ -542,22 +545,87 @@
             catch (e) { EARNINGS = {}; }
         }
 
+        // 作戦台帳（strategy/active.json）を読み込み、通知・今日の作戦と同じ最新OCO/保有期限に連動する
+        async function loadActivePlan() {
+            try {
+                const res = await fetch('strategy/active.json', { cache: 'no-store' });
+                if (!res.ok) { ACTIVE_POSITIONS_MAP = {}; ACTIVE_PLAN_META = null; return; }
+                const d = await res.json();
+                ACTIVE_PLAN_META = d || null;
+                ACTIVE_POSITIONS_MAP = {};
+                (d.positions || []).forEach(p => {
+                    if (p && p.code && (!p.status || p.status === 'hold')) {
+                        ACTIVE_POSITIONS_MAP[String(p.code)] = p;
+                    }
+                });
+            } catch (e) {
+                ACTIVE_POSITIONS_MAP = {};
+                ACTIVE_PLAN_META = null;
+            }
+        }
+
         function tierForPrice(price) {
             const tiers = (PARAMS && PARAMS.price_tiers) || [];
+            if (!tiers.length) return null;
+            if (price < tiers[0].min) return tiers[0];
             for (const t of tiers) { if (price >= t.min && price < t.max) return t; }
-            return tiers.length ? tiers[tiers.length - 1] : null;
+            return tiers[tiers.length - 1];
+        }
+
+        // 小数呼値（例: 176.5円）を丸めずに整形する
+        function fmtPrice(v) {
+            if (v === null || v === undefined || v === "" || isNaN(Number(v))) return "-";
+            const n = Math.round(Number(v) * 10) / 10;
+            return Number.isInteger(n)
+                ? n.toLocaleString()
+                : n.toLocaleString(undefined, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
         }
 
         // 価格帯別ルール（strategy_params.price_tiers）から利確/損切の既定値を算出する
         function ruleTargets(price, atr) {
             const tier = tierForPrice(price);
             const atrMult = (tier && tier.atr_sl_mult) || 2.0;
-            const tpPct = (tier && tier.tp_pct) || 0.12;
-            const slPct = (tier && tier.sl_pct) || 0.05;
+            const tpPct = (tier && tier.tp_pct) || 0.15;
+            const slPct = (tier && tier.sl_pct) || 0.07;
             return {
                 tp: Math.round(price * (1 + tpPct)),
                 sl: atr ? Math.round(price - atrMult * atr) : Math.round(price * (1 - slPct)),
-                maxHoldDays: (tier && tier.max_hold_days) || 14,
+                maxHoldDays: (tier && tier.max_hold_days) || 20,
+            };
+        }
+
+        // 保有ポジションのOCO・最大保有期限を解決する（方針1: 台帳優先、手動編集フラグがある場合のみ手動優先）
+        function resolvePositionPlan(t, stock) {
+            const activePos = ACTIVE_POSITIONS_MAP[String(t.code)] || null;
+            const rt = ruleTargets(t.buy_price, stock && stock.atr14 ? stock.atr14 : null);
+            const hasActiveTp = activePos && activePos.take_profit !== null && activePos.take_profit !== undefined;
+            const hasActiveSl = activePos && activePos.stop !== null && activePos.stop !== undefined;
+
+            let tp = rt.tp;
+            let sl = rt.sl;
+            let source = "rule";
+
+            if (t.oco_manual === true && (t.target_tp !== null && t.target_tp !== undefined || t.target_sl !== null && t.target_sl !== undefined)) {
+                tp = (t.target_tp !== null && t.target_tp !== undefined) ? Number(t.target_tp) : (hasActiveTp ? Number(activePos.take_profit) : rt.tp);
+                sl = (t.target_sl !== null && t.target_sl !== undefined) ? Number(t.target_sl) : (hasActiveSl ? Number(activePos.stop) : rt.sl);
+                source = "manual";
+            } else if (hasActiveTp || hasActiveSl) {
+                tp = hasActiveTp ? Number(activePos.take_profit) : (t.target_tp ? Number(t.target_tp) : rt.tp);
+                sl = hasActiveSl ? Number(activePos.stop) : (t.target_sl ? Number(t.target_sl) : rt.sl);
+                source = "active";
+            } else {
+                tp = t.target_tp ? Number(t.target_tp) : rt.tp;
+                sl = t.target_sl ? Number(t.target_sl) : rt.sl;
+                source = "rule";
+            }
+
+            return {
+                tp,
+                sl,
+                source,
+                activePos,
+                maxHoldUntil: activePos && activePos.max_hold_until ? activePos.max_hold_until : null,
+                maxHoldDays: rt.maxHoldDays,
             };
         }
 
@@ -1022,13 +1090,9 @@
                 const plClass = plAmount >= 0 ? "text-danger fw-bold" : "text-primary fw-bold";
                 const plSign = plAmount >= 0 ? "+" : "";
 
-                let defTpPct = 0.12;
-                let defSlPct = t.buy_price > 3000 ? 0.02 : 0.05;
-
-                const defaultTp = Math.round(t.buy_price * (1 + defTpPct));
-                const defaultSl = Math.round(t.buy_price * (1 - defSlPct));
-                const tpPrice = Math.round(t.target_tp || defaultTp);
-                const slPrice = Math.round(t.target_sl || defaultSl);
+                const plan = resolvePositionPlan(t, stock);
+                const tpPrice = plan.tp;
+                const slPrice = plan.sl;
 
                 // ★ 買値からの目標％を算出
                 const tpPctFromBuy = (((tpPrice - t.buy_price) / t.buy_price) * 100).toFixed(1);
@@ -1036,16 +1100,45 @@
                 const tpPctSign = tpPctFromBuy >= 0 ? "+" : "";
                 const slPctSign = slPctFromBuy >= 0 ? "+" : "";
 
-                // 現在値からの残り値幅
-                const tpDiff = Math.max(0, tpPrice - Math.round(currentPrice));
-                const slDiff = Math.max(0, Math.round(currentPrice) - slPrice);
+                // 現在値からの残り値幅（小数呼値対応）
+                const tpDiff = Math.max(0, Math.round((tpPrice - currentPrice) * 10) / 10);
+                const slDiff = Math.max(0, Math.round((currentPrice - slPrice) * 10) / 10);
 
                 const isTrailed = slPrice >= t.buy_price;
                 const slBadge = isTrailed ? `<span class="badge bg-danger py-0" style="font-size:0.65rem;">🛡️確約</span>` : '';
+                const sourceBadge = plan.source === "active"
+                    ? `<span class="badge bg-info-subtle text-dark border py-0 ms-1" style="font-size:0.62rem;" title="作戦台帳（通知）の最新OCOに連動">台帳</span>`
+                    : (plan.source === "manual"
+                        ? `<span class="badge bg-warning-subtle text-dark border py-0 ms-1" style="font-size:0.62rem;" title="手動設定のOCOを優先表示中">手動</span>`
+                        : '');
 
-                let alertBadge = `<span class="badge badge-alert-normal py-1">⏳ ${holdBusinessDays} / 14日</span>`;
-                if (holdBusinessDays >= 14) alertBadge = `<span class="badge badge-alert-danger py-1">🚨 ${holdBusinessDays}日目 (時間切れ手仕舞い)</span>`;
-                else if (holdBusinessDays >= 11) alertBadge = `<span class="badge badge-alert-warning py-1">⚠️ ${holdBusinessDays}日目 (期限間近)</span>`;
+                let alertBadge = "";
+                if (plan.maxHoldUntil) {
+                    const todayStart = new Date(today.getFullYear(), today.getMonth(), today.getDate());
+                    const [hy, hm, hd] = plan.maxHoldUntil.split('-').map(Number);
+                    const holdUntilDt = new Date(hy, hm - 1, hd);
+                    const remainDays = Math.round((holdUntilDt - todayStart) / (1000 * 60 * 60 * 24));
+                    const mmdd = `${String(hm).padStart(2, '0')}/${String(hd).padStart(2, '0')}`;
+                    const tip = `作戦台帳の最大保有期限: ${plan.maxHoldUntil}（保有${holdBusinessDays}営業日）`;
+                    if (remainDays <= 0) {
+                        alertBadge = `<span class="badge badge-alert-danger py-1" title="${tip}">🚨 期限到来 (${mmdd})</span>`;
+                    } else if (remainDays <= 3) {
+                        alertBadge = `<span class="badge badge-alert-warning py-1" title="${tip}">⚠️ 〜${mmdd} (あと${remainDays}日)</span>`;
+                    } else {
+                        alertBadge = `<span class="badge badge-alert-normal py-1" title="${tip}">⏳ 〜${mmdd} (あと${remainDays}日)</span>`;
+                    }
+                } else {
+                    const maxHold = plan.maxHoldDays || 20;
+                    const warnDays = Math.max(1, maxHold - 3);
+                    const tip = `価格帯別ルール（最大${maxHold}営業日）`;
+                    if (holdBusinessDays >= maxHold) {
+                        alertBadge = `<span class="badge badge-alert-danger py-1" title="${tip}">🚨 ${holdBusinessDays} / ${maxHold}日 (期限切れ)</span>`;
+                    } else if (holdBusinessDays >= warnDays) {
+                        alertBadge = `<span class="badge badge-alert-warning py-1" title="${tip}">⚠️ ${holdBusinessDays} / ${maxHold}日 (期限間近)</span>`;
+                    } else {
+                        alertBadge = `<span class="badge badge-alert-normal py-1" title="${tip}">⏳ ${holdBusinessDays} / ${maxHold}日</span>`;
+                    }
+                }
 
                 let volBadge = `<span class="badge bg-light text-dark border">-</span>`;
                 if (stock.val_ratio_5d !== undefined && stock.val_ratio_5d !== null) {
@@ -1083,15 +1176,16 @@
                     </td>
                     <td class="text-start" style="font-size:0.75rem; line-height: 1.3;">
                         <div>
-                            <strong class="text-danger">🎯 ¥${Number(tpPrice).toLocaleString()}</strong>
+                            <strong class="text-danger">🎯 ¥${fmtPrice(tpPrice)}</strong>
                             <span class="text-danger fw-bold" style="font-size:0.72rem;">(${tpPctSign}${tpPctFromBuy}%)</span>
-                            <small class="text-muted">(+¥${tpDiff})</small>
+                            <small class="text-muted">(+¥${fmtPrice(tpDiff)})</small>
+                            ${sourceBadge}
                         </div>
                         <div>
-                            <strong class="${isTrailed ? 'text-danger' : 'text-primary'}">🛑 ¥${Number(slPrice).toLocaleString()}</strong>
+                            <strong class="${isTrailed ? 'text-danger' : 'text-primary'}">🛑 ¥${fmtPrice(slPrice)}</strong>
                             <span class="${isTrailed ? 'text-danger' : 'text-primary'} fw-bold" style="font-size:0.72rem;">(${slPctSign}${slPctFromBuy}%)</span>
                             ${slBadge}
-                            <small class="text-muted">(-¥${slDiff})</small>
+                            <small class="text-muted">(-¥${fmtPrice(slDiff)})</small>
                         </div>
                     </td>
                     <td>
@@ -1129,11 +1223,11 @@
                 const plSign = plAmount >= 0 ? "+" : "";
 
                 const reasonLabelMap = {
-                    "TP_RULE": "<span class='badge bg-danger p-1 py-0'>🎯利確(+12%)</span>",
+                    "TP_RULE": "<span class='badge bg-danger p-1 py-0'>🎯ルール利確</span>",
                     "TP_15": "<span class='badge bg-danger p-1 py-0'>🎯利確</span>",
                     "SL_RULE": "<span class='badge bg-primary p-1 py-0'>🛑ルール損切</span>",
                     "SL_7": "<span class='badge bg-primary p-1 py-0'>🛑損切</span>",
-                    "TIME_14": "<span class='badge bg-secondary p-1 py-0'>⏳14日期限</span>",
+                    "TIME_14": "<span class='badge bg-secondary p-1 py-0'>⏳期限手仕舞い</span>",
                     "TIME_20": "<span class='badge bg-secondary p-1 py-0'>⏳期限手仕舞い</span>",
                     "MANUAL_PROFIT": "<span class='badge bg-warning text-dark p-1 py-0'>⚠️手動利食い</span>",
                     "MANUAL_LOSS": "<span class='badge bg-dark p-1 py-0'>⚠️手動損切</span>"
@@ -1277,7 +1371,7 @@
             const gcGroups = { "初動 (0~1日GC)": [], "追随 (2~3日GC)": [], "出遅れ (4日以上/なし)": [] };
             const volGroups = { "🔥 特大急増 (4.0倍以上)": [], "⚡ 急増 (2.0~4.0倍)": [], "通常 (<2.0倍)": [] };
             const priceGroups = { "①低位 (~1,000円)": [], "🏆②中低位 (1,000~3,000円)": [], "③中高位 (3,000~6,000円)": [], "⚠️④値がさ (6,000円~)": [] };
-            const reasonGroups = { "🎯 ルール利確": [], "🛑 ルール損切": [], "⏳ 14日期限": [], "⚠️ 裁量/トレール": [] };
+            const reasonGroups = { "🎯 ルール利確": [], "🛑 ルール損切": [], "⏳ 期限手仕舞い": [], "⚠️ 裁量/トレール": [] };
 
             closed.forEach(t => {
                 const pl = (t.sell_price - t.buy_price) * t.qty;
@@ -1300,7 +1394,7 @@
 
                 if (t.exit_reason === "TP_RULE" || t.exit_reason === "TP_15") reasonGroups["🎯 ルール利確"].push(pl);
                 else if (t.exit_reason === "SL_RULE" || t.exit_reason === "SL_7") reasonGroups["🛑 ルール損切"].push(pl);
-                else if (t.exit_reason === "TIME_14" || t.exit_reason === "TIME_20") reasonGroups["⏳ 14日期限"].push(pl);
+                else if (t.exit_reason === "TIME_14" || t.exit_reason === "TIME_20") reasonGroups["⏳ 期限手仕舞い"].push(pl);
                 else reasonGroups["⚠️ 裁量/トレール"].push(pl);
             });
 
@@ -1334,7 +1428,20 @@
             document.getElementById("tradeForm").reset();
             document.getElementById("tradeModalTitle").textContent = "取引の新規登録";
             document.getElementById("form-buy-date").value = new Date().toISOString().substring(0, 10);
+            const box = document.getElementById("form-active-plan-box");
+            if (box) { box.style.display = "none"; box.innerHTML = ""; }
             tradeModalInstance.show();
+        }
+
+        function resetOcoToActivePlan(code) {
+            const p = ACTIVE_POSITIONS_MAP[String(code)];
+            if (!p) return;
+            if (p.take_profit !== null && p.take_profit !== undefined) {
+                document.getElementById("form-target-tp").value = p.take_profit;
+            }
+            if (p.stop !== null && p.stop !== undefined) {
+                document.getElementById("form-target-sl").value = p.stop;
+            }
         }
 
         function openEditModal(id) {
@@ -1348,12 +1455,29 @@
             document.getElementById("form-qty").value = t.qty;
 
             const s = LATEST_STOCKS_MAP[t.code];
-            const rt = ruleTargets(t.buy_price, s ? s.atr14 : null);
-            const defTp = rt.tp;
-            const defSl = rt.sl;
+            const plan = resolvePositionPlan(t, s);
 
-            document.getElementById("form-target-tp").value = t.target_tp ? Math.round(t.target_tp) : defTp;
-            document.getElementById("form-target-sl").value = t.target_sl ? Math.round(t.target_sl) : defSl;
+            document.getElementById("form-target-tp").value = plan.tp;
+            document.getElementById("form-target-sl").value = plan.sl;
+
+            const box = document.getElementById("form-active-plan-box");
+            if (box) {
+                if (plan.activePos) {
+                    const p = plan.activePos;
+                    const holdText = p.max_hold_until ? ` / 期限 ${p.max_hold_until}` : '';
+                    const stateBadge = plan.source === 'manual'
+                        ? `<span class="badge bg-warning text-dark me-1">現在: 手動優先</span>`
+                        : `<span class="badge bg-info text-dark me-1">現在: 台帳連動</span>`;
+                    box.innerHTML = `<div class="d-flex flex-wrap align-items-center justify-content-between gap-1 p-1 px-2 bg-white rounded border" style="font-size:0.72rem;">
+                        <div>${stateBadge}台帳最新: 利確 <strong>¥${fmtPrice(p.take_profit)}</strong> / 損切 <strong>¥${fmtPrice(p.stop)}</strong>${holdText}</div>
+                        <button type="button" class="btn btn-outline-info btn-sm py-0 px-2" style="font-size:0.7rem;" onclick="resetOcoToActivePlan('${esc(t.code)}')">台帳値に戻す</button>
+                    </div>`;
+                    box.style.display = "block";
+                } else {
+                    box.style.display = "none";
+                    box.innerHTML = "";
+                }
+            }
 
             document.getElementById("form-sell-date").value = t.sell_date || "";
             document.getElementById("form-sell-price").value = t.sell_price || "";
@@ -1417,12 +1541,24 @@
                 return;
             }
 
+            const activePos = ACTIVE_POSITIONS_MAP[String(code)] || null;
+            let ocoManual = false;
+            if (activePos) {
+                const tpDiff = (targetTp !== null && activePos.take_profit !== null && activePos.take_profit !== undefined)
+                    ? Math.abs(targetTp - Number(activePos.take_profit)) > 1e-6 : false;
+                const slDiff = (targetSl !== null && activePos.stop !== null && activePos.stop !== undefined)
+                    ? Math.abs(targetSl - Number(activePos.stop)) > 1e-6 : false;
+                ocoManual = tpDiff || slDiff;
+            } else {
+                ocoManual = (targetTp !== null || targetSl !== null);
+            }
+
             if (id) {
                 const target = TRADES.find(t => t.id === id);
                 if (target) {
                     Object.assign(target, { 
                         code, name, buy_date: buyDate, buy_price: buyPrice, qty, 
-                        target_tp: targetTp, target_sl: targetSl,
+                        target_tp: targetTp, target_sl: targetSl, oco_manual: ocoManual,
                         sell_date: sellDate, sell_price: sellPrice, exit_reason: exitReason, entry_state: entryState, memo 
                     });
                 }
@@ -1430,7 +1566,7 @@
                 TRADES.push({
                     id: "manual_" + Date.now(),
                     code, name, buy_date: buyDate, buy_price: buyPrice, qty,
-                    target_tp: targetTp, target_sl: targetSl,
+                    target_tp: targetTp, target_sl: targetSl, oco_manual: ocoManual,
                     sell_date: sellDate, sell_price: sellPrice, exit_reason: exitReason,
                     entry_state: entryState, memo, is_deleted: false
                 });
@@ -1664,7 +1800,10 @@
                         if (buy.remainingQty > 0) {
                             const stock = LATEST_STOCKS_MAP[code] || {};
                             const entryState = (stock.gc_days !== null && stock.gc_days !== undefined) ? `${stock.gc_days === 0 ? '当日GC' : stock.gc_days + '日前GC'} / 出来高${stock.val_ratio_5d||1.0}倍` : "-";
+                            const activePos = ACTIVE_POSITIONS_MAP[String(code)] || null;
                             const rt = ruleTargets(buy.price, stock.atr14 || null);
+                            const initTp = (activePos && activePos.take_profit !== null && activePos.take_profit !== undefined) ? Number(activePos.take_profit) : rt.tp;
+                            const initSl = (activePos && activePos.stop !== null && activePos.stop !== undefined) ? Number(activePos.stop) : rt.sl;
 
                             newTrades.push({
                                 id: `csv_open_${buy.date}_${code}_${buy.remainingQty}_${buy.price}`,
@@ -1673,8 +1812,9 @@
                                 buy_date: buy.date,
                                 buy_price: buy.price,
                                 qty: buy.remainingQty,
-                                target_tp: rt.tp,
-                                target_sl: rt.sl,
+                                target_tp: initTp,
+                                target_sl: initSl,
+                                oco_manual: false,
                                 sell_date: "",
                                 sell_price: null,
                                 exit_reason: "OPEN",
@@ -1718,6 +1858,7 @@
                         entry_state: (t.entry_state && t.entry_state !== "-") ? t.entry_state : "",
                         target_sl: t.target_sl,
                         target_tp: t.target_tp,
+                        oco_manual: !!t.oco_manual,
                         exit_reason: (t.exit_reason && t.exit_reason !== "OPEN" && !t.exit_reason.startsWith("TP_") && !t.exit_reason.startsWith("SL_")) ? t.exit_reason : "",
                         is_deleted: !!t.is_deleted,
                         name: t.name
@@ -1734,8 +1875,11 @@
                             inheritedMemoCount++;
                         }
                         if (edit.entry_state) nt.entry_state = edit.entry_state;
-                        if (edit.target_sl !== null && edit.target_sl !== undefined) nt.target_sl = edit.target_sl;
-                        if (edit.target_tp !== null && edit.target_tp !== undefined) nt.target_tp = edit.target_tp;
+                        if (edit.oco_manual) {
+                            if (edit.target_sl !== null && edit.target_sl !== undefined) nt.target_sl = edit.target_sl;
+                            if (edit.target_tp !== null && edit.target_tp !== undefined) nt.target_tp = edit.target_tp;
+                            nt.oco_manual = true;
+                        }
                         if (edit.exit_reason) nt.exit_reason = edit.exit_reason;
                         if (edit.is_deleted) nt.is_deleted = true;
                         if (edit.name && !nt.name) nt.name = edit.name;
