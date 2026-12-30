@@ -1,29 +1,29 @@
 {
   "plan_id": "2026-12-14-0622",
-  "checked_at": "2026-12-30T14:34:41.357580+09:00",
+  "checked_at": "2026-12-30T14:59:55.059799+09:00",
   "source": "eod",
-  "data_asof": "2026-12-29T00:00:00",
+  "data_asof": "2026-12-29",
   "market": {
     "regime": {
       "ticker": "1306.T",
-      "close": 417.5,
-      "sma": 406.0,
+      "close": 418.1,
+      "sma": 406.2,
       "sma_days": 200,
       "risk_on": true
     },
     "breadth": {
-      "n": 2907,
+      "n": 2895,
       "low_sample": false,
-      "above_sma25_pct": 81.8,
-      "above_sma200_pct": 54.7,
-      "avg_ret5_pct": 471522.35
+      "above_sma25_pct": 83.4,
+      "above_sma200_pct": 55.7,
+      "avg_ret5_pct": 473476.96
     },
     "bank_sector": {
       "n": 77,
       "low_sample": false,
-      "above_sma25_pct": 48.1,
+      "above_sma25_pct": 35.1,
       "above_sma200_pct": 7.8,
-      "avg_ret5_pct": 2.93
+      "avg_ret5_pct": 2.94
     }
   },
   "items": [
@@ -33,20 +33,20 @@
       "kind": "position",
       "sector": "情報・通信業",
       "sector_color": "green",
-      "sector_above_sma25_pct": 88.2,
+      "sector_above_sma25_pct": 88.4,
       "status": "hold",
-      "current_price": 523.2,
-      "high": 527.3,
-      "low": 520.8,
+      "current_price": 527.0,
+      "high": 527.0,
+      "low": 527.0,
       "entry_price": 515.8,
       "stop": 498,
       "take_profit": 560,
-      "distance_pct": 4.81651598223961,
+      "distance_pct": 5.502846299810247,
       "action": "保有継続",
-      "source": "yfinance-1d",
-      "asof": "2026-12-29T00:00:00",
+      "source": "history-close",
+      "asof": "2026-12-29",
       "last_notified_status": "hold",
-      "last_notified_at": "2026-12-30T14:34:41.357580+09:00",
+      "last_notified_at": "2026-12-30T14:59:55.059799+09:00",
       "last_near_date": null
     },
     {
@@ -55,25 +55,48 @@
       "kind": "position",
       "sector": "化学",
       "sector_color": "green",
-      "sector_above_sma25_pct": 82.8,
+      "sector_above_sma25_pct": 82.2,
       "status": "hold",
-      "current_price": 746.0,
-      "high": 754.0,
-      "low": 735.0,
+      "current_price": 752.0,
+      "high": 752.0,
+      "low": 752.0,
       "entry_price": 743.7,
       "stop": 715,
       "take_profit": 820,
-      "distance_pct": 4.1554959785522785,
+      "distance_pct": 4.920212765957447,
       "action": "保有継続",
-      "source": "yfinance-1d",
-      "asof": "2026-12-29T00:00:00",
+      "source": "history-close",
+      "asof": "2026-12-29",
       "last_notified_status": "hold",
-      "last_notified_at": "2026-12-30T14:34:41.357580+09:00",
+      "last_notified_at": "2026-12-30T14:59:55.059799+09:00",
+      "last_near_date": null
+    },
+    {
+      "code": "9432",
+      "name": "ＮＴＴ",
+      "kind": "position",
+      "sector": "情報・通信業",
+      "sector_color": "green",
+      "sector_above_sma25_pct": 88.4,
+      "status": "hold",
+      "current_price": 186.0,
+      "high": 186.0,
+      "low": 186.0,
+      "entry_price": 187.2,
+      "stop": 176.5,
+      "take_profit": 212,
+      "distance_pct": 5.10752688172043,
+      "action": "保有継続",
+      "source": "history-close",
+      "asof": "2026-12-29",
+      "last_notified_status": "hold",
+      "last_notified_at": "2026-12-30T14:59:55.059799+09:00",
       "last_near_date": null
     }
   ],
   "today_actions": [
     "4689 ＬＩＮＥヤフー：保有継続",
-    "4228 積水化成品工業：保有継続"
+    "4228 積水化成品工業：保有継続",
+    "9432 ＮＴＴ：保有継続"
   ]
 }
