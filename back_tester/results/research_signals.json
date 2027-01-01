@@ -1,1298 +1,1298 @@
 {
-  "generated_at": "2026-12-26T17:38:34",
-  "walk_end": "2026-11-30",
+  "generated_at": "2027-01-01T19:43:06",
+  "walk_end": "2026-12-31",
   "n_quantiles": 10,
   "hold_days": 5,
   "candidates": [
     {
       "signal": "現行スコア(score)",
-      "top_bottom_spread_pct": 0.315,
-      "spearman": 0.794,
-      "positive_fold_ratio": 0.6,
+      "top_bottom_spread_pct": 0.299,
+      "spearman": 0.782,
+      "positive_fold_ratio": 0.562,
       "per_quantile": [
         {
           "quantile": 0,
-          "count": 123705,
-          "mean_pct": -0.13,
-          "hit_rate": 45.57
+          "count": 129627,
+          "mean_pct": -0.174,
+          "hit_rate": 45.08
         },
         {
           "quantile": 1,
-          "count": 123232,
-          "mean_pct": -0.029,
-          "hit_rate": 47.36
+          "count": 129114,
+          "mean_pct": -0.061,
+          "hit_rate": 47.0
         },
         {
           "quantile": 2,
-          "count": 123348,
-          "mean_pct": 0.045,
-          "hit_rate": 48.16
+          "count": 129226,
+          "mean_pct": 0.015,
+          "hit_rate": 47.91
         },
         {
           "quantile": 3,
-          "count": 123229,
-          "mean_pct": 0.069,
-          "hit_rate": 48.88
+          "count": 129142,
+          "mean_pct": 0.039,
+          "hit_rate": 48.6
         },
         {
           "quantile": 4,
-          "count": 123139,
-          "mean_pct": 0.102,
-          "hit_rate": 49.39
+          "count": 129038,
+          "mean_pct": 0.078,
+          "hit_rate": 49.13
         },
         {
           "quantile": 5,
-          "count": 123445,
-          "mean_pct": 0.058,
-          "hit_rate": 49.01
+          "count": 129306,
+          "mean_pct": 0.04,
+          "hit_rate": 48.77
         },
         {
           "quantile": 6,
-          "count": 123317,
-          "mean_pct": 0.078,
-          "hit_rate": 48.97
+          "count": 129252,
+          "mean_pct": 0.052,
+          "hit_rate": 48.78
         },
         {
           "quantile": 7,
-          "count": 123260,
-          "mean_pct": 0.118,
-          "hit_rate": 49.47
+          "count": 129116,
+          "mean_pct": 0.081,
+          "hit_rate": 49.23
         },
         {
           "quantile": 8,
-          "count": 123320,
-          "mean_pct": 0.065,
-          "hit_rate": 48.95
+          "count": 129224,
+          "mean_pct": 0.025,
+          "hit_rate": 48.67
         },
         {
           "quantile": 9,
-          "count": 122875,
-          "mean_pct": 0.185,
-          "hit_rate": 48.82
+          "count": 128754,
+          "mean_pct": 0.125,
+          "hit_rate": 48.7
         }
       ]
     },
     {
       "signal": "sma200_slope(200日線傾き)",
-      "top_bottom_spread_pct": 0.298,
-      "spearman": 0.879,
-      "positive_fold_ratio": 0.467,
+      "top_bottom_spread_pct": 0.234,
+      "spearman": 0.733,
+      "positive_fold_ratio": 0.438,
       "per_quantile": [
         {
           "quantile": 0,
-          "count": 123607,
-          "mean_pct": -0.171,
-          "hit_rate": 45.89
+          "count": 129528,
+          "mean_pct": -0.19,
+          "hit_rate": 45.71
         },
         {
           "quantile": 1,
-          "count": 123149,
-          "mean_pct": -0.069,
-          "hit_rate": 47.45
+          "count": 129017,
+          "mean_pct": -0.079,
+          "hit_rate": 47.28
         },
         {
           "quantile": 2,
-          "count": 123261,
-          "mean_pct": 0.078,
-          "hit_rate": 48.39
+          "count": 129150,
+          "mean_pct": 0.046,
+          "hit_rate": 48.01
         },
         {
           "quantile": 3,
-          "count": 123133,
-          "mean_pct": 0.055,
-          "hit_rate": 48.61
+          "count": 129038,
+          "mean_pct": 0.029,
+          "hit_rate": 48.29
         },
         {
           "quantile": 4,
-          "count": 123070,
-          "mean_pct": 0.04,
-          "hit_rate": 48.84
+          "count": 128962,
+          "mean_pct": 0.019,
+          "hit_rate": 48.58
         },
         {
           "quantile": 5,
-          "count": 123351,
-          "mean_pct": 0.058,
-          "hit_rate": 49.15
+          "count": 129212,
+          "mean_pct": 0.025,
+          "hit_rate": 48.82
         },
         {
           "quantile": 6,
-          "count": 123227,
-          "mean_pct": 0.119,
-          "hit_rate": 49.43
+          "count": 129142,
+          "mean_pct": 0.087,
+          "hit_rate": 49.12
         },
         {
           "quantile": 7,
-          "count": 123167,
-          "mean_pct": 0.133,
-          "hit_rate": 49.47
+          "count": 129046,
+          "mean_pct": 0.097,
+          "hit_rate": 49.2
         },
         {
           "quantile": 8,
-          "count": 123243,
-          "mean_pct": 0.187,
-          "hit_rate": 49.41
+          "count": 129121,
+          "mean_pct": 0.142,
+          "hit_rate": 49.13
         },
         {
           "quantile": 9,
-          "count": 122796,
-          "mean_pct": 0.127,
-          "hit_rate": 47.93
+          "count": 128651,
+          "mean_pct": 0.044,
+          "hit_rate": 47.72
         }
       ]
     },
     {
       "signal": "pos_52w(52週高値位置)",
-      "top_bottom_spread_pct": 0.162,
+      "top_bottom_spread_pct": 0.223,
       "spearman": 0.479,
-      "positive_fold_ratio": 0.667,
+      "positive_fold_ratio": 0.688,
       "per_quantile": [
         {
           "quantile": 0,
-          "count": 123705,
-          "mean_pct": -0.174,
-          "hit_rate": 44.64
+          "count": 129627,
+          "mean_pct": -0.257,
+          "hit_rate": 44.23
         },
         {
           "quantile": 1,
-          "count": 123232,
-          "mean_pct": -0.056,
-          "hit_rate": 47.1
+          "count": 129114,
+          "mean_pct": -0.101,
+          "hit_rate": 46.8
         },
         {
           "quantile": 2,
-          "count": 123348,
-          "mean_pct": 0.062,
-          "hit_rate": 48.21
-        },
-        {
-          "quantile": 3,
-          "count": 123229,
-          "mean_pct": 0.097,
-          "hit_rate": 48.89
-        },
-        {
-          "quantile": 4,
-          "count": 123139,
-          "mean_pct": 0.128,
-          "hit_rate": 49.57
-        },
-        {
-          "quantile": 5,
-          "count": 123445,
-          "mean_pct": 0.134,
-          "hit_rate": 49.61
-        },
-        {
-          "quantile": 6,
-          "count": 123317,
-          "mean_pct": 0.15,
-          "hit_rate": 49.98
-        },
-        {
-          "quantile": 7,
-          "count": 123260,
-          "mean_pct": 0.161,
-          "hit_rate": 49.63
-        },
-        {
-          "quantile": 8,
-          "count": 123320,
-          "mean_pct": 0.07,
-          "hit_rate": 49.0
-        },
-        {
-          "quantile": 9,
-          "count": 122875,
-          "mean_pct": -0.012,
-          "hit_rate": 47.96
-        }
-      ]
-    },
-    {
-      "signal": "dist_sma200(200日線乖離)",
-      "top_bottom_spread_pct": 0.111,
-      "spearman": 0.527,
-      "positive_fold_ratio": 0.533,
-      "per_quantile": [
-        {
-          "quantile": 0,
-          "count": 123703,
-          "mean_pct": -0.125,
-          "hit_rate": 46.38
-        },
-        {
-          "quantile": 1,
-          "count": 123227,
-          "mean_pct": -0.002,
-          "hit_rate": 48.12
-        },
-        {
-          "quantile": 2,
-          "count": 123347,
+          "count": 129226,
           "mean_pct": 0.034,
-          "hit_rate": 48.59
+          "hit_rate": 47.98
         },
         {
           "quantile": 3,
-          "count": 123222,
-          "mean_pct": 0.075,
-          "hit_rate": 48.71
-        },
-        {
-          "quantile": 4,
-          "count": 123136,
-          "mean_pct": 0.109,
-          "hit_rate": 49.17
-        },
-        {
-          "quantile": 5,
-          "count": 123435,
-          "mean_pct": 0.109,
-          "hit_rate": 49.4
-        },
-        {
-          "quantile": 6,
-          "count": 123312,
-          "mean_pct": 0.121,
-          "hit_rate": 49.62
-        },
-        {
-          "quantile": 7,
-          "count": 123257,
-          "mean_pct": 0.145,
-          "hit_rate": 49.19
-        },
-        {
-          "quantile": 8,
-          "count": 123317,
-          "mean_pct": 0.109,
-          "hit_rate": 48.61
-        },
-        {
-          "quantile": 9,
-          "count": 122872,
-          "mean_pct": -0.014,
-          "hit_rate": 46.78
-        }
-      ]
-    },
-    {
-      "signal": "log_avg_val(流動性)",
-      "top_bottom_spread_pct": 0.104,
-      "spearman": 0.345,
-      "positive_fold_ratio": 0.467,
-      "per_quantile": [
-        {
-          "quantile": 0,
-          "count": 123705,
-          "mean_pct": 0.035,
-          "hit_rate": 46.31
-        },
-        {
-          "quantile": 1,
-          "count": 123232,
-          "mean_pct": 0.051,
-          "hit_rate": 47.19
-        },
-        {
-          "quantile": 2,
-          "count": 123348,
-          "mean_pct": 0.049,
-          "hit_rate": 47.59
-        },
-        {
-          "quantile": 3,
-          "count": 123229,
+          "count": 129142,
           "mean_pct": 0.067,
-          "hit_rate": 48.5
+          "hit_rate": 48.63
         },
         {
           "quantile": 4,
-          "count": 123139,
-          "mean_pct": 0.023,
-          "hit_rate": 48.76
+          "count": 129038,
+          "mean_pct": 0.103,
+          "hit_rate": 49.29
         },
         {
           "quantile": 5,
-          "count": 123445,
-          "mean_pct": 0.052,
-          "hit_rate": 49.27
+          "count": 129306,
+          "mean_pct": 0.108,
+          "hit_rate": 49.36
         },
         {
           "quantile": 6,
-          "count": 123317,
-          "mean_pct": 0.034,
-          "hit_rate": 48.96
+          "count": 129252,
+          "mean_pct": 0.126,
+          "hit_rate": 49.76
         },
         {
           "quantile": 7,
-          "count": 123260,
-          "mean_pct": 0.072,
-          "hit_rate": 49.45
+          "count": 129116,
+          "mean_pct": 0.132,
+          "hit_rate": 49.34
         },
         {
           "quantile": 8,
-          "count": 123320,
-          "mean_pct": 0.037,
-          "hit_rate": 48.7
+          "count": 129224,
+          "mean_pct": 0.043,
+          "hit_rate": 48.74
         },
         {
           "quantile": 9,
-          "count": 122875,
-          "mean_pct": 0.139,
-          "hit_rate": 49.83
+          "count": 128754,
+          "mean_pct": -0.034,
+          "hit_rate": 47.72
         }
       ]
     },
     {
       "signal": "ret_120d(120日リターン)",
-      "top_bottom_spread_pct": 0.095,
-      "spearman": 0.479,
-      "positive_fold_ratio": 0.6,
+      "top_bottom_spread_pct": 0.12,
+      "spearman": 0.467,
+      "positive_fold_ratio": 0.625,
       "per_quantile": [
         {
           "quantile": 0,
-          "count": 123684,
-          "mean_pct": -0.118,
-          "hit_rate": 46.54
+          "count": 129600,
+          "mean_pct": -0.176,
+          "hit_rate": 46.07
         },
         {
           "quantile": 1,
-          "count": 123204,
-          "mean_pct": -0.001,
-          "hit_rate": 47.73
+          "count": 129091,
+          "mean_pct": -0.037,
+          "hit_rate": 47.24
         },
         {
           "quantile": 2,
-          "count": 123334,
-          "mean_pct": 0.068,
-          "hit_rate": 48.68
+          "count": 129210,
+          "mean_pct": 0.034,
+          "hit_rate": 48.31
         },
         {
           "quantile": 3,
-          "count": 123202,
-          "mean_pct": 0.084,
-          "hit_rate": 49.18
+          "count": 129106,
+          "mean_pct": 0.057,
+          "hit_rate": 48.91
         },
         {
           "quantile": 4,
-          "count": 123126,
-          "mean_pct": 0.073,
-          "hit_rate": 48.9
+          "count": 129005,
+          "mean_pct": 0.041,
+          "hit_rate": 48.61
         },
         {
           "quantile": 5,
-          "count": 123401,
-          "mean_pct": 0.126,
-          "hit_rate": 49.4
+          "count": 129291,
+          "mean_pct": 0.096,
+          "hit_rate": 49.15
         },
         {
           "quantile": 6,
-          "count": 123301,
-          "mean_pct": 0.127,
-          "hit_rate": 49.59
+          "count": 129201,
+          "mean_pct": 0.094,
+          "hit_rate": 49.38
         },
         {
           "quantile": 7,
-          "count": 123235,
-          "mean_pct": 0.139,
-          "hit_rate": 49.21
+          "count": 129115,
+          "mean_pct": 0.104,
+          "hit_rate": 48.99
         },
         {
           "quantile": 8,
-          "count": 123303,
-          "mean_pct": 0.084,
-          "hit_rate": 48.71
+          "count": 129186,
+          "mean_pct": 0.064,
+          "hit_rate": 48.61
         },
         {
           "quantile": 9,
-          "count": 122857,
-          "mean_pct": -0.023,
+          "count": 128731,
+          "mean_pct": -0.056,
+          "hit_rate": 46.61
+        }
+      ]
+    },
+    {
+      "signal": "dist_sma200(200日線乖離)",
+      "top_bottom_spread_pct": 0.119,
+      "spearman": 0.43,
+      "positive_fold_ratio": 0.5,
+      "per_quantile": [
+        {
+          "quantile": 0,
+          "count": 129623,
+          "mean_pct": -0.173,
+          "hit_rate": 45.96
+        },
+        {
+          "quantile": 1,
+          "count": 129112,
+          "mean_pct": -0.036,
+          "hit_rate": 47.67
+        },
+        {
+          "quantile": 2,
+          "count": 129219,
+          "mean_pct": 0.013,
+          "hit_rate": 48.3
+        },
+        {
+          "quantile": 3,
+          "count": 129137,
+          "mean_pct": 0.048,
+          "hit_rate": 48.47
+        },
+        {
+          "quantile": 4,
+          "count": 129026,
+          "mean_pct": 0.078,
+          "hit_rate": 48.91
+        },
+        {
+          "quantile": 5,
+          "count": 129311,
+          "mean_pct": 0.077,
+          "hit_rate": 49.11
+        },
+        {
+          "quantile": 6,
+          "count": 129239,
+          "mean_pct": 0.091,
+          "hit_rate": 49.39
+        },
+        {
+          "quantile": 7,
+          "count": 129117,
+          "mean_pct": 0.105,
+          "hit_rate": 48.93
+        },
+        {
+          "quantile": 8,
+          "count": 129214,
+          "mean_pct": 0.074,
+          "hit_rate": 48.46
+        },
+        {
+          "quantile": 9,
+          "count": 128749,
+          "mean_pct": -0.054,
           "hit_rate": 46.65
         }
       ]
     },
     {
-      "signal": "atr_pct(ボラティリティ)",
-      "top_bottom_spread_pct": -0.015,
-      "spearman": -0.176,
-      "positive_fold_ratio": 0.533,
+      "signal": "log_avg_val(流動性)",
+      "top_bottom_spread_pct": 0.099,
+      "spearman": 0.479,
+      "positive_fold_ratio": 0.438,
       "per_quantile": [
         {
           "quantile": 0,
-          "count": 123705,
-          "mean_pct": -0.06,
-          "hit_rate": 47.36
+          "count": 129627,
+          "mean_pct": -0.009,
+          "hit_rate": 45.8
         },
         {
           "quantile": 1,
-          "count": 123232,
-          "mean_pct": 0.048,
-          "hit_rate": 49.61
+          "count": 129114,
+          "mean_pct": 0.013,
+          "hit_rate": 46.8
         },
         {
           "quantile": 2,
-          "count": 123348,
-          "mean_pct": 0.121,
-          "hit_rate": 50.41
+          "count": 129226,
+          "mean_pct": 0.019,
+          "hit_rate": 47.34
         },
         {
           "quantile": 3,
-          "count": 123229,
-          "mean_pct": 0.109,
-          "hit_rate": 49.97
+          "count": 129142,
+          "mean_pct": 0.053,
+          "hit_rate": 48.3
         },
         {
           "quantile": 4,
-          "count": 123139,
-          "mean_pct": 0.121,
-          "hit_rate": 49.95
+          "count": 129038,
+          "mean_pct": -0.002,
+          "hit_rate": 48.59
         },
         {
           "quantile": 5,
-          "count": 123445,
-          "mean_pct": 0.121,
-          "hit_rate": 49.49
+          "count": 129306,
+          "mean_pct": 0.017,
+          "hit_rate": 48.94
         },
         {
           "quantile": 6,
-          "count": 123317,
-          "mean_pct": 0.089,
-          "hit_rate": 49.11
+          "count": 129252,
+          "mean_pct": -0.002,
+          "hit_rate": 48.68
         },
         {
           "quantile": 7,
-          "count": 123260,
-          "mean_pct": 0.035,
-          "hit_rate": 47.77
+          "count": 129116,
+          "mean_pct": 0.027,
+          "hit_rate": 49.19
         },
         {
           "quantile": 8,
-          "count": 123320,
-          "mean_pct": 0.051,
-          "hit_rate": 47.29
+          "count": 129224,
+          "mean_pct": 0.014,
+          "hit_rate": 48.56
         },
         {
           "quantile": 9,
-          "count": 122875,
-          "mean_pct": -0.075,
-          "hit_rate": 43.57
+          "count": 128754,
+          "mean_pct": 0.09,
+          "hit_rate": 49.66
         }
       ]
     },
     {
       "signal": "ret_60d(60日リターン)",
-      "top_bottom_spread_pct": -0.046,
+      "top_bottom_spread_pct": -0.056,
       "spearman": 0.418,
-      "positive_fold_ratio": 0.4,
+      "positive_fold_ratio": 0.375,
       "per_quantile": [
         {
           "quantile": 0,
-          "count": 123688,
-          "mean_pct": -0.021,
-          "hit_rate": 47.24
+          "count": 129610,
+          "mean_pct": -0.058,
+          "hit_rate": 47.06
         },
         {
           "quantile": 1,
-          "count": 123212,
-          "mean_pct": 0.038,
-          "hit_rate": 48.34
+          "count": 129099,
+          "mean_pct": 0.011,
+          "hit_rate": 47.99
         },
         {
           "quantile": 2,
-          "count": 123336,
-          "mean_pct": 0.032,
-          "hit_rate": 48.6
+          "count": 129217,
+          "mean_pct": 0.006,
+          "hit_rate": 48.25
         },
         {
           "quantile": 3,
-          "count": 123213,
-          "mean_pct": 0.07,
-          "hit_rate": 48.82
+          "count": 129119,
+          "mean_pct": 0.041,
+          "hit_rate": 48.52
         },
         {
           "quantile": 4,
-          "count": 123129,
-          "mean_pct": 0.061,
-          "hit_rate": 49.05
+          "count": 129020,
+          "mean_pct": 0.028,
+          "hit_rate": 48.72
         },
         {
           "quantile": 5,
-          "count": 123418,
-          "mean_pct": 0.09,
-          "hit_rate": 49.22
+          "count": 129289,
+          "mean_pct": 0.06,
+          "hit_rate": 48.98
         },
         {
           "quantile": 6,
-          "count": 123309,
-          "mean_pct": 0.119,
-          "hit_rate": 49.37
+          "count": 129223,
+          "mean_pct": 0.083,
+          "hit_rate": 49.1
         },
         {
           "quantile": 7,
-          "count": 123240,
-          "mean_pct": 0.105,
-          "hit_rate": 49.0
+          "count": 129113,
+          "mean_pct": 0.071,
+          "hit_rate": 48.8
         },
         {
           "quantile": 8,
-          "count": 123308,
-          "mean_pct": 0.131,
-          "hit_rate": 48.61
+          "count": 129203,
+          "mean_pct": 0.09,
+          "hit_rate": 48.38
         },
         {
           "quantile": 9,
-          "count": 122861,
-          "mean_pct": -0.067,
-          "hit_rate": 46.31
+          "count": 128738,
+          "mean_pct": -0.114,
+          "hit_rate": 46.07
+        }
+      ]
+    },
+    {
+      "signal": "atr_pct(ボラティリティ)",
+      "top_bottom_spread_pct": -0.082,
+      "spearman": -0.261,
+      "positive_fold_ratio": 0.5,
+      "per_quantile": [
+        {
+          "quantile": 0,
+          "count": 129627,
+          "mean_pct": -0.084,
+          "hit_rate": 46.74
+        },
+        {
+          "quantile": 1,
+          "count": 129114,
+          "mean_pct": 0.025,
+          "hit_rate": 49.28
+        },
+        {
+          "quantile": 2,
+          "count": 129226,
+          "mean_pct": 0.096,
+          "hit_rate": 50.12
+        },
+        {
+          "quantile": 3,
+          "count": 129142,
+          "mean_pct": 0.089,
+          "hit_rate": 49.75
+        },
+        {
+          "quantile": 4,
+          "count": 129038,
+          "mean_pct": 0.101,
+          "hit_rate": 49.68
+        },
+        {
+          "quantile": 5,
+          "count": 129306,
+          "mean_pct": 0.103,
+          "hit_rate": 49.31
+        },
+        {
+          "quantile": 6,
+          "count": 129252,
+          "mean_pct": 0.058,
+          "hit_rate": 48.9
+        },
+        {
+          "quantile": 7,
+          "count": 129116,
+          "mean_pct": -0.008,
+          "hit_rate": 47.54
+        },
+        {
+          "quantile": 8,
+          "count": 129224,
+          "mean_pct": 0.006,
+          "hit_rate": 47.16
+        },
+        {
+          "quantile": 9,
+          "count": 128754,
+          "mean_pct": -0.166,
+          "hit_rate": 43.35
         }
       ]
     },
     {
       "signal": "rsi14(RSI14)",
-      "top_bottom_spread_pct": -0.107,
-      "spearman": -0.673,
-      "positive_fold_ratio": 0.533,
+      "top_bottom_spread_pct": -0.1,
+      "spearman": -0.612,
+      "positive_fold_ratio": 0.5,
       "per_quantile": [
         {
           "quantile": 0,
-          "count": 123705,
-          "mean_pct": 0.069,
-          "hit_rate": 48.27
-        },
-        {
-          "quantile": 1,
-          "count": 123232,
-          "mean_pct": 0.092,
-          "hit_rate": 48.85
-        },
-        {
-          "quantile": 2,
-          "count": 123348,
-          "mean_pct": 0.066,
-          "hit_rate": 48.67
-        },
-        {
-          "quantile": 3,
-          "count": 123229,
-          "mean_pct": 0.075,
-          "hit_rate": 48.79
-        },
-        {
-          "quantile": 4,
-          "count": 123139,
-          "mean_pct": 0.076,
-          "hit_rate": 48.95
-        },
-        {
-          "quantile": 5,
-          "count": 123445,
-          "mean_pct": 0.08,
-          "hit_rate": 48.82
-        },
-        {
-          "quantile": 6,
-          "count": 123317,
-          "mean_pct": 0.067,
-          "hit_rate": 48.65
-        },
-        {
-          "quantile": 7,
-          "count": 123260,
-          "mean_pct": 0.043,
-          "hit_rate": 48.41
-        },
-        {
-          "quantile": 8,
-          "count": 123320,
+          "count": 129627,
           "mean_pct": 0.029,
-          "hit_rate": 47.98
-        },
-        {
-          "quantile": 9,
-          "count": 122875,
-          "mean_pct": -0.038,
-          "hit_rate": 47.17
-        }
-      ]
-    },
-    {
-      "signal": "val_ratio_5d(出来高増加率)",
-      "top_bottom_spread_pct": -0.136,
-      "spearman": 0.018,
-      "positive_fold_ratio": 0.2,
-      "per_quantile": [
-        {
-          "quantile": 0,
-          "count": 123705,
-          "mean_pct": 0.014,
-          "hit_rate": 46.72
+          "hit_rate": 48.01
         },
         {
           "quantile": 1,
-          "count": 123232,
-          "mean_pct": 0.085,
+          "count": 129114,
+          "mean_pct": 0.067,
           "hit_rate": 48.67
         },
         {
           "quantile": 2,
-          "count": 123348,
-          "mean_pct": 0.059,
-          "hit_rate": 48.93
+          "count": 129226,
+          "mean_pct": 0.027,
+          "hit_rate": 48.35
         },
         {
           "quantile": 3,
-          "count": 123229,
-          "mean_pct": 0.086,
-          "hit_rate": 49.12
+          "count": 129142,
+          "mean_pct": 0.04,
+          "hit_rate": 48.52
         },
         {
           "quantile": 4,
-          "count": 123139,
-          "mean_pct": 0.087,
-          "hit_rate": 49.47
+          "count": 129038,
+          "mean_pct": 0.048,
+          "hit_rate": 48.69
         },
         {
           "quantile": 5,
-          "count": 123445,
-          "mean_pct": 0.111,
-          "hit_rate": 49.27
+          "count": 129306,
+          "mean_pct": 0.041,
+          "hit_rate": 48.49
         },
         {
           "quantile": 6,
-          "count": 123317,
-          "mean_pct": 0.078,
-          "hit_rate": 49.14
+          "count": 129252,
+          "mean_pct": 0.03,
+          "hit_rate": 48.37
         },
         {
           "quantile": 7,
-          "count": 123260,
-          "mean_pct": 0.093,
-          "hit_rate": 48.92
+          "count": 129116,
+          "mean_pct": 0.012,
+          "hit_rate": 48.19
         },
         {
           "quantile": 8,
-          "count": 123320,
-          "mean_pct": 0.069,
-          "hit_rate": 48.64
+          "count": 129224,
+          "mean_pct": -0.003,
+          "hit_rate": 47.73
         },
         {
           "quantile": 9,
-          "count": 122875,
-          "mean_pct": -0.122,
-          "hit_rate": 45.68
+          "count": 128754,
+          "mean_pct": -0.071,
+          "hit_rate": 46.81
         }
       ]
     },
     {
       "signal": "run_up_days(連騰日数)",
-      "top_bottom_spread_pct": -0.139,
+      "top_bottom_spread_pct": -0.12,
       "spearman": -0.697,
-      "positive_fold_ratio": 0.267,
+      "positive_fold_ratio": 0.312,
       "per_quantile": [
         {
           "quantile": 0,
-          "count": 123705,
-          "mean_pct": 0.068,
-          "hit_rate": 48.37
+          "count": 129627,
+          "mean_pct": 0.034,
+          "hit_rate": 48.05
         },
         {
           "quantile": 1,
-          "count": 123232,
-          "mean_pct": 0.042,
-          "hit_rate": 47.95
+          "count": 129114,
+          "mean_pct": 0.019,
+          "hit_rate": 47.8
         },
         {
           "quantile": 2,
-          "count": 123348,
-          "mean_pct": 0.158,
-          "hit_rate": 49.01
+          "count": 129226,
+          "mean_pct": 0.116,
+          "hit_rate": 48.69
         },
         {
           "quantile": 3,
-          "count": 123229,
-          "mean_pct": 0.143,
-          "hit_rate": 49.19
-        },
-        {
-          "quantile": 4,
-          "count": 123139,
-          "mean_pct": 0.122,
+          "count": 129142,
+          "mean_pct": 0.091,
           "hit_rate": 48.74
         },
         {
-          "quantile": 5,
-          "count": 123445,
-          "mean_pct": 0.089,
-          "hit_rate": 48.93
-        },
-        {
-          "quantile": 6,
-          "count": 123317,
-          "mean_pct": 0.028,
-          "hit_rate": 48.52
-        },
-        {
-          "quantile": 7,
-          "count": 123260,
-          "mean_pct": -0.014,
-          "hit_rate": 48.38
-        },
-        {
-          "quantile": 8,
-          "count": 123320,
-          "mean_pct": -0.006,
-          "hit_rate": 48.0
-        },
-        {
-          "quantile": 9,
-          "count": 122875,
-          "mean_pct": -0.071,
-          "hit_rate": 47.47
-        }
-      ]
-    },
-    {
-      "signal": "gc_recent(GC直後)",
-      "top_bottom_spread_pct": -0.148,
-      "spearman": 0.091,
-      "positive_fold_ratio": 0.2,
-      "per_quantile": [
-        {
-          "quantile": 0,
-          "count": 123705,
-          "mean_pct": 0.112,
-          "hit_rate": 49.04
-        },
-        {
-          "quantile": 1,
-          "count": 123232,
-          "mean_pct": -0.061,
-          "hit_rate": 47.09
-        },
-        {
-          "quantile": 2,
-          "count": 123348,
-          "mean_pct": -0.089,
-          "hit_rate": 46.91
-        },
-        {
-          "quantile": 3,
-          "count": 123229,
-          "mean_pct": 0.058,
-          "hit_rate": 48.12
-        },
-        {
           "quantile": 4,
-          "count": 123139,
-          "mean_pct": 0.168,
-          "hit_rate": 49.05
+          "count": 129038,
+          "mean_pct": 0.08,
+          "hit_rate": 48.42
         },
         {
           "quantile": 5,
-          "count": 123445,
-          "mean_pct": 0.134,
-          "hit_rate": 48.88
+          "count": 129306,
+          "mean_pct": 0.04,
+          "hit_rate": 48.54
         },
         {
           "quantile": 6,
-          "count": 123317,
-          "mean_pct": 0.099,
-          "hit_rate": 49.12
+          "count": 129252,
+          "mean_pct": -0.005,
+          "hit_rate": 48.23
         },
         {
           "quantile": 7,
-          "count": 123260,
-          "mean_pct": 0.126,
-          "hit_rate": 50.16
+          "count": 129116,
+          "mean_pct": -0.048,
+          "hit_rate": 48.02
         },
         {
           "quantile": 8,
-          "count": 123320,
-          "mean_pct": 0.048,
-          "hit_rate": 48.74
+          "count": 129224,
+          "mean_pct": -0.02,
+          "hit_rate": 47.92
         },
         {
           "quantile": 9,
-          "count": 122875,
-          "mean_pct": -0.036,
-          "hit_rate": 47.46
+          "count": 128754,
+          "mean_pct": -0.086,
+          "hit_rate": 47.42
         }
       ]
     },
     {
       "signal": "gap_pct(寄付ギャップ)",
-      "top_bottom_spread_pct": -0.157,
-      "spearman": -0.782,
-      "positive_fold_ratio": 0.333,
+      "top_bottom_spread_pct": -0.128,
+      "spearman": -0.527,
+      "positive_fold_ratio": 0.438,
       "per_quantile": [
         {
           "quantile": 0,
-          "count": 123705,
-          "mean_pct": 0.062,
-          "hit_rate": 47.55
+          "count": 129627,
+          "mean_pct": -0.0,
+          "hit_rate": 47.32
         },
         {
           "quantile": 1,
-          "count": 123232,
-          "mean_pct": 0.106,
-          "hit_rate": 49.02
+          "count": 129114,
+          "mean_pct": 0.068,
+          "hit_rate": 48.71
         },
         {
           "quantile": 2,
-          "count": 123348,
-          "mean_pct": 0.081,
-          "hit_rate": 48.81
+          "count": 129226,
+          "mean_pct": 0.054,
+          "hit_rate": 48.53
         },
         {
           "quantile": 3,
-          "count": 123229,
-          "mean_pct": 0.109,
-          "hit_rate": 49.19
+          "count": 129142,
+          "mean_pct": 0.083,
+          "hit_rate": 48.95
         },
         {
           "quantile": 4,
-          "count": 123139,
-          "mean_pct": 0.071,
-          "hit_rate": 48.84
+          "count": 129038,
+          "mean_pct": 0.045,
+          "hit_rate": 48.62
         },
         {
           "quantile": 5,
-          "count": 123445,
-          "mean_pct": 0.062,
-          "hit_rate": 48.98
+          "count": 129306,
+          "mean_pct": 0.035,
+          "hit_rate": 48.57
         },
         {
           "quantile": 6,
-          "count": 123317,
-          "mean_pct": 0.06,
-          "hit_rate": 48.88
+          "count": 129252,
+          "mean_pct": 0.034,
+          "hit_rate": 48.64
         },
         {
           "quantile": 7,
-          "count": 123260,
-          "mean_pct": 0.055,
-          "hit_rate": 48.76
+          "count": 129116,
+          "mean_pct": 0.021,
+          "hit_rate": 48.39
         },
         {
           "quantile": 8,
-          "count": 123320,
-          "mean_pct": 0.047,
-          "hit_rate": 48.41
+          "count": 129224,
+          "mean_pct": 0.009,
+          "hit_rate": 48.12
         },
         {
           "quantile": 9,
-          "count": 122875,
-          "mean_pct": -0.095,
-          "hit_rate": 46.12
+          "count": 128754,
+          "mean_pct": -0.128,
+          "hit_rate": 45.99
+        }
+      ]
+    },
+    {
+      "signal": "val_ratio_5d(出来高増加率)",
+      "top_bottom_spread_pct": -0.139,
+      "spearman": -0.042,
+      "positive_fold_ratio": 0.188,
+      "per_quantile": [
+        {
+          "quantile": 0,
+          "count": 129627,
+          "mean_pct": -0.022,
+          "hit_rate": 46.34
+        },
+        {
+          "quantile": 1,
+          "count": 129114,
+          "mean_pct": 0.05,
+          "hit_rate": 48.4
+        },
+        {
+          "quantile": 2,
+          "count": 129226,
+          "mean_pct": 0.025,
+          "hit_rate": 48.72
+        },
+        {
+          "quantile": 3,
+          "count": 129142,
+          "mean_pct": 0.06,
+          "hit_rate": 48.93
+        },
+        {
+          "quantile": 4,
+          "count": 129038,
+          "mean_pct": 0.054,
+          "hit_rate": 49.22
+        },
+        {
+          "quantile": 5,
+          "count": 129306,
+          "mean_pct": 0.081,
+          "hit_rate": 49.05
+        },
+        {
+          "quantile": 6,
+          "count": 129252,
+          "mean_pct": 0.049,
+          "hit_rate": 48.85
+        },
+        {
+          "quantile": 7,
+          "count": 129116,
+          "mean_pct": 0.059,
+          "hit_rate": 48.68
+        },
+        {
+          "quantile": 8,
+          "count": 129224,
+          "mean_pct": 0.025,
+          "hit_rate": 48.27
+        },
+        {
+          "quantile": 9,
+          "count": 128754,
+          "mean_pct": -0.161,
+          "hit_rate": 45.38
         }
       ]
     },
     {
       "signal": "weekly_trend(週足上昇)",
-      "top_bottom_spread_pct": -0.162,
-      "spearman": 0.382,
-      "positive_fold_ratio": 0.267,
+      "top_bottom_spread_pct": -0.139,
+      "spearman": 0.297,
+      "positive_fold_ratio": 0.312,
       "per_quantile": [
         {
           "quantile": 0,
-          "count": 123705,
-          "mean_pct": 0.121,
-          "hit_rate": 49.24
+          "count": 129627,
+          "mean_pct": 0.086,
+          "hit_rate": 48.89
         },
         {
           "quantile": 1,
-          "count": 123232,
-          "mean_pct": -0.066,
-          "hit_rate": 46.96
+          "count": 129114,
+          "mean_pct": -0.081,
+          "hit_rate": 46.81
         },
         {
           "quantile": 2,
-          "count": 123348,
-          "mean_pct": -0.097,
-          "hit_rate": 46.84
+          "count": 129226,
+          "mean_pct": -0.124,
+          "hit_rate": 46.67
         },
         {
           "quantile": 3,
-          "count": 123229,
-          "mean_pct": -0.055,
-          "hit_rate": 47.17
+          "count": 129142,
+          "mean_pct": -0.061,
+          "hit_rate": 47.24
         },
         {
           "quantile": 4,
-          "count": 123139,
-          "mean_pct": 0.188,
-          "hit_rate": 49.19
+          "count": 129038,
+          "mean_pct": 0.13,
+          "hit_rate": 48.72
         },
         {
           "quantile": 5,
-          "count": 123445,
-          "mean_pct": 0.135,
-          "hit_rate": 48.77
+          "count": 129306,
+          "mean_pct": 0.095,
+          "hit_rate": 48.49
         },
         {
           "quantile": 6,
-          "count": 123317,
-          "mean_pct": 0.147,
-          "hit_rate": 49.23
+          "count": 129252,
+          "mean_pct": 0.082,
+          "hit_rate": 48.77
         },
         {
           "quantile": 7,
-          "count": 123260,
-          "mean_pct": 0.067,
-          "hit_rate": 48.5
+          "count": 129116,
+          "mean_pct": 0.036,
+          "hit_rate": 48.32
         },
         {
           "quantile": 8,
-          "count": 123320,
-          "mean_pct": 0.16,
-          "hit_rate": 50.84
+          "count": 129224,
+          "mean_pct": 0.111,
+          "hit_rate": 50.39
         },
         {
           "quantile": 9,
-          "count": 122875,
-          "mean_pct": -0.041,
-          "hit_rate": 47.82
+          "count": 128754,
+          "mean_pct": -0.053,
+          "hit_rate": 47.56
         }
       ]
     },
     {
-      "signal": "ret_20d(20日リターン)",
-      "top_bottom_spread_pct": -0.191,
-      "spearman": -0.333,
-      "positive_fold_ratio": 0.133,
+      "signal": "gc_recent(GC直後)",
+      "top_bottom_spread_pct": -0.141,
+      "spearman": 0.067,
+      "positive_fold_ratio": 0.188,
       "per_quantile": [
         {
           "quantile": 0,
-          "count": 123701,
-          "mean_pct": 0.043,
-          "hit_rate": 47.49
+          "count": 129627,
+          "mean_pct": 0.081,
+          "hit_rate": 48.74
         },
         {
           "quantile": 1,
-          "count": 123228,
-          "mean_pct": 0.083,
-          "hit_rate": 48.94
+          "count": 129114,
+          "mean_pct": -0.081,
+          "hit_rate": 46.88
         },
         {
           "quantile": 2,
-          "count": 123343,
-          "mean_pct": 0.097,
-          "hit_rate": 49.09
+          "count": 129226,
+          "mean_pct": -0.111,
+          "hit_rate": 46.85
         },
         {
           "quantile": 3,
-          "count": 123228,
-          "mean_pct": 0.095,
-          "hit_rate": 49.31
+          "count": 129142,
+          "mean_pct": 0.027,
+          "hit_rate": 47.9
         },
         {
           "quantile": 4,
-          "count": 123131,
-          "mean_pct": 0.073,
-          "hit_rate": 49.33
+          "count": 129038,
+          "mean_pct": 0.105,
+          "hit_rate": 48.64
         },
         {
           "quantile": 5,
-          "count": 123439,
-          "mean_pct": 0.111,
-          "hit_rate": 49.44
+          "count": 129306,
+          "mean_pct": 0.083,
+          "hit_rate": 48.5
         },
         {
           "quantile": 6,
-          "count": 123315,
-          "mean_pct": 0.062,
-          "hit_rate": 48.94
+          "count": 129252,
+          "mean_pct": 0.063,
+          "hit_rate": 48.89
         },
         {
           "quantile": 7,
-          "count": 123256,
-          "mean_pct": 0.073,
-          "hit_rate": 48.72
+          "count": 129116,
+          "mean_pct": 0.071,
+          "hit_rate": 49.69
         },
         {
           "quantile": 8,
-          "count": 123315,
-          "mean_pct": 0.07,
-          "hit_rate": 47.99
+          "count": 129224,
+          "mean_pct": 0.042,
+          "hit_rate": 48.54
         },
         {
           "quantile": 9,
-          "count": 122869,
-          "mean_pct": -0.148,
-          "hit_rate": 45.3
+          "count": 128754,
+          "mean_pct": -0.06,
+          "hit_rate": 47.23
         }
       ]
     },
     {
       "signal": "ret_5d(5日リターン)",
-      "top_bottom_spread_pct": -0.216,
-      "spearman": -0.952,
-      "positive_fold_ratio": 0.267,
+      "top_bottom_spread_pct": -0.206,
+      "spearman": -0.867,
+      "positive_fold_ratio": 0.25,
       "per_quantile": [
         {
           "quantile": 0,
-          "count": 123705,
-          "mean_pct": 0.096,
-          "hit_rate": 47.94
+          "count": 129627,
+          "mean_pct": 0.042,
+          "hit_rate": 47.68
         },
         {
           "quantile": 1,
-          "count": 123232,
-          "mean_pct": 0.113,
-          "hit_rate": 49.2
+          "count": 129114,
+          "mean_pct": 0.081,
+          "hit_rate": 48.98
         },
         {
           "quantile": 2,
-          "count": 123348,
-          "mean_pct": 0.111,
-          "hit_rate": 49.31
-        },
-        {
-          "quantile": 3,
-          "count": 123229,
-          "mean_pct": 0.092,
-          "hit_rate": 49.34
-        },
-        {
-          "quantile": 4,
-          "count": 123139,
-          "mean_pct": 0.082,
-          "hit_rate": 49.01
-        },
-        {
-          "quantile": 5,
-          "count": 123445,
-          "mean_pct": 0.062,
-          "hit_rate": 49.01
-        },
-        {
-          "quantile": 6,
-          "count": 123317,
-          "mean_pct": 0.054,
-          "hit_rate": 48.91
-        },
-        {
-          "quantile": 7,
-          "count": 123260,
-          "mean_pct": 0.056,
-          "hit_rate": 48.58
-        },
-        {
-          "quantile": 8,
-          "count": 123320,
-          "mean_pct": 0.014,
-          "hit_rate": 47.77
-        },
-        {
-          "quantile": 9,
-          "count": 122875,
-          "mean_pct": -0.12,
-          "hit_rate": 45.47
-        }
-      ]
-    },
-    {
-      "signal": "sector_rs_20d(業種相対20日)",
-      "top_bottom_spread_pct": -0.22,
-      "spearman": -0.103,
-      "positive_fold_ratio": 0.267,
-      "per_quantile": [
-        {
-          "quantile": 0,
-          "count": 123701,
-          "mean_pct": 0.054,
-          "hit_rate": 47.61
-        },
-        {
-          "quantile": 1,
-          "count": 123228,
-          "mean_pct": 0.083,
-          "hit_rate": 48.64
-        },
-        {
-          "quantile": 2,
-          "count": 123343,
-          "mean_pct": 0.096,
-          "hit_rate": 49.0
-        },
-        {
-          "quantile": 3,
-          "count": 123228,
-          "mean_pct": 0.076,
-          "hit_rate": 48.93
-        },
-        {
-          "quantile": 4,
-          "count": 123131,
-          "mean_pct": 0.091,
-          "hit_rate": 49.38
-        },
-        {
-          "quantile": 5,
-          "count": 123439,
-          "mean_pct": 0.058,
-          "hit_rate": 49.26
-        },
-        {
-          "quantile": 6,
-          "count": 123315,
-          "mean_pct": 0.105,
-          "hit_rate": 49.28
-        },
-        {
-          "quantile": 7,
-          "count": 123256,
-          "mean_pct": 0.095,
-          "hit_rate": 49.03
-        },
-        {
-          "quantile": 8,
-          "count": 123315,
-          "mean_pct": 0.064,
-          "hit_rate": 48.16
-        },
-        {
-          "quantile": 9,
-          "count": 122869,
-          "mean_pct": -0.166,
-          "hit_rate": 45.25
-        }
-      ]
-    },
-    {
-      "signal": "dist_sma25(25日線乖離)",
-      "top_bottom_spread_pct": -0.236,
-      "spearman": -0.515,
-      "positive_fold_ratio": 0.2,
-      "per_quantile": [
-        {
-          "quantile": 0,
-          "count": 123699,
-          "mean_pct": 0.09,
-          "hit_rate": 47.86
-        },
-        {
-          "quantile": 1,
-          "count": 123226,
-          "mean_pct": 0.1,
+          "count": 129226,
+          "mean_pct": 0.078,
           "hit_rate": 49.02
         },
         {
-          "quantile": 2,
-          "count": 123343,
-          "mean_pct": 0.059,
-          "hit_rate": 48.89
-        },
-        {
           "quantile": 3,
-          "count": 123225,
-          "mean_pct": 0.102,
-          "hit_rate": 49.62
+          "count": 129142,
+          "mean_pct": 0.066,
+          "hit_rate": 49.01
         },
         {
           "quantile": 4,
-          "count": 123132,
-          "mean_pct": 0.054,
-          "hit_rate": 49.21
+          "count": 129038,
+          "mean_pct": 0.05,
+          "hit_rate": 48.67
         },
         {
           "quantile": 5,
-          "count": 123439,
-          "mean_pct": 0.092,
-          "hit_rate": 49.23
+          "count": 129306,
+          "mean_pct": 0.03,
+          "hit_rate": 48.69
         },
         {
           "quantile": 6,
-          "count": 123313,
-          "mean_pct": 0.079,
-          "hit_rate": 49.08
+          "count": 129252,
+          "mean_pct": 0.03,
+          "hit_rate": 48.61
         },
         {
           "quantile": 7,
-          "count": 123255,
-          "mean_pct": 0.068,
-          "hit_rate": 48.62
+          "count": 129116,
+          "mean_pct": 0.026,
+          "hit_rate": 48.28
         },
         {
           "quantile": 8,
-          "count": 123314,
-          "mean_pct": 0.059,
-          "hit_rate": 47.73
+          "count": 129224,
+          "mean_pct": -0.019,
+          "hit_rate": 47.62
         },
         {
           "quantile": 9,
-          "count": 122867,
-          "mean_pct": -0.146,
+          "count": 128754,
+          "mean_pct": -0.164,
           "hit_rate": 45.29
         }
       ]
     },
     {
       "signal": "dist_sma5(5日線乖離)",
-      "top_bottom_spread_pct": -0.256,
-      "spearman": -0.915,
-      "positive_fold_ratio": 0.267,
+      "top_bottom_spread_pct": -0.226,
+      "spearman": -0.636,
+      "positive_fold_ratio": 0.312,
       "per_quantile": [
         {
           "quantile": 0,
-          "count": 123705,
-          "mean_pct": 0.089,
-          "hit_rate": 47.77
+          "count": 129627,
+          "mean_pct": 0.022,
+          "hit_rate": 47.46
         },
         {
           "quantile": 1,
-          "count": 123232,
-          "mean_pct": 0.15,
-          "hit_rate": 49.48
+          "count": 129114,
+          "mean_pct": 0.111,
+          "hit_rate": 49.19
         },
         {
           "quantile": 2,
-          "count": 123348,
-          "mean_pct": 0.127,
-          "hit_rate": 49.58
+          "count": 129226,
+          "mean_pct": 0.096,
+          "hit_rate": 49.23
         },
         {
           "quantile": 3,
-          "count": 123229,
-          "mean_pct": 0.088,
-          "hit_rate": 49.05
+          "count": 129142,
+          "mean_pct": 0.056,
+          "hit_rate": 48.72
         },
         {
           "quantile": 4,
-          "count": 123139,
-          "mean_pct": 0.082,
-          "hit_rate": 49.03
+          "count": 129038,
+          "mean_pct": 0.056,
+          "hit_rate": 48.72
         },
         {
           "quantile": 5,
-          "count": 123445,
-          "mean_pct": 0.049,
-          "hit_rate": 48.84
+          "count": 129306,
+          "mean_pct": 0.028,
+          "hit_rate": 48.59
         },
         {
           "quantile": 6,
-          "count": 123317,
-          "mean_pct": 0.055,
-          "hit_rate": 48.94
+          "count": 129252,
+          "mean_pct": 0.025,
+          "hit_rate": 48.61
         },
         {
           "quantile": 7,
-          "count": 123260,
-          "mean_pct": 0.055,
-          "hit_rate": 48.71
+          "count": 129116,
+          "mean_pct": 0.026,
+          "hit_rate": 48.4
         },
         {
           "quantile": 8,
-          "count": 123320,
-          "mean_pct": 0.03,
-          "hit_rate": 47.76
+          "count": 129224,
+          "mean_pct": 0.004,
+          "hit_rate": 47.64
         },
         {
           "quantile": 9,
-          "count": 122875,
-          "mean_pct": -0.167,
-          "hit_rate": 45.39
+          "count": 128754,
+          "mean_pct": -0.204,
+          "hit_rate": 45.29
+        }
+      ]
+    },
+    {
+      "signal": "ret_20d(20日リターン)",
+      "top_bottom_spread_pct": -0.235,
+      "spearman": -0.491,
+      "positive_fold_ratio": 0.125,
+      "per_quantile": [
+        {
+          "quantile": 0,
+          "count": 129622,
+          "mean_pct": 0.026,
+          "hit_rate": 47.41
+        },
+        {
+          "quantile": 1,
+          "count": 129112,
+          "mean_pct": 0.057,
+          "hit_rate": 48.63
+        },
+        {
+          "quantile": 2,
+          "count": 129222,
+          "mean_pct": 0.066,
+          "hit_rate": 48.77
+        },
+        {
+          "quantile": 3,
+          "count": 129137,
+          "mean_pct": 0.07,
+          "hit_rate": 48.98
+        },
+        {
+          "quantile": 4,
+          "count": 129028,
+          "mean_pct": 0.044,
+          "hit_rate": 49.01
+        },
+        {
+          "quantile": 5,
+          "count": 129308,
+          "mean_pct": 0.08,
+          "hit_rate": 49.12
+        },
+        {
+          "quantile": 6,
+          "count": 129242,
+          "mean_pct": 0.03,
+          "hit_rate": 48.67
+        },
+        {
+          "quantile": 7,
+          "count": 129117,
+          "mean_pct": 0.028,
+          "hit_rate": 48.42
+        },
+        {
+          "quantile": 8,
+          "count": 129217,
+          "mean_pct": 0.025,
+          "hit_rate": 47.78
+        },
+        {
+          "quantile": 9,
+          "count": 128749,
+          "mean_pct": -0.209,
+          "hit_rate": 45.03
+        }
+      ]
+    },
+    {
+      "signal": "dist_sma25(25日線乖離)",
+      "top_bottom_spread_pct": -0.245,
+      "spearman": -0.697,
+      "positive_fold_ratio": 0.188,
+      "per_quantile": [
+        {
+          "quantile": 0,
+          "count": 129621,
+          "mean_pct": 0.05,
+          "hit_rate": 47.7
+        },
+        {
+          "quantile": 1,
+          "count": 129110,
+          "mean_pct": 0.07,
+          "hit_rate": 48.69
+        },
+        {
+          "quantile": 2,
+          "count": 129223,
+          "mean_pct": 0.039,
+          "hit_rate": 48.64
+        },
+        {
+          "quantile": 3,
+          "count": 129134,
+          "mean_pct": 0.076,
+          "hit_rate": 49.29
+        },
+        {
+          "quantile": 4,
+          "count": 129030,
+          "mean_pct": 0.027,
+          "hit_rate": 48.92
+        },
+        {
+          "quantile": 5,
+          "count": 129302,
+          "mean_pct": 0.064,
+          "hit_rate": 48.91
+        },
+        {
+          "quantile": 6,
+          "count": 129241,
+          "mean_pct": 0.04,
+          "hit_rate": 48.74
+        },
+        {
+          "quantile": 7,
+          "count": 129116,
+          "mean_pct": 0.031,
+          "hit_rate": 48.34
+        },
+        {
+          "quantile": 8,
+          "count": 129217,
+          "mean_pct": 0.017,
+          "hit_rate": 47.48
+        },
+        {
+          "quantile": 9,
+          "count": 128748,
+          "mean_pct": -0.195,
+          "hit_rate": 45.11
+        }
+      ]
+    },
+    {
+      "signal": "sector_rs_20d(業種相対20日)",
+      "top_bottom_spread_pct": -0.245,
+      "spearman": -0.333,
+      "positive_fold_ratio": 0.25,
+      "per_quantile": [
+        {
+          "quantile": 0,
+          "count": 129622,
+          "mean_pct": 0.028,
+          "hit_rate": 47.4
+        },
+        {
+          "quantile": 1,
+          "count": 129112,
+          "mean_pct": 0.054,
+          "hit_rate": 48.38
+        },
+        {
+          "quantile": 2,
+          "count": 129222,
+          "mean_pct": 0.067,
+          "hit_rate": 48.71
+        },
+        {
+          "quantile": 3,
+          "count": 129137,
+          "mean_pct": 0.047,
+          "hit_rate": 48.63
+        },
+        {
+          "quantile": 4,
+          "count": 129028,
+          "mean_pct": 0.064,
+          "hit_rate": 49.07
+        },
+        {
+          "quantile": 5,
+          "count": 129308,
+          "mean_pct": 0.026,
+          "hit_rate": 48.94
+        },
+        {
+          "quantile": 6,
+          "count": 129242,
+          "mean_pct": 0.068,
+          "hit_rate": 48.98
+        },
+        {
+          "quantile": 7,
+          "count": 129117,
+          "mean_pct": 0.058,
+          "hit_rate": 48.75
+        },
+        {
+          "quantile": 8,
+          "count": 129217,
+          "mean_pct": 0.022,
+          "hit_rate": 47.96
+        },
+        {
+          "quantile": 9,
+          "count": 128749,
+          "mean_pct": -0.217,
+          "hit_rate": 45.01
         }
       ]
     }
