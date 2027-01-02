@@ -1,195 +1,200 @@
 {
-  "generated_at": "2026-12-26T00:01:53",
-  "week": "2026-W53",
-  "based_on_date": "2026-12-25",
+  "generated_at": "2027-01-02T00:01:35",
+  "week": "2027-W01",
+  "based_on_date": "2026-12-30",
   "score_version": "v3-research_upside-2026-10-18",
   "prompt_version": "2026-11-22-1",
   "provider": "deepseek",
   "model": "deepseek-flash",
   "candidates": [
     {
+      "code": "4565",
+      "name": "ネクセラファーマ",
+      "score": 90.1,
+      "verdict": "recommend",
+      "in_range": true
+    },
+    {
       "code": "7552",
       "name": "ハピネット",
-      "score": 89.3,
+      "score": 89.6,
       "verdict": "recommend",
       "in_range": false
     },
     {
       "code": "7832",
       "name": "バンダイナムコホールディングス",
-      "score": 89.0,
+      "score": 88.2,
       "verdict": "recommend",
       "in_range": false
     },
     {
-      "code": "4684",
-      "name": "オービック",
-      "score": 87.6,
+      "code": "9616",
+      "name": "共立メンテナンス",
+      "score": 78.9,
       "verdict": "recommend",
       "in_range": false
     },
     {
-      "code": "3968",
-      "name": "セグエグループ",
-      "score": 79.0,
+      "code": "2492",
+      "name": "インフォマート",
+      "score": 80.0,
       "verdict": "recommend",
       "in_range": true
     },
     {
-      "code": "9831",
-      "name": "ヤマダホールディングス",
-      "score": 74.3,
+      "code": "8766",
+      "name": "東京海上ホールディングス",
+      "score": 70.7,
+      "verdict": "recommend",
+      "in_range": true
+    },
+    {
+      "code": "9432",
+      "name": "ＮＴＴ",
+      "score": 69.0,
+      "verdict": "recommend",
+      "in_range": true
+    },
+    {
+      "code": "5401",
+      "name": "日本製鉄",
+      "score": 68.4,
       "verdict": "recommend",
       "in_range": true
     },
     {
       "code": "4228",
       "name": "積水化成品工業",
-      "score": 70.0,
+      "score": 68.3,
       "verdict": "recommend",
-      "in_range": true
-    },
-    {
-      "code": "2120",
-      "name": "ＬＩＦＵＬＬ",
-      "score": 68.1,
-      "verdict": "recommend",
-      "in_range": true
-    },
-    {
-      "code": "4565",
-      "name": "ネクセラファーマ",
-      "score": 90.2,
-      "verdict": null,
       "in_range": true
     },
     {
       "code": "6532",
       "name": "ベイカレント",
-      "score": 88.2,
+      "score": 88.9,
       "verdict": null,
       "in_range": false
     },
     {
       "code": "4307",
       "name": "野村総合研究所",
-      "score": 88.1,
+      "score": 88.7,
       "verdict": null,
       "in_range": false
     },
     {
-      "code": "7867",
-      "name": "タカラトミー",
-      "score": 87.7,
+      "code": "6145",
+      "name": "ＮＩＴＴＯＫＵ",
+      "score": 87.0,
       "verdict": null,
       "in_range": false
     },
     {
       "code": "9766",
       "name": "コナミグループ",
-      "score": 86.4,
+      "score": 86.9,
       "verdict": null,
       "in_range": false
     },
     {
-      "code": "3697",
-      "name": "ＳＨＩＦＴ",
-      "score": 85.6,
-      "verdict": null,
-      "in_range": true
-    },
-    {
-      "code": "3131",
-      "name": "シンデン・ハイテックス",
-      "score": 83.2,
+      "code": "7867",
+      "name": "タカラトミー",
+      "score": 86.8,
       "verdict": null,
       "in_range": false
     },
     {
-      "code": "2612",
-      "name": "かどや製油",
-      "score": 83.0,
+      "code": "4684",
+      "name": "オービック",
+      "score": 86.2,
       "verdict": null,
       "in_range": false
     }
   ],
   "plan": {
-    "market_view": "直近の答え合わせは平均-5.095%・勝率0%・TOPIX超過-4.433%と、追いかけエントリー(🚀)がことごとく裏目。地合いも金曜-0.857%と弱く、高値掴みのリスクが顕在化しています。来週は『追いかけ厳禁・浅い押し目を指値で・1銘柄を小さく』に徹し、低過熱(RSI＝買われすぎ度合い)・割安(PBR＝株価純資産倍率)・承認済み(approve)を軸に、60万円口座で実際に買える3,000円以下の銘柄を中心に組みます。",
+    "market_view": "直近はOCO確定0・未確定6で評価は未確定だが、参考TOPIXは+1.838%と上昇地合い。過熱低の補正は-0.26とやや弱く、来週は追いかけを抑え、決算跨ぎ・priced_inを避けつつ、3,000円以下のapprove_strong中心に浅い押し目を打診する構え。",
     "top_pick": {
-      "code": "9831",
-      "name": "ヤマダホールディングス",
-      "reason": "3,000円以下で買え、低過熱・PBR0.75倍の割安・村上系17%買い増しで需給材料あり(approve)。",
-      "entry_strategy": "寄成か浅い押し目指値。850円前後で半分、825〜840円で残りを分割。追いかけず指値中心。",
-      "entry_price": 845,
-      "tp_price": 960,
-      "sl_price": 800,
-      "scenario": "PBR0.75倍の低評価修正と非公開化・経営統合観測を背景に、2.85%(25日線からの乖離＝トレンドとの距離)の落ち着いた位置から緩やかに上昇。960円(+13%)で利確、800円(-5%)で損切。100株約8.5万円で少額口座でも実行容易。",
+      "code": "4565",
+      "name": "ネクセラファーマ",
+      "reason": "approve_strongで材料最強、DC直後・過熱低・乖離2.6%と浅く、3,000円以下で執行可能。押し目から。",
+      "entry_strategy": "寄成または2,100円指値（5日線近辺の浅い押し目。2,002〜2,097円は深い押し目候補）",
+      "entry_price": 2100.0,
+      "tp_price": 2469.0,
+      "sl_price": 1905.0,
+      "scenario": "DC後の上昇継続を想定。2,100円近辺で拾い、2,469円（+17.6%）で利確、1,905円（-9.3%）で損切。材料継続なら52週高値更新を試す。",
       "confidence": "中"
     },
     "backups": [
       {
-        "code": "7552",
-        "name": "ハピネット",
-        "reason": "カプセルトイ爆発的成長で中間益57%増・approve_strong。低過熱で押し目浅く強いが1単元68.5万円で大口座向け。",
-        "entry_strategy": "押し目指値6600〜6700円を優先、浅ければ成行で少額。",
-        "entry_price": 6700
+        "code": "9616",
+        "name": "共立メンテナンス",
+        "reason": "approve_strong、11月売上13%増、カップ形成・過熱低。ただし4,355円で資金集中に注意。",
+        "entry_strategy": "4,293円指値（5日線近辺）または寄成",
+        "entry_price": 4293.0
       },
       {
-        "code": "7832",
-        "name": "バンダイナムコホールディングス",
-        "reason": "通期上方修正・IP好調・approve_strong。RSI54の低過熱で25日線押し目、需給安定。1単元72万円で大口座向け。",
-        "entry_strategy": "押し目指値7100円前後。",
-        "entry_price": 7150
+        "code": "8766",
+        "name": "東京海上ホールディングス",
+        "reason": "approve、中間7.9%増・政策保有株売却、597円で少額執行容易。押し目浅く堅実。",
+        "entry_strategy": "590円指値（5日線近辺）または成行",
+        "entry_price": 590.0
       },
       {
-        "code": "4565",
-        "name": "ネクセラファーマ",
-        "reason": "2,022円で買える承認済み(approve)。需給過熱なし・治験期待で仕込み時だがバイオ特有の不確実性あり。",
-        "entry_strategy": "2000円近辺の指値で少額(100株約20万円)。",
-        "entry_price": 2000
-      },
-      {
-        "code": "7867",
-        "name": "タカラトミー",
-        "reason": "2Q営業益39%増・approve。RSI42と調整済みで逆張り好機だが1単元51万円で余力に注意。",
-        "entry_strategy": "5050円前後の押し目指値。",
-        "entry_price": 5050
+        "code": "4228",
+        "name": "積水化成品工業",
+        "reason": "approve、2Q経常11倍・PBR0.54・PER13倍、750円で割安。RSI57で過熱なし。",
+        "entry_strategy": "750円指値または寄成（719円まで押せば追加）",
+        "entry_price": 750.0
       }
     ],
     "avoid": [
       {
-        "code": "3968",
-        "reason": "priced_in・hold_watch。25日乖離14.9%の急騰直後で高値掴みリスク大。"
-      },
-      {
-        "code": "4228",
-        "reason": "priced_in・hold_watch。52週高値圏で織り込み済み、調整待ち。"
-      },
-      {
-        "code": "2120",
-        "reason": "priced_in・hold_watch。思惑主導で大株主動向次第の急落リスク。"
-      },
-      {
-        "code": "3697",
-        "reason": "決算1/14が近く、25日乖離12.55%と過熱。5営業日圏内の決算接近は回避。"
-      },
-      {
         "code": "6532",
-        "reason": "priced_in・hold_watch。52週高値0.995倍の高値圏で押し目未形成。"
+        "reason": "reject・決算1/14接近・priced_in。16,055円で100株執行も資金超過。"
       },
       {
         "code": "4307",
-        "reason": "priced_in・hold_watch。RSI69過熱・決算1/28接近で出尽くし警戒。"
+        "reason": "priced_in・過熱強く、7,753円で600k口座の100株執行不可。"
       },
       {
-        "code": "2612",
-        "reason": "RSI70.3の過熱かつ3,000円超。追いかけ不適。"
+        "code": "9432",
+        "reason": "priced_in・RSI76と過熱、財務懸念もあり見送り。"
       },
       {
-        "code": "3131",
-        "reason": "決算日データ異常(過去日)で情報の信頼性に欠け、3,000円超。"
+        "code": "5401",
+        "reason": "hold_watch/priced_in、RSI71.9と過熱。押し目待ち。"
+      },
+      {
+        "code": "7832",
+        "reason": "hold_watch/priced_in。7,293円で100株執行不可。"
+      },
+      {
+        "code": "2492",
+        "reason": "hold_watch・材料weak、3Q下振れで2月決算待ち。"
+      },
+      {
+        "code": "4684",
+        "reason": "priced_in・決算接近、7,033円で100株執行不可。"
+      },
+      {
+        "code": "9766",
+        "reason": "32,650円で100株3,265,000円と資金超過。"
+      },
+      {
+        "code": "7552",
+        "reason": "approveだが6,810円で100株681,000円と600k超過。"
+      },
+      {
+        "code": "6145",
+        "reason": "RSI76.8・25日乖離39.6%と極端な過熱。追いかけ禁止。"
+      },
+      {
+        "code": "7867",
+        "reason": "AI判定None・入口なしで、週次戦略の執行条件を満たさない。"
       }
     ],
-    "risk_notes": "直近は追いかけエントリーが全敗しており、来週も地合い次第で戻り売りが出やすい局面です。top_pickは指値を守り、寄り付き高値では飛びつかず半分ずつの分割が現実的。1銘柄8〜20万円に抑え、損切は機械的に実行してください。バイオ・材料株は金利や地合いで急変するため、資金管理を最優先に。"
+    "risk_notes": "ネクセラは創薬バイオでATR比4.5%と値動きが粗く、材料失速や規制ニュースで急落し得る。低過熱補正-0.26を踏まえ、追いかけず2,100円近辺の指値・小口で。600k制約上、9616は単独でも435kで資金集中するため、4565と同時保有しない。"
   }
 }

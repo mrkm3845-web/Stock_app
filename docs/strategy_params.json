@@ -219,25 +219,29 @@
   },
   "weekly_feedback": {
     "enabled": true,
-    "generated_at": "2026-12-26T00:01:22",
+    "generated_at": "2027-01-02T00:01:09",
     "window_weeks": 6,
     "weeks": [
+      "2026-W53",
       "2026-W52",
       "2026-W51",
       "2026-W50",
       "2026-W49",
-      "2026-W48",
-      "2026-W47"
+      "2026-W48"
     ],
     "n_filled": 23,
-    "baseline_avg_pct": -4.065,
+    "baseline_avg_pct": -3.51,
     "overheat_delta": {
-      "low": 0.0
+      "low": -0.26
     },
     "overheat_stats": {
       "low": {
-        "n": 23,
-        "avg": -4.065
+        "n": 22,
+        "avg": -3.891
+      },
+      "moderate": {
+        "n": 1,
+        "avg": 4.868
       }
     },
     "max_delta": 3.0,

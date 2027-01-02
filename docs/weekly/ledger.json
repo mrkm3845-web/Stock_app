@@ -1,50 +1,130 @@
 {
-  "updated_at": "2026-12-26T00:01:53",
+  "updated_at": "2027-01-02T00:01:35",
   "weeks": [
     {
-      "week": "2026-W52",
-      "start": "2026-12-21",
-      "end": "2026-12-25",
-      "generated_at": "2026-12-26T00:01:22",
+      "week": "2026-W53",
+      "start": "2026-12-28",
+      "end": "2027-01-01",
+      "generated_at": "2027-01-02T00:01:09",
       "prompt_versions": [
         "2026-11-22-1"
       ],
-      "strategy_version": "2026-12-19",
+      "strategy_version": "2026-12-26",
       "provider": "deepseek",
       "model": "deepseek-flash",
       "summary": {
-        "picks_total": 15,
-        "n_filled": 2,
-        "n_pending": 10,
+        "picks_total": 10,
+        "n_filled": 0,
+        "n_pending": 6,
         "n_not_filled": 0,
-        "fill_rate": 1.0,
-        "avg_return_pct": -5.095,
-        "median_return_pct": -5.095,
-        "win_rate": 0.0,
-        "avg_excess_pct": -4.433,
-        "avg_benchmark_pct": -0.662,
-        "avg_weekly_return_pct": -0.857,
-        "weekly_win_rate": 0.5
+        "fill_rate": null,
+        "avg_return_pct": null,
+        "median_return_pct": null,
+        "win_rate": null,
+        "avg_excess_pct": null,
+        "avg_benchmark_pct": null,
+        "avg_weekly_return_pct": 1.838,
+        "weekly_win_rate": 0.833
       },
       "ai_calibration": {
         "by_verdict": {
           "recommend": {
-            "n": 18,
-            "avg": -0.95,
-            "median": -0.048,
-            "win_rate": 0.444
+            "n": 12,
+            "avg": 1.781,
+            "median": 1.879,
+            "win_rate": 0.917
           },
           "watch": {
-            "n": 15,
-            "avg": 0.539,
-            "median": 0.633,
-            "win_rate": 0.6
+            "n": 14,
+            "avg": 3.447,
+            "median": 3.436,
+            "win_rate": 0.786
           },
           "caution": {
-            "n": 6,
-            "avg": 1.17,
-            "median": 0.373,
+            "n": 4,
+            "avg": 2.736,
+            "median": 1.63,
             "win_rate": 0.5
+          },
+          "avoid": {
+            "n": 1,
+            "avg": -0.438,
+            "median": -0.438,
+            "win_rate": 0.0
+          }
+        },
+        "recommend_minus_watch_pct": -1.666
+      },
+      "ranking": {
+        "n": 80,
+        "spearman": 0.224,
+        "top_avg_pct": 2.489,
+        "bottom_avg_pct": 1.981,
+        "spread_pct": 0.508
+      },
+      "breakdown": {
+        "by_entry_type": {},
+        "by_overheat": {},
+        "by_sector": {},
+        "by_verdict": {}
+      },
+      "plan": {
+        "target_week": "2027-W01",
+        "top_pick_code": "4565",
+        "top_pick_name": "ネクセラファーマ",
+        "confidence": "中"
+      }
+    },
+    {
+      "week": "2026-W52",
+      "start": "2026-12-21",
+      "end": "2026-12-25",
+      "generated_at": "2027-01-02T00:01:08",
+      "prompt_versions": [
+        "2026-11-22-1"
+      ],
+      "strategy_version": "2026-12-26",
+      "provider": null,
+      "model": null,
+      "summary": {
+        "picks_total": 17,
+        "n_filled": 4,
+        "n_pending": 13,
+        "n_not_filled": 0,
+        "fill_rate": 1.0,
+        "avg_return_pct": -5.513,
+        "median_return_pct": -5.095,
+        "win_rate": 0.0,
+        "avg_excess_pct": -5.165,
+        "avg_benchmark_pct": -0.347,
+        "avg_weekly_return_pct": -0.063,
+        "weekly_win_rate": 0.529
+      },
+      "ai_calibration": {
+        "by_verdict": {
+          "recommend": {
+            "n": 26,
+            "avg": -0.158,
+            "median": 0.399,
+            "win_rate": 0.538
+          },
+          "watch": {
+            "n": 30,
+            "avg": 0.908,
+            "median": 1.179,
+            "win_rate": 0.667
+          },
+          "caution": {
+            "n": 10,
+            "avg": 1.65,
+            "median": 0.437,
+            "win_rate": 0.5
+          },
+          "wait": {
+            "n": 2,
+            "avg": -0.739,
+            "median": -0.739,
+            "win_rate": 0.0
           },
           "neutral": {
             "n": 8,
@@ -53,65 +133,60 @@
             "win_rate": 0.625
           }
         },
-        "recommend_minus_watch_pct": -1.489
+        "recommend_minus_watch_pct": -1.066
       },
       "ranking": {
-        "n": 120,
-        "spearman": -0.073,
-        "top_avg_pct": -0.079,
-        "bottom_avg_pct": 0.007,
-        "spread_pct": -0.086
+        "n": 200,
+        "spearman": -0.033,
+        "top_avg_pct": 0.554,
+        "bottom_avg_pct": 0.692,
+        "spread_pct": -0.138
       },
       "breakdown": {
         "by_entry_type": {
           "追いかけ": {
-            "n": 2,
-            "avg": -5.095,
+            "n": 4,
+            "avg": -5.513,
             "median": -5.095,
             "win_rate": 0.0
           }
         },
         "by_overheat": {
           "低": {
-            "n": 2,
-            "avg": -5.095,
+            "n": 4,
+            "avg": -5.513,
             "median": -5.095,
             "win_rate": 0.0
           }
         },
         "by_sector": {
           "卸売業": {
-            "n": 2,
-            "avg": -5.095,
+            "n": 4,
+            "avg": -5.513,
             "median": -5.095,
             "win_rate": 0.0
           }
         },
         "by_verdict": {
           "推奨": {
-            "n": 2,
-            "avg": -5.095,
+            "n": 4,
+            "avg": -5.513,
             "median": -5.095,
             "win_rate": 0.0
           }
         }
       },
-      "plan": {
-        "target_week": "2026-W53",
-        "top_pick_code": "9831",
-        "top_pick_name": "ヤマダホールディングス",
-        "confidence": "中"
-      }
+      "plan": null
     },
     {
       "week": "2026-W51",
       "start": "2026-12-14",
       "end": "2026-12-18",
-      "generated_at": "2026-12-26T00:01:21",
+      "generated_at": "2027-01-02T00:01:07",
       "prompt_versions": [
         "2026-11-22-1"
       ],
-      "strategy_version": "2026-12-19",
+      "strategy_version": "2026-12-26",
       "provider": null,
       "model": null,
       "summary": {
@@ -138,9 +213,9 @@
           },
           "watch": {
             "n": 39,
-            "avg": -0.804,
-            "median": -0.669,
-            "win_rate": 0.41
+            "avg": -0.458,
+            "median": -0.466,
+            "win_rate": 0.462
           },
           "caution": {
             "n": 14,
@@ -155,14 +230,14 @@
             "win_rate": 0.0
           }
         },
-        "recommend_minus_watch_pct": 0.229
+        "recommend_minus_watch_pct": -0.117
       },
       "ranking": {
         "n": 200,
-        "spearman": 0.157,
-        "top_avg_pct": -0.044,
-        "bottom_avg_pct": -0.808,
-        "spread_pct": 0.764
+        "spearman": 0.094,
+        "top_avg_pct": -0.007,
+        "bottom_avg_pct": -0.393,
+        "spread_pct": 0.386
       },
       "breakdown": {
         "by_entry_type": {},
@@ -176,24 +251,24 @@
       "week": "2026-W50",
       "start": "2026-12-07",
       "end": "2026-12-11",
-      "generated_at": "2026-12-26T00:01:20",
+      "generated_at": "2027-01-02T00:01:06",
       "prompt_versions": [
         "2026-11-22-1"
       ],
-      "strategy_version": "2026-12-19",
+      "strategy_version": "2026-12-26",
       "provider": null,
       "model": null,
       "summary": {
         "picks_total": 15,
-        "n_filled": 3,
-        "n_pending": 11,
+        "n_filled": 4,
+        "n_pending": 10,
         "n_not_filled": 1,
-        "fill_rate": 0.75,
-        "avg_return_pct": -5.072,
-        "median_return_pct": -4.966,
+        "fill_rate": 0.8,
+        "avg_return_pct": -5.397,
+        "median_return_pct": -5.656,
         "win_rate": 0.0,
-        "avg_excess_pct": -1.477,
-        "avg_benchmark_pct": -3.595,
+        "avg_excess_pct": -3.437,
+        "avg_benchmark_pct": -1.96,
         "avg_weekly_return_pct": -1.118,
         "weekly_win_rate": 0.357
       },
@@ -201,14 +276,14 @@
         "by_verdict": {
           "recommend": {
             "n": 20,
-            "avg": -1.578,
+            "avg": -1.48,
             "median": -1.345,
             "win_rate": 0.25
           },
           "watch": {
             "n": 41,
-            "avg": -1.279,
-            "median": -1.359,
+            "avg": -1.211,
+            "median": -1.105,
             "win_rate": 0.293
           },
           "caution": {
@@ -218,14 +293,14 @@
             "win_rate": 0.231
           }
         },
-        "recommend_minus_watch_pct": -0.299
+        "recommend_minus_watch_pct": -0.269
       },
       "ranking": {
         "n": 200,
-        "spearman": -0.101,
-        "top_avg_pct": -1.125,
-        "bottom_avg_pct": 0.505,
-        "spread_pct": -1.63
+        "spearman": -0.11,
+        "top_avg_pct": -1.037,
+        "bottom_avg_pct": 0.759,
+        "spread_pct": -1.796
       },
       "breakdown": {
         "by_entry_type": {
@@ -234,13 +309,19 @@
             "avg": -5.072,
             "median": -4.966,
             "win_rate": 0.0
+          },
+          "押し目待ち": {
+            "n": 1,
+            "avg": -6.371,
+            "median": -6.371,
+            "win_rate": 0.0
           }
         },
         "by_overheat": {
           "低": {
-            "n": 3,
-            "avg": -5.072,
-            "median": -4.966,
+            "n": 4,
+            "avg": -5.397,
+            "median": -5.656,
             "win_rate": 0.0
           }
         },
@@ -262,13 +343,19 @@
             "avg": -3.903,
             "median": -3.903,
             "win_rate": 0.0
+          },
+          "卸売業": {
+            "n": 1,
+            "avg": -6.371,
+            "median": -6.371,
+            "win_rate": 0.0
           }
         },
         "by_verdict": {
           "推奨": {
-            "n": 3,
-            "avg": -5.072,
-            "median": -4.966,
+            "n": 4,
+            "avg": -5.397,
+            "median": -5.656,
             "win_rate": 0.0
           }
         }
@@ -279,40 +366,40 @@
       "week": "2026-W49",
       "start": "2026-11-30",
       "end": "2026-12-04",
-      "generated_at": "2026-12-26T00:01:18",
+      "generated_at": "2027-01-02T00:01:05",
       "prompt_versions": [
         "2026-11-22-1"
       ],
-      "strategy_version": "2026-12-19",
+      "strategy_version": "2026-12-26",
       "provider": null,
       "model": null,
       "summary": {
         "picks_total": 22,
-        "n_filled": 7,
-        "n_pending": 15,
+        "n_filled": 13,
+        "n_pending": 9,
         "n_not_filled": 0,
         "fill_rate": 1.0,
-        "avg_return_pct": -6.016,
-        "median_return_pct": -5.947,
-        "win_rate": 0.0,
-        "avg_excess_pct": -3.639,
-        "avg_benchmark_pct": -2.377,
-        "avg_weekly_return_pct": -1.303,
-        "weekly_win_rate": 0.318
+        "avg_return_pct": -1.987,
+        "median_return_pct": -4.266,
+        "win_rate": 0.308,
+        "avg_excess_pct": -1.437,
+        "avg_benchmark_pct": -0.549,
+        "avg_weekly_return_pct": -0.973,
+        "weekly_win_rate": 0.364
       },
       "ai_calibration": {
         "by_verdict": {
           "recommend": {
             "n": 19,
-            "avg": -1.906,
+            "avg": -1.496,
             "median": -1.456,
-            "win_rate": 0.211
+            "win_rate": 0.316
           },
           "watch": {
             "n": 30,
-            "avg": -1.595,
-            "median": -1.454,
-            "win_rate": 0.3
+            "avg": -1.412,
+            "median": -1.385,
+            "win_rate": 0.333
           },
           "caution": {
             "n": 10,
@@ -321,43 +408,61 @@
             "win_rate": 0.4
           }
         },
-        "recommend_minus_watch_pct": -0.311
+        "recommend_minus_watch_pct": -0.084
       },
       "ranking": {
         "n": 200,
-        "spearman": -0.226,
-        "top_avg_pct": -1.966,
-        "bottom_avg_pct": 0.046,
-        "spread_pct": -2.012
+        "spearman": -0.223,
+        "top_avg_pct": -1.836,
+        "bottom_avg_pct": 0.25,
+        "spread_pct": -2.086
       },
       "breakdown": {
         "by_entry_type": {
           "追いかけ": {
-            "n": 7,
-            "avg": -6.016,
-            "median": -5.947,
-            "win_rate": 0.0
+            "n": 12,
+            "avg": -2.558,
+            "median": -4.389,
+            "win_rate": 0.25
+          },
+          "押し目待ち": {
+            "n": 1,
+            "avg": 4.868,
+            "median": 4.868,
+            "win_rate": 1.0
           }
         },
         "by_overheat": {
           "低": {
-            "n": 7,
-            "avg": -6.016,
-            "median": -5.947,
-            "win_rate": 0.0
+            "n": 12,
+            "avg": -2.558,
+            "median": -4.389,
+            "win_rate": 0.25
+          },
+          "中": {
+            "n": 1,
+            "avg": 4.868,
+            "median": 4.868,
+            "win_rate": 1.0
           }
         },
         "by_sector": {
           "その他製品": {
-            "n": 1,
-            "avg": -5.55,
+            "n": 3,
+            "avg": -6.092,
             "median": -5.55,
             "win_rate": 0.0
           },
+          "情報・通信業": {
+            "n": 2,
+            "avg": 7.034,
+            "median": 7.034,
+            "win_rate": 1.0
+          },
           "輸送用機器": {
             "n": 3,
-            "avg": -6.211,
-            "median": -6.184,
+            "avg": -4.24,
+            "median": -4.266,
             "win_rate": 0.0
           },
           "サービス業": {
@@ -365,6 +470,18 @@
             "avg": -5.075,
             "median": -5.075,
             "win_rate": 0.0
+          },
+          "医薬品": {
+            "n": 1,
+            "avg": 4.868,
+            "median": 4.868,
+            "win_rate": 1.0
+          },
+          "食料品": {
+            "n": 1,
+            "avg": 4.162,
+            "median": 4.162,
+            "win_rate": 1.0
           },
           "卸売業": {
             "n": 1,
@@ -375,16 +492,16 @@
         },
         "by_verdict": {
           "推奨": {
-            "n": 5,
-            "avg": -5.807,
-            "median": -5.947,
-            "win_rate": 0.0
+            "n": 8,
+            "avg": -2.397,
+            "median": -4.389,
+            "win_rate": 0.25
           },
           "スコア順": {
-            "n": 2,
-            "avg": -6.539,
-            "median": -6.539,
-            "win_rate": 0.0
+            "n": 5,
+            "avg": -1.33,
+            "median": -2.606,
+            "win_rate": 0.4
           }
         }
       },
